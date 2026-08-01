@@ -5,18 +5,24 @@ novelty--resonance framework of Barron et al. (PNAS 2018). The speaker-identity
 study is the current lead paper; the earlier two-timescale study remains a
 separate, complementary investigation.
 
-## 1. Who Gets to Innovate? (lead paper)
+## 1. Who Departs from the Debate? (lead paper)
 
-[Read the paper](output/pdf/speaker_identity.pdf) (abstract: 216 words; main
-text: six pages, excluding references and appendices).
+[Read the paper](output/pdf/speaker_identity.pdf) (APSR-style author--date
+manuscript; abstract: 150 words; main text: ten pages, excluding references and
+appendices).
 
 Across 1,643,387 selected non-chair speeches in 24 European parliamentary
 systems, raw actor comparisons obscure a political division of exploration.
 After subtracting a matched within-day order null, opposition speech is more
 novel than governing-coalition speech in 19/24 systems (median .028 within-year
-SD; system-bootstrap 95% interval [.014, .049]). The same 67 parties and 631
-speakers also become more novel when observed in opposition, conditional on
-actor and parliament-year fixed effects. Propagation is less general: the
+SD; system-bootstrap 95% interval [.014, .049]). The same 67 parties also become
+more novel when observed in opposition. Most importantly, among 451 named
+legislators who retain one exact party identifier throughout the corpus, the
+same person becomes more novel when that party enters opposition (+.029 SD,
+actor-cluster SE .009, Holm p=.0086), conditional on speaker and
+parliament-year fixed effects. The 180 legislators with multiple party
+identifiers show no detectable change; that category can include actual
+switches, mergers, alliances, or metadata changes. Propagation is less general: the
 novelty--resonance payoff tends to favor coalition speech, while directed
 opposition-to-government versus government-to-opposition uptake is balanced
 across systems.
@@ -32,7 +38,10 @@ Reproduce and validate the study:
 
 ```bash
 PYTHONPATH=code python code/test_speaker_identity.py
+python code/test_speaker_party_classification.py
 python code/validate_speaker_identity.py
+# Rebuilding this tracked crosswalk requires the production corpora.
+nice -n 10 python code/build_speaker_party_classification.py
 PYTHONPATH=code python code/synthesize_speaker_identity.py
 PYTHONPATH=code python code/synthesize_speaker_identity_robust.py
 python code/write_speaker_identity_tables.py

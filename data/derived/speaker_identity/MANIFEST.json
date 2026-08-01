@@ -35,7 +35,7 @@
     "ES-GA",
     "ES-PV"
   ],
-  "script_sha256": "35004d90a1059273fd705df13e4d8b88629f5d519cee47fb5491f1616b95b841",
+  "script_sha256": "766fca05e541a422743b1489f46e48a0348fe04abb3b9aeaf8d32714f21016f2",
   "inputs": {
     "results/speaker_identity/AT_w36_h50_gaps.tsv": "fb7c609c02008086af923a28cfbff7582f2d79e6bc2b573f3c819f5203edd879",
     "results/speaker_identity/BA_w36_h50_gaps.tsv": "1f7e350327d98689fdbb16443fb1b43a2350babefb9e75fa8ef924086e1c23c6",
@@ -262,7 +262,9 @@
     "results/speaker_identity/UA_w36_h50_orientation_annual.tsv.gz": "a4d70d74e8fead31810712bb7906351b21dd435aa5741d00fa3310ac85ca9183",
     "results/speaker_identity/UA_w36_h50_mp_annual.tsv.gz": "9667296b10e859fdaad48b56d5db12ed6530cde91ece91b9f6a91583d8661bd7",
     "results/speaker_identity/UA_w36_h50_gender_annual.tsv.gz": "193ded7e1a99d58b14f0f0172c6ff5549bef92c09fecb08618151ace00bfc356",
-    "data/derived/vdem_v16/comparative_country_year.csv": "701cc8575e3431678443ccb45cdf9348bc025a88debc15e3c45e5c6479980209"
+    "data/derived/vdem_v16/comparative_country_year.csv": "701cc8575e3431678443ccb45cdf9348bc025a88debc15e3c45e5c6479980209",
+    "data/derived/speaker_identity/speaker_party_classification.tsv.gz": "c888a61dd9fbd87b4f8c75b3806cf6fd949661a8037f273d76723af6ea4cb576",
+    "data/derived/speaker_identity/SPEAKER_PARTY_CLASSIFICATION_MANIFEST.json": "09c2b7ac7817046fb7bf60f8c5c0620b69fc5d3c03f96ef3fae0b4e1ce3a6ee2"
   },
   "outputs": {
     "corpus_gaps.tsv": {
@@ -278,12 +280,12 @@
       "sha256": "138b1c3dcb5186a385cd4d103f6f67ceb129b7f1a63b0df272c934144388ef19"
     },
     "switcher_estimates.tsv": {
-      "rows": 8,
-      "sha256": "98b80479eb102e1d528d6ad60a0d9be2d4295edc0490c14b81587eb6992120f5"
+      "rows": 16,
+      "sha256": "1c4dabd022d8ff0c32217e9af823a0cac7894cbed6b1979ed3b9a63f9cd2d32b"
     },
     "switcher_entities.tsv": {
-      "rows": 2669,
-      "sha256": "7cc6f4d3b59bf1afbb4d03696af8de8f908f5628a02627cadda65474d33a89cf"
+      "rows": 5073,
+      "sha256": "cb042b3e967e6ed4468d5bdb7a1ddbef16cc03be8df02fc94db27a8660a5642f"
     },
     "covid_estimates.tsv": {
       "rows": 5,

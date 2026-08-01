@@ -41,6 +41,8 @@ def main() -> None:
     directed = primary.loc["cross_direction"]
     party = switch.loc[("party", "novelty_z")]
     speaker = switch.loc[("speaker", "novelty_z")]
+    stable_speaker = switch.loc[("speaker_stable_party", "novelty_z")]
+    multiple_party_speaker = switch.loc[("speaker_multiple_parties", "novelty_z")]
     macros = {
         "SystemN": len(codes), "NationalSystemN": int(national.loc["novelty_z", "n_systems"]),
         "SelectedSpeechN": f"{selected:,}", "LabeledSpeechN": f"{sum(power.values()):,}",
@@ -59,6 +61,24 @@ def main() -> None:
         "SpeakerSwitcherN": int(speaker.n_switchers), "SpeakerSwitcherSystemN": int(speaker.n_systems),
         "SpeakerRoleBeta": fmt(speaker.twfe_estimate), "SpeakerRoleSE": fmt(speaker.twfe_se),
         "SpeakerRoleHolmP": fmt(speaker.twfe_p_holm_within_level, 3),
+        "StableSpeakerN": int(stable_speaker.n_switchers),
+        "StableSpeakerSystemN": int(stable_speaker.n_systems),
+        "StableSpeakerRoleBeta": fmt(stable_speaker.twfe_estimate),
+        "StableSpeakerRoleSE": fmt(stable_speaker.twfe_se),
+        "StableSpeakerRoleP": fmt(stable_speaker.twfe_p, 4),
+        "StableSpeakerRoleHolmP": fmt(
+            stable_speaker.twfe_p_holm_within_level, 4),
+        "StableSpeakerEqualMean": fmt(stable_speaker.equal_system_mean),
+        "StableSpeakerEqualLo": fmt(stable_speaker.equal_system_ci_lo),
+        "StableSpeakerEqualHi": fmt(stable_speaker.equal_system_ci_hi),
+        "StableSpeakerPositive": int(stable_speaker.positive_systems),
+        "MultiplePartySpeakerN": int(multiple_party_speaker.n_switchers),
+        "MultiplePartySpeakerSystemN": int(multiple_party_speaker.n_systems),
+        "MultiplePartySpeakerRoleBeta": fmt(multiple_party_speaker.twfe_estimate),
+        "MultiplePartySpeakerRoleSE": fmt(multiple_party_speaker.twfe_se),
+        "MultiplePartySpeakerRoleP": fmt(multiple_party_speaker.twfe_p, 3),
+        "MultiplePartySpeakerRoleHolmP": fmt(
+            multiple_party_speaker.twfe_p_holm_within_level, 3),
         "CovidSystemN": int(covid.loc["cross_direction", "n_systems"]),
         "ParlGovAgreement": f"{100 * agreement:.1f}",
     }
@@ -83,6 +103,26 @@ def main() -> None:
             f"{fmt(row.sign_test_p, 3)} \\\\")
     lines.extend(["\\bottomrule", "\\end{tabular}"])
     (OUT / "main_results.tex").write_text("\n".join(lines) + "\n")
+
+    switch_rows = [
+        ("Party", party),
+        ("Speaker (all)", speaker),
+        ("Speaker, same party ID", stable_speaker),
+        ("Speaker, multiple party IDs", multiple_party_speaker),
+    ]
+    lines = [
+        "\\begin{tabular}{lrrrrr}", "\\toprule",
+        "Unit & Actors & Systems & $\\widehat{\\beta}$ & Cluster SE & Holm $p$ \\\\",
+        "\\midrule",
+    ]
+    for label, row in switch_rows:
+        lines.append(
+            f"{label} & {int(row.n_switchers)} & {int(row.n_systems)} & "
+            f"{fmt(row.twfe_estimate)} & {fmt(row.twfe_se)} & "
+            f"{fmt(row.twfe_p_holm_within_level, 3)} \\\\"
+        )
+    lines.extend(["\\bottomrule", "\\end{tabular}"])
+    (OUT / "role_switch_results.tex").write_text("\n".join(lines) + "\n")
 
     robustness = pd.read_csv(DERIVED / "robustness_summary.tsv", sep="\t")
     novelty = robustness[robustness.metric == "novelty_z"].set_index("design")

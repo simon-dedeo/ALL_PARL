@@ -1,0 +1,593 @@
+{
+  "schema": "allparl-speaker-party-classification-v1",
+  "definition": {
+    "stable_party": "exactly one nonmissing party identifier across all selected speeches",
+    "multiple_parties": "two or more identifiers; may be switching, merger, or metadata change",
+    "missing_party": "no nonmissing party identifier"
+  },
+  "selection": "production w=36, h=50 population; window does not affect selection",
+  "corpora": [
+    "AT",
+    "BA",
+    "BE",
+    "BG",
+    "CZ",
+    "DK",
+    "ES",
+    "ES-CT",
+    "ES-GA",
+    "ES-PV",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HU",
+    "IT",
+    "LV",
+    "NL",
+    "PL",
+    "PT",
+    "RS",
+    "SI",
+    "TR",
+    "UA"
+  ],
+  "provenance": {
+    "AT": {
+      "production_manifest": "results/speaker_identity/AT_w36_h50.json",
+      "production_manifest_sha256": "83a8b1403c1fde6aeb41591fe58bc850adefb59d96f074da17b1deeb7967da0e",
+      "metadata_source": "corpora/AT/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 151732115,
+        "sha256": "34279b93fc6ca0e1e1222af73971a387c78379f38310134d8c25afea227b4d62"
+      },
+      "documents_source_record": {
+        "size": 86565424,
+        "sha256": "164e0e9ab48581bac4640cf9d3242f9e32ad1a7ef4eb25b67396b2bb0cb80442"
+      },
+      "ids_source_record": {
+        "size": 10978349,
+        "sha256": "dbf5fa5e82c442bd9423bd1b7c34798c0f84a53722ceb1e59d8ed4f07d99f8fd"
+      },
+      "groups_source_record": {
+        "size": 2753924,
+        "sha256": "b94127d5a1f873cb2e7d597f047cba49d31cf4a0adb0e5f7e72fcbcbebbac195"
+      },
+      "n_selected": 84994,
+      "n_classified_speakers": 848
+    },
+    "BA": {
+      "production_manifest": "results/speaker_identity/BA_w36_h50.json",
+      "production_manifest_sha256": "6cc6b89c08f33ee2653ca353462ab1feb9d277551ef8be74a9432f4b994ac174",
+      "metadata_source": "corpora/BA/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 40614976,
+        "sha256": "ebb1d4a08ad8d428af435cacc7b32c6515852cb174abc56a047a7f8859eb8b00"
+      },
+      "documents_source_record": {
+        "size": 39408103,
+        "sha256": "2f9667799061489ea910ad5808e6c105e68e3de881b9642f20fac9cb100f1257"
+      },
+      "ids_source_record": {
+        "size": 3377528,
+        "sha256": "5954a05baad732e073c24febfd1fba0061a33352db8f204cabb48e0eed7f512b"
+      },
+      "groups_source_record": {
+        "size": 103973,
+        "sha256": "fb38bbcfb56c52b31c4d71f9585c4a8935819b4cff9f341318ef2ac51ad2de97"
+      },
+      "n_selected": 38760,
+      "n_classified_speakers": 566
+    },
+    "BE": {
+      "production_manifest": "results/speaker_identity/BE_w36_h50.json",
+      "production_manifest_sha256": "57dba99a3d4e23b4c84a722b5b8243437a7a8c7ef1dc5baebf3a88849b9998f9",
+      "metadata_source": "corpora/BE/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 99026640,
+        "sha256": "22f944aebee3ae276a45b2fdc61a1a2d9b9d736f45c4e73ba82ca7cb0a266533"
+      },
+      "documents_source_record": {
+        "size": 65504365,
+        "sha256": "4969e662bc14464580e726a0ed50222b5c995a099d5df34243e111a67d50c1aa"
+      },
+      "ids_source_record": {
+        "size": 8838166,
+        "sha256": "9787980c544b2701a7adb5f828312c948353ff760f7bc9eb68eb94f48e37d52a"
+      },
+      "groups_source_record": {
+        "size": 2618913,
+        "sha256": "d0667478b0b33bd92809baaae32adcc35ae0bd9e9abcc474c91c4a76098d5403"
+      },
+      "n_selected": 89614,
+      "n_classified_speakers": 503
+    },
+    "BG": {
+      "production_manifest": "results/speaker_identity/BG_w36_h50.json",
+      "production_manifest_sha256": "9a7d64d3566998af22bd497cd3320f01029e210d5e7a80b57951421f3fc5ae99",
+      "metadata_source": "corpora/BG/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 67775521,
+        "sha256": "95cd787ce0004ad16eab70e5be439c88a32355876dd676cc3263981d8898d51a"
+      },
+      "documents_source_record": {
+        "size": 50159443,
+        "sha256": "51c22577b771d4fb6dd0524eb012d54b680bc7242e0ef2176fb1e17766a396d7"
+      },
+      "ids_source_record": {
+        "size": 4543572,
+        "sha256": "2e9b4a0daec9f7d682bb271dcd04112acfd75893e6daf67dfd442a7426efc776"
+      },
+      "groups_source_record": {
+        "size": 159236,
+        "sha256": "90e5f3e22c17c6393130c47302e6e0bc6dd21af4f7fdf262d235241c1da1da0a"
+      },
+      "n_selected": 52541,
+      "n_classified_speakers": 796
+    },
+    "CZ": {
+      "production_manifest": "results/speaker_identity/CZ_w36_h50.json",
+      "production_manifest_sha256": "ddbf68329855dd91ea3c340f89920d90fb9d1a3d6d11f6c5962330732e7c29d4",
+      "metadata_source": "corpora/CZ/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 76403135,
+        "sha256": "e74df95762287341b7baa0bb0308eefc4ab1d94eefedf681a56b3f9008e249da"
+      },
+      "documents_source_record": {
+        "size": 61317788,
+        "sha256": "7efb7d446658e8fc77e6d96e07eb6d8f30c68a5eaa553ebf2bac04cfaea11a50"
+      },
+      "ids_source_record": {
+        "size": 9235790,
+        "sha256": "9c9bb4b2ee5300c4c612d10f62fa3330d71a2c0f88b682dad113ff80e6f224d5"
+      },
+      "groups_source_record": {
+        "size": 555492,
+        "sha256": "d036e5ae888573743a2ee70a1a645e3eaebef21dac8f2dbd7ff2f14b569dea88"
+      },
+      "n_selected": 55295,
+      "n_classified_speakers": 585
+    },
+    "DK": {
+      "production_manifest": "results/speaker_identity/DK_w36_h50.json",
+      "production_manifest_sha256": "6001f93f2609bddf1e99a5fce43b0b493b89456c6c34d83e9602629f9306bf5d",
+      "metadata_source": "corpora/DK/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 79570485,
+        "sha256": "57971dffef9de4a5f91775cb647c4373ee1c8d8370fc67bd4eae8e954f167753"
+      },
+      "documents_source_record": {
+        "size": 60032374,
+        "sha256": "c7bcdf21dfdb0de1dc1a146a253e6c709afd88509376dc910d72f92ca3c6ff77"
+      },
+      "ids_source_record": {
+        "size": 7628396,
+        "sha256": "cc5b117c45fc544022b38e9abb1ca57e7cfc62b0b77dfa6b049a082dbf18ac58"
+      },
+      "groups_source_record": {
+        "size": 272076,
+        "sha256": "2513be254784ca195e1981891b633fd1e1f023588ccda38f0ae1ce2802e8b98b"
+      },
+      "n_selected": 86136,
+      "n_classified_speakers": 369
+    },
+    "ES": {
+      "production_manifest": "results/speaker_identity/ES_w36_h50.json",
+      "production_manifest_sha256": "1ef766cbb79c955222feb1a696c6479821c7053530895013887fd2d431b1b0c0",
+      "metadata_source": "corpora/ES/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 41080415,
+        "sha256": "ae7cdb9cbafee959f13adeb3b2e0c1f97571ba571b6876d6c639e3da23f451eb"
+      },
+      "documents_source_record": {
+        "size": 28438342,
+        "sha256": "df9468ec538ee1bdc582874ba005cd4205866a1f2896dbd394a3d19e9d6611d4"
+      },
+      "ids_source_record": {
+        "size": 2275040,
+        "sha256": "6ab51e4f6a51c45c622f679b1d623374e83e4fedeb5b40203e5b004d1120318f"
+      },
+      "groups_source_record": {
+        "size": 182853,
+        "sha256": "7464ea231bd101e0c801759e6b13b025dbdad477be473d18cf415683eadd6c80"
+      },
+      "n_selected": 23793,
+      "n_classified_speakers": 890
+    },
+    "ES-CT": {
+      "production_manifest": "results/speaker_identity/ES-CT_w36_h50.json",
+      "production_manifest_sha256": "18bd78f4ae5bd4921843ed09173018bbebf22057427db8e7e37b5c779ac7796a",
+      "metadata_source": "corpora/ES-CT/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 32851376,
+        "sha256": "ca8ee30ab16402021755e7b73d9dc906e222b6f7d1a622dee1f402e306dcd977"
+      },
+      "documents_source_record": {
+        "size": 24531550,
+        "sha256": "c8c9ac9a0126aa4386358a19d4f5b980e4b10cf035eecfe55d1fd86bd6d4d99b"
+      },
+      "ids_source_record": {
+        "size": 1516538,
+        "sha256": "1aee03e8a2ce251720a85888f39eb5c9091cc4a71e079fbd288227a3981613b5"
+      },
+      "groups_source_record": {
+        "size": 121437,
+        "sha256": "5b0f75729e2e28c2389640daeacf5d990789cdf44e5d301b8a8bb5d6591be186"
+      },
+      "n_selected": 16155,
+      "n_classified_speakers": 344
+    },
+    "ES-GA": {
+      "production_manifest": "results/speaker_identity/ES-GA_w36_h50.json",
+      "production_manifest_sha256": "d401c7c15bd9af6475e2d7c5473d8a72d37bf6a79ce787ed4a97428841f3fa0d",
+      "metadata_source": "corpora/ES-GA/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 37220914,
+        "sha256": "13c3a2deeb64f2568dc644363671570b7d3f2adb7406bb9d30741cfaad888c8a"
+      },
+      "documents_source_record": {
+        "size": 31699889,
+        "sha256": "3e5da17c5cfcd14291979a1b06628100c2f2e0a6917567ac41111d5d4f6660cb"
+      },
+      "ids_source_record": {
+        "size": 2305219,
+        "sha256": "88607e0fd6db601b7d6833f70225bbedfbf1206d7d7fd733f932f7b923f40b02"
+      },
+      "groups_source_record": {
+        "size": 291059,
+        "sha256": "65edd7ccc12d131cd4a5dc46d2ab0184b3a47b54d009ecbad23c64fb2f09e8cd"
+      },
+      "n_selected": 19338,
+      "n_classified_speakers": 201
+    },
+    "ES-PV": {
+      "production_manifest": "results/speaker_identity/ES-PV_w36_h50.json",
+      "production_manifest_sha256": "d8746029ca4ea63efa5fc01cd0852b99bc9b86813edbd020f771f1b00a432f39",
+      "metadata_source": "corpora/ES-PV/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 29986518,
+        "sha256": "26e47c83d288ddcb130c00024b1c9e02f1e6d0d837c59f250e6c8491f565377b"
+      },
+      "documents_source_record": {
+        "size": 21948047,
+        "sha256": "76d2c820ea81c5d0e792f0c1e5c73dd9267d8e91c07611f3af106c7f5aad7d89"
+      },
+      "ids_source_record": {
+        "size": 1162555,
+        "sha256": "605c1930974910fa26814d79ba49e49f5f7441c2e27f25be1d0c8df3af2b7552"
+      },
+      "groups_source_record": {
+        "size": 37338,
+        "sha256": "bd1e59bc8c7a83952a76ff23ec28e8534ce537f02272818b9ee6c7deb26f396c"
+      },
+      "n_selected": 15760,
+      "n_classified_speakers": 174
+    },
+    "FI": {
+      "production_manifest": "results/speaker_identity/FI_w36_h50.json",
+      "production_manifest_sha256": "0e05b149d17c0b2e75f762ad2e0567ac97c6651432c552db1da96a34b893ae53",
+      "metadata_source": "corpora/FI/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 54561456,
+        "sha256": "889e20495a28a9b1a0c27b240e65efd6928285aa13bef1433c0f4fd2a684eb46"
+      },
+      "documents_source_record": {
+        "size": 29739188,
+        "sha256": "3f8e609cc86b900b94735a13578190d9c9d4a34a13654335e05f9922c97201f4"
+      },
+      "ids_source_record": {
+        "size": 3809447,
+        "sha256": "a8fd05fa65dba93bde5b2ae833dcad5dce928db333d3d551cb33e81fb97794de"
+      },
+      "groups_source_record": {
+        "size": 328734,
+        "sha256": "e76ec74066cd533c7a8f92a8b2cdfd5b621e77fd79cbc168cb85a17756c274e7"
+      },
+      "n_selected": 46154,
+      "n_classified_speakers": 306
+    },
+    "FR": {
+      "production_manifest": "results/speaker_identity/FR_w36_h50.json",
+      "production_manifest_sha256": "dad180b182d913b9a320f6e6639b45ee0d1148e46cf1da9c612286d6a8d8d771",
+      "metadata_source": "corpora/FR/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 109337840,
+        "sha256": "86d51a69a28a5efd385f1dfb008baff90acac443166e6c5eee98c1e8f30d6b27"
+      },
+      "documents_source_record": {
+        "size": 76485817,
+        "sha256": "4e4b36c2880ac5e21dabba53e4733944c1c843d40f8fb5bcd54a313a42484572"
+      },
+      "ids_source_record": {
+        "size": 13011650,
+        "sha256": "1589e371087bc9ef66563a389ca72c8bb18b1ddd08d990a7c1c00a0895d6b82d"
+      },
+      "groups_source_record": {
+        "size": 748734,
+        "sha256": "aa65f44a4bae304dbc9eafbc67bd3a26decd37ecdb0437459061e8892a898eca"
+      },
+      "n_selected": 110437,
+      "n_classified_speakers": 703
+    },
+    "GB": {
+      "production_manifest": "results/speaker_identity/GB_w36_h50.json",
+      "production_manifest_sha256": "a9ed3e25640465fbf0d407550c216daa190e5525e59ca8cf8c5620d2a3ab7ecd",
+      "metadata_source": "corpora/GB/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 252749516,
+        "sha256": "90bde3ca4fecdd87ea186cc57e318758f138756a6144e57ae0c5572ec1c0b454"
+      },
+      "documents_source_record": {
+        "size": 170611477,
+        "sha256": "60fac84a1e477b39b8608702b1b96a162341e0a129a90a10750159c52761e245"
+      },
+      "ids_source_record": {
+        "size": 22492497,
+        "sha256": "2dff6335647614bd339124a5d225913392ced50e29e55e782f7be2e87e9574bc"
+      },
+      "groups_source_record": {
+        "size": 4615400,
+        "sha256": "b4caca7864d03f7f269d71676780872e35c33e7d6fc075f240da28079b3ff3bb"
+      },
+      "n_selected": 92087,
+      "n_classified_speakers": 1035
+    },
+    "GR": {
+      "production_manifest": "results/speaker_identity/GR_w36_h50.json",
+      "production_manifest_sha256": "e0d1a7fb5b342d46da6b572574e14a6c5f5b20fd873689147737ad9944d93724",
+      "metadata_source": "corpora/GR/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 149138351,
+        "sha256": "42a8b652f9cc8a4cd7660701bf4541cc489ea6bad8372367c6374d6aafe81532"
+      },
+      "documents_source_record": {
+        "size": 105464355,
+        "sha256": "60cb8bb668b0dfd2bd5353184c61b7ee358e3559fe043b31ef08909a65f99c79"
+      },
+      "ids_source_record": {
+        "size": 8134406,
+        "sha256": "f3ab5a3966e1a8b2fb5b8697571b60a5ac44f4c85fc1516b6469bece938dfd4b"
+      },
+      "groups_source_record": {
+        "size": 1848942,
+        "sha256": "f8f82ab624a511a00ecdc948e4e77abda1e44df4a3a3687b2f379abdb10d796e"
+      },
+      "n_selected": 66632,
+      "n_classified_speakers": 597
+    },
+    "HU": {
+      "production_manifest": "results/speaker_identity/HU_w36_h50.json",
+      "production_manifest_sha256": "9fe5d446811dacf9e00696a1e48a15f1ab94556cc9a2e59594743fa241f96891",
+      "metadata_source": "corpora/HU/analysis_metadata.tsv.gz",
+      "metadata_source_record": {
+        "size": 865987,
+        "sha256": "c33cef0ac28a2b0784ead545db6c14fc3e5b168bedde36660d9f7844d011c44f"
+      },
+      "documents_source_record": {
+        "size": 52398451,
+        "sha256": "a79789d2ee43a4efbfff4c11fde19d9aa42e379cfee1cb2fc4708b1149970fe8"
+      },
+      "ids_source_record": {
+        "size": 1699612,
+        "sha256": "de62b5d2a65558183a0328df16083bdae2f22103b690db0252c9d1f556c97789"
+      },
+      "groups_source_record": {
+        "size": 219416,
+        "sha256": "6d643a87cbab9b0b520f528d05af8b347fdb78d36d731737b729ffdcdf357190"
+      },
+      "n_selected": 49653,
+      "n_classified_speakers": 438
+    },
+    "IT": {
+      "production_manifest": "results/speaker_identity/IT_w36_h50.json",
+      "production_manifest_sha256": "f345e36383e77772e17508e8937be7082dab01314c25c7b951aaa28bdbfede7f",
+      "metadata_source": "corpora/IT/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 69458837,
+        "sha256": "0d3ed0cd977764d4cae73586d643e25e33c4c525f255bb2ddbe07012d140f743"
+      },
+      "documents_source_record": {
+        "size": 53010125,
+        "sha256": "6a0790faf15e650b22577d63a95f73901dab16aab21f977cd089a251567fd6d7"
+      },
+      "ids_source_record": {
+        "size": 5176945,
+        "sha256": "69f205a53cffc096cd3fb9b17bb16218ea10e334d4b0cd20999e5e1562c23ef5"
+      },
+      "groups_source_record": {
+        "size": 1370941,
+        "sha256": "d759cac0e5b67eb365676eac689712766d62e6c393dae5b309f5b8b2ff575304"
+      },
+      "n_selected": 41090,
+      "n_classified_speakers": 729
+    },
+    "LV": {
+      "production_manifest": "results/speaker_identity/LV_w36_h50.json",
+      "production_manifest_sha256": "2b22fecc20847dffe4d4d3253da4588bf4b5db11b4bf23b773a2bfa136bfa785",
+      "metadata_source": "corpora/LV/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 23443517,
+        "sha256": "89bf4b7280c5d44779380be0284f2ca8c28cb156568e623455e9cef2fd95fa20"
+      },
+      "documents_source_record": {
+        "size": 24765045,
+        "sha256": "ab33cec7b7a9215f030cacfa5849ab94d7ba12b2ee9bae72688ddd499058aba5"
+      },
+      "ids_source_record": {
+        "size": 4177607,
+        "sha256": "4bc8017c8ffb08a72ab6248b42365ffd23aecf90b3786f54b3441c904f9fe8f3"
+      },
+      "groups_source_record": {
+        "size": 437364,
+        "sha256": "f50dfd2503b279d566a57952bf7ac7ec3590d02a7814840c11e7d46935d4d204"
+      },
+      "n_selected": 22655,
+      "n_classified_speakers": 228
+    },
+    "NL": {
+      "production_manifest": "results/speaker_identity/NL_w36_h50.json",
+      "production_manifest_sha256": "9bd1e8dc71d828722a32cf09098c32797e0936263cc31e9c03b1825972741122",
+      "metadata_source": "corpora/NL/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 145357377,
+        "sha256": "2053f6a4b870c49a1999601187d27771bbb16747cdb119f2f23d682eccfe7ded"
+      },
+      "documents_source_record": {
+        "size": 100558239,
+        "sha256": "2e81afed33fe32c566ab17aa34da76441c1b8f6d9d95b0a90a33ac21364713f9"
+      },
+      "ids_source_record": {
+        "size": 19913655,
+        "sha256": "e4a9580f1108ba81e683942519f891f886e7ef4f09e6f8819d6661077b0fe43a"
+      },
+      "groups_source_record": {
+        "size": 5593584,
+        "sha256": "f9a0470a5e080684e78b6dd21a7e72067b0cad56b9df024c6d6ccf9bdb143584"
+      },
+      "n_selected": 126633,
+      "n_classified_speakers": 582
+    },
+    "PL": {
+      "production_manifest": "results/speaker_identity/PL_w36_h50.json",
+      "production_manifest_sha256": "a81ae67b57658651949e20bedde0c9855dc583673ccfaa0d250289f15b157e96",
+      "metadata_source": "corpora/PL/analysis_metadata.tsv.gz",
+      "metadata_source_record": {
+        "size": 1883141,
+        "sha256": "14574d4451aecf49dff8571baacc6bc624eef50dbed600faae16b77a6d4fb543"
+      },
+      "documents_source_record": {
+        "size": 71786515,
+        "sha256": "8c6d69e82e2ee8234fa17cd7160676febcc5996406b3c4e0dba72fb5b5c79d84"
+      },
+      "ids_source_record": {
+        "size": 7603002,
+        "sha256": "c5e24686cbda065b848052d07b1edf6713892afd8e3e7d3acb88eaf6823168d0"
+      },
+      "groups_source_record": {
+        "size": 1033468,
+        "sha256": "ce4dfdbac53895f6d9d894ca854ad255548cb576bfd25fde0bebe0b7f6b5c995"
+      },
+      "n_selected": 82045,
+      "n_classified_speakers": 1143
+    },
+    "PT": {
+      "production_manifest": "results/speaker_identity/PT_w36_h50.json",
+      "production_manifest_sha256": "e9286215620022483a2c54037340a578ef60a42b743f12fb78cb646402821160",
+      "metadata_source": "corpora/PT/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 51957294,
+        "sha256": "3ca6b7a58a90ea9ec7aea368642dc9394d48ab884c54dd6d3e780c78c66d9113"
+      },
+      "documents_source_record": {
+        "size": 38947953,
+        "sha256": "1b893c284f618989f87e4f3b7eb6c08bc5fbd79c49828bdaa8b47e86c0cfcb2b"
+      },
+      "ids_source_record": {
+        "size": 4682306,
+        "sha256": "54209b5a41a7c851f3c5583f89cdaf826c6cff5be00603d8d0030949a5028a4a"
+      },
+      "groups_source_record": {
+        "size": 164049,
+        "sha256": "2cc0934646766365698c6e25c1f064c6866ce22a3dbf01e81e1159e51d56c5a6"
+      },
+      "n_selected": 48114,
+      "n_classified_speakers": 725
+    },
+    "RS": {
+      "production_manifest": "results/speaker_identity/RS_w36_h50.json",
+      "production_manifest_sha256": "c21b31529ba252e9f1d201d07e89226b6d29f957c3056a9308b204c89f12d18b",
+      "metadata_source": "corpora/RS/analysis_metadata.tsv.gz",
+      "metadata_source_record": {
+        "size": 1992315,
+        "sha256": "b9e2a679c26b5205ec4ce66658f5acd518876d8fc68395800e79c4f94c654521"
+      },
+      "documents_source_record": {
+        "size": 178792105,
+        "sha256": "c7ca796c4c1e7c44fd88e944cbf5fdff5ec9d226b882576bb0ad8173e9ede921"
+      },
+      "ids_source_record": {
+        "size": 8777929,
+        "sha256": "029d8ccad7ffb1626c5edb53bac72eeafc684161d98c98c5e52300b8c0986404"
+      },
+      "groups_source_record": {
+        "size": 268253,
+        "sha256": "dd58939acc0f2afeedfa974bafe06e53a68faa1a3dafdf318b4f3861d878ead7"
+      },
+      "n_selected": 127444,
+      "n_classified_speakers": 1466
+    },
+    "SI": {
+      "production_manifest": "results/speaker_identity/SI_w36_h50.json",
+      "production_manifest_sha256": "b4490acda36eeca52ee2519f1f0809e4651e7c4ccaaac108d0bec79ca4ed8ded",
+      "metadata_source": "corpora/SI/speeches.tsv.gz",
+      "metadata_source_record": {
+        "size": 156833171,
+        "sha256": "ba147b873e3d8a5745a7c9cdaebe55824f137dda234456c1bb472520b12a8615"
+      },
+      "documents_source_record": {
+        "size": 135000813,
+        "sha256": "0d9fc47f4e5c97b23168caf6d039fe35ab7e81538b6d0a94fcf8bca6e29f70a2"
+      },
+      "ids_source_record": {
+        "size": 11284710,
+        "sha256": "9755e96ab8472b704fc895eef28e748a1d1c56cd469093a108dc4a1e0e8561ab"
+      },
+      "groups_source_record": {
+        "size": 2492108,
+        "sha256": "7b034c3f087b8e2f7597e7875fa5381c34f0df628d5d43b1983bf47195aecfff"
+      },
+      "n_selected": 125098,
+      "n_classified_speakers": 926
+    },
+    "TR": {
+      "production_manifest": "results/speaker_identity/TR_w36_h50.json",
+      "production_manifest_sha256": "4e194682ba427779ebf1a6c0e907b5ba5c40cd899f111e86d8bb2e07d3137880",
+      "metadata_source": "corpora/TR/analysis_metadata.tsv.gz",
+      "metadata_source_record": {
+        "size": 5353758,
+        "sha256": "3315716ed13eae4424bedc971d6d40b3f259b7640c8cf1dd93b74d38c84f00cb"
+      },
+      "documents_source_record": {
+        "size": 106494434,
+        "sha256": "db87360bd954d16a6e97b52b49c5989b5be03ca2552975899b416a524e8d96cd"
+      },
+      "ids_source_record": {
+        "size": 12127815,
+        "sha256": "f02449a695a003a1a4775a9c3153904c1e5885c3749c306bb35ecd5970625e40"
+      },
+      "groups_source_record": {
+        "size": 4851126,
+        "sha256": "d680eb88eefbb54713a31927ebe27b7d670970d2ae8d9d44b1ee9db06fca0fb7"
+      },
+      "n_selected": 95675,
+      "n_classified_speakers": 1234
+    },
+    "UA": {
+      "production_manifest": "results/speaker_identity/UA_w36_h50.json",
+      "production_manifest_sha256": "f53a659ed09c808cd0126a3285e96ace805dbfc391a3b52787c7d656291fb28f",
+      "metadata_source": "corpora/UA/analysis_metadata.tsv.gz",
+      "metadata_source_record": {
+        "size": 4148486,
+        "sha256": "d64ef02a6c8faacacf2ee793c737a733840d8d240b4f4fdf0cbb01b5cbcb9c67"
+      },
+      "documents_source_record": {
+        "size": 99636071,
+        "sha256": "d5977db3ceb39ad185a424a930a8e8fb7b9e199f353f91b7c0b6aa629934b4c7"
+      },
+      "ids_source_record": {
+        "size": 10671580,
+        "sha256": "580095329b52717ea4c1eae718e1c3b6e88ca82e1ce1252da1fdcc93352b02dc"
+      },
+      "groups_source_record": {
+        "size": 678944,
+        "sha256": "abf2ebee21b7ff1993dd5775a202eb664f0cd0310576dae5c8cd3e89813643a7"
+      },
+      "n_selected": 127284,
+      "n_classified_speakers": 2199
+    }
+  },
+  "output": "data/derived/speaker_identity/speaker_party_classification.tsv.gz",
+  "output_sha256": "c888a61dd9fbd87b4f8c75b3806cf6fd949661a8037f273d76723af6ea4cb576",
+  "script_sha256": "e5b9ea7cecb0a9d10ad03463000e7d1f320c7810d8203b2990b7a872d7db6fdb",
+  "status": "PASS"
+}

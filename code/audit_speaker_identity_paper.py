@@ -49,6 +49,15 @@ def main() -> None:
         raise ValueError("compiled PDF has no References heading")
     first_reference_page = min(reference_pages)
     main_pages = first_reference_page - 1
+    main_text = "\n".join(pages[:main_pages])
+    main_words = re.findall(
+        r"\b[A-Za-z0-9]+(?:[’'-][A-Za-z0-9]+)*\b", main_text)
+    reported_word_count_match = re.search(
+        r"main text ([\d,]+) words", source, flags=re.I)
+    reported_word_count = (
+        int(reported_word_count_match.group(1).replace(",", ""))
+        if reported_word_count_match else None
+    )
     forbidden = [token for token in ("TODO", "PLACEHOLDER", "Claude", "??") if token in joined]
     source_forbidden = [token for token in ("TODO", "PLACEHOLDER", "Claude") if token in TEX.read_text()]
     log_path = ROOT / "output/speaker_identity/speaker_identity.log"
@@ -57,8 +66,9 @@ def main() -> None:
         log = log_path.read_text(errors="replace")
         log_problems = re.findall(r"^(?:!|.*(?:Undefined control sequence|LaTeX Error|Overfull \\[hv]box).*)$", log, re.M)
     checks = {
-        "abstract_under_250": len(abstract_words) < 250,
-        "main_text_at_most_10_pages": main_pages <= 10,
+        "abstract_at_most_150_words": len(abstract_words) <= 150,
+        "main_text_under_11000_words": len(main_words) < 11000,
+        "front_page_word_count_matches_audit": reported_word_count == len(main_words),
         "no_forbidden_pdf_tokens": not forbidden,
         "no_forbidden_source_tokens": not source_forbidden,
         "no_latex_errors_or_overfull_boxes": not log_problems,
@@ -67,21 +77,26 @@ def main() -> None:
         raise ValueError(f"paper audit failed: {checks}; log={log_problems[:5]}")
     inputs = [
         TEX,
+        ROOT / "output/speaker_identity/speaker_identity.bib",
         ROOT / "output/speaker_identity/tables/results_macros.tex",
         ROOT / "output/speaker_identity/tables/main_results.tex",
+        ROOT / "output/speaker_identity/tables/role_switch_results.tex",
         ROOT / "output/speaker_identity/tables/robustness_results.tex",
         ROOT / "output/speaker_identity/figures/figure1_system_forest.pdf",
         ROOT / "output/speaker_identity/figures/figure2_switchers_time.pdf",
         ROOT / "output/speaker_identity/figures/appendix_democracy_diagnostics.pdf",
         ROOT / "data/derived/speaker_identity/MANIFEST.json",
+        ROOT / "data/derived/speaker_identity/SPEAKER_PARTY_CLASSIFICATION_MANIFEST.json",
         ROOT / "data/derived/speaker_identity/ROBUSTNESS_MANIFEST.json",
         ROOT / "results/speaker_identity/VALIDATION.json",
         ROOT / "notes/SPEAKER_IDENTITY_CLAIM_AUDIT.md",
     ]
     output = {
-        "schema": "allparl-speaker-identity-paper-audit-v1",
+        "schema": "allparl-speaker-identity-paper-audit-v2",
         "checks": checks,
         "abstract_words": len(abstract_words),
+        "main_text_words_including_front_matter_and_display_text": len(main_words),
+        "front_page_reported_word_count": reported_word_count,
         "pdf_pages": len(pages),
         "main_text_pages": main_pages,
         "references_begin_page": first_reference_page,

@@ -77,10 +77,20 @@ def switchers_and_time(derived: Path, figures: Path) -> None:
     temporal = pd.read_csv(derived / "temporal_summary.tsv", sep="\t")
     fig, (left, right) = plt.subplots(1, 2, figsize=(7.15, 3.25),
                                      gridspec_kw={"width_ratios": [1, 1.5]})
-    selected = switch[switch.metric.isin(["novelty_z", "excess_resonance"])].copy()
-    selected["label"] = selected.level.str.title() + " — " + selected.metric.map(
-        {"novelty_z": "novelty", "excess_resonance": "excess resonance"})
-    selected = selected.sort_values(["metric", "level"])
+    level_order = ["party", "speaker", "speaker_stable_party",
+                   "speaker_multiple_parties"]
+    level_labels = {
+        "party": "Same party",
+        "speaker": "Same speaker (all)",
+        "speaker_stable_party": "Same speaker, same party ID",
+        "speaker_multiple_parties": "Speaker with multiple party IDs",
+    }
+    selected = switch[
+        (switch.metric == "novelty_z") & switch.level.isin(level_order)
+    ].copy()
+    selected["order"] = selected.level.map({v: i for i, v in enumerate(level_order)})
+    selected = selected.sort_values("order")
+    selected["label"] = selected.level.map(level_labels)
     y = np.arange(len(selected))
     estimate = selected.twfe_estimate.to_numpy()
     critical = np.array([1.96] * len(selected))
@@ -89,8 +99,8 @@ def switchers_and_time(derived: Path, figures: Path) -> None:
     left.axvline(0, color="#222222", lw=.7)
     left.set_yticks(y)
     left.set_yticklabels(selected.label)
-    left.set_xlabel("Opposition role effect")
-    left.set_title("A. Same actors switch roles", loc="left")
+    left.set_xlabel("Novelty in opposition − government (SD)")
+    left.set_title("A. Within-actor role changes", loc="left")
     left.grid(axis="x", color="#dddddd", lw=.5)
 
     for outcome, color in (("novelty_z_gap", COLORS["novelty_z"]),
@@ -108,7 +118,7 @@ def switchers_and_time(derived: Path, figures: Path) -> None:
     right.grid(axis="y", color="#dddddd", lw=.5)
     right.legend(frameon=False, fontsize=7.5, loc="best")
     fig.text(.5, -.01,
-             "Panel A: two-way fixed effects among actors observed ≥2 years in each role; 95% cluster intervals. Panel B: equal-system means and bootstrap intervals.",
+             "Panel A: actor and parliament-year fixed effects among actors observed ≥2 years in each role; 95% actor-cluster intervals. Panel B: equal-system means and bootstrap intervals.",
              ha="center", fontsize=7.2)
     fig.subplots_adjust(wspace=.42, bottom=.2)
     save(fig, figures / "figure2_switchers_time")
@@ -119,8 +129,8 @@ def switchers_and_time(derived: Path, figures: Path) -> None:
     top.axvline(0, color="#222222", lw=.7)
     top.set_yticks(y)
     top.set_yticklabels(selected.label, fontsize=7.2)
-    top.set_xlabel("Opposition role effect")
-    top.set_title("A. Same actors switch roles", loc="left", fontsize=9)
+    top.set_xlabel("Novelty in opposition − government (SD)")
+    top.set_title("A. Within-actor role changes", loc="left", fontsize=9)
     top.grid(axis="x", color="#dddddd", lw=.5)
     for outcome, color in (("novelty_z_gap", COLORS["novelty_z"]),
                            ("reward_gap", COLORS["innovation_reward_slope"])):
@@ -146,7 +156,14 @@ def democracy_diagnostics(derived: Path, figures: Path) -> None:
     models = ["country_and_year_fe_level", "country_trends_and_year_fe_level",
               "first_difference_with_year_fe"]
     model_labels = ["Country + year FE", "+ country trends", "First difference"]
-    fig, axes = plt.subplots(1, 4, figsize=(7.15, 2.55), sharey=True)
+    title_labels = {
+        "novelty_z_gap": "Opposition novelty advantage",
+        "reward_gap": "Opposition payoff advantage",
+        "opp_to_gov": "Opposition → government uptake",
+        "cross_direction": "Directed uptake balance\n(opp.→gov. − gov.→opp.)",
+    }
+    fig, grid = plt.subplots(2, 2, figsize=(7.15, 4.65), sharey=True)
+    axes = grid.ravel()
     for axis, outcome in zip(axes, outcomes):
         use = frame[frame.outcome == outcome].set_index("model").loc[models]
         y = np.arange(3)
@@ -155,16 +172,20 @@ def democracy_diagnostics(derived: Path, figures: Path) -> None:
                                       use.ci_hi - use.estimate)),
                       fmt="o", color="#4D4D4D", ecolor="#888888", capsize=2)
         axis.axvline(0, color="#222222", lw=.7)
-        axis.set_title(LABELS.get(outcome, outcome.replace("_", " ")), fontsize=8)
+        axis.set_title(title_labels[outcome], fontsize=8.4)
         axis.set_xlabel("Coefficient")
         axis.grid(axis="x", color="#dddddd", lw=.5)
-    axes[0].set_yticks(np.arange(3))
-    axes[0].set_yticklabels(model_labels)
+    for index, axis in enumerate(axes):
+        axis.set_yticks(np.arange(3))
+        if index % 2 == 0:
+            axis.set_yticklabels(model_labels)
+        else:
+            axis.tick_params(labelleft=False)
     fig.suptitle("No robust change-design link to legislative constraints", fontsize=10)
-    fig.text(.5, .01,
+    fig.text(.5, .005,
              "Coefficient on V-Dem legislative constraints; country-clustered 95% intervals. Subnational legislatures and Croatia excluded.",
              ha="center", fontsize=7.2)
-    fig.subplots_adjust(wspace=.18, bottom=.26, top=.8)
+    fig.subplots_adjust(wspace=.2, hspace=.52, bottom=.15, top=.86, left=.22)
     save(fig, figures / "appendix_democracy_diagnostics")
 
 

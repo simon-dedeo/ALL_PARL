@@ -13,6 +13,10 @@ ntr*.tsv.gz
 *.pyc
 *.fdb_latexmk
 *.fls
+*.bbl
+*.bcf
+*.blg
+*.run.xml
 /output/pdf/*.aux
 /output/pdf/*.log
 /output/pdf/*.out

@@ -232,6 +232,12 @@ def country_detrend(frame: pd.DataFrame, columns: list[str]) -> pd.DataFrame:
 
 def switcher_estimates(root: Path, seed: int) -> tuple[pd.DataFrame, pd.DataFrame]:
     summaries, entity_rows = [], []
+    speaker_party = pd.read_csv(
+        root / "data/derived/speaker_identity/speaker_party_classification.tsv.gz",
+        sep="\t",
+    )
+    if speaker_party.duplicated(["cc", "speaker_key"]).any():
+        raise ValueError("speaker-party classification is not one-to-one")
     for level, key, minimum_n in (("party", "Speaker_party", 20),
                                   ("speaker", "speaker_key", 10)):
         frames = []
@@ -248,6 +254,13 @@ def switcher_estimates(root: Path, seed: int) -> tuple[pd.DataFrame, pd.DataFram
             frames.append(x)
         data = pd.concat(frames, ignore_index=True)
         data = data[data.Party_status.isin(POWER)].copy()
+        if level == "speaker":
+            data = data.merge(
+                speaker_party[["cc", "speaker_key", "party_classification"]],
+                on=["cc", "speaker_key"], how="left", validate="many_to_one",
+            )
+            if data.party_classification.isna().any():
+                raise ValueError("speaker annual rows lack party classification")
         for metric in ("novelty_z", "excess_resonance",
                        "directed_to_coalition_z", "directed_to_opposition_z"):
             outcome = metric + "_sequence_excess"
@@ -255,29 +268,47 @@ def switcher_estimates(root: Path, seed: int) -> tuple[pd.DataFrame, pd.DataFram
             counts = use.groupby(["entity", "Party_status"]).year.nunique().unstack(fill_value=0)
             switchers = counts.index[(counts.get("Coalition", 0) >= 2) &
                                      (counts.get("Opposition", 0) >= 2)]
-            use = use[use.entity.isin(switchers)].copy()
-            use["is_opposition"] = (use.Party_status == "Opposition").astype(float)
-            means = use.groupby(["cc", "entity", "Party_status"])[outcome].mean().unstack()
-            means = means.dropna(subset=list(POWER))
-            means["delta"] = means["Opposition"] - means["Coalition"]
-            for (cc, entity_name), row in means.iterrows():
-                entity_rows.append({
-                    "level": level, "metric": metric, "cc": cc,
-                    "entity": entity_name, "opposition_minus_coalition": row.delta,
+            analyses = [(level, set(switchers))]
+            if level == "speaker":
+                classification = data.drop_duplicates("entity").set_index(
+                    "entity").party_classification
+                analyses.extend([
+                    ("speaker_stable_party", set(switchers) & set(
+                        classification.index[classification == "stable_party"])),
+                    ("speaker_multiple_parties", set(switchers) & set(
+                        classification.index[classification == "multiple_parties"])),
+                ])
+            for analysis_level, analysis_switchers in analyses:
+                analysis = use[use.entity.isin(analysis_switchers)].copy()
+                if analysis.empty:
+                    continue
+                analysis["is_opposition"] = (
+                    analysis.Party_status == "Opposition").astype(float)
+                means = analysis.groupby(
+                    ["cc", "entity", "Party_status"])[outcome].mean().unstack()
+                means = means.dropna(subset=list(POWER))
+                means["delta"] = means["Opposition"] - means["Coalition"]
+                for (cc, entity_name), row in means.iterrows():
+                    entity_rows.append({
+                        "level": analysis_level, "metric": metric, "cc": cc,
+                        "entity": entity_name,
+                        "opposition_minus_coalition": row.delta,
+                    })
+                system_delta = means.groupby(level=0).delta.mean()
+                lo, hi = bootstrap(
+                    system_delta.to_numpy(), np.mean,
+                    np.random.default_rng(seed + len(summaries)),
+                )
+                fe = two_way_fe(analysis, outcome, "entity", "cc_year")
+                summaries.append({
+                    "level": analysis_level, "metric": metric,
+                    "n_switchers": len(means), "n_systems": len(system_delta),
+                    "equal_system_mean": float(system_delta.mean()),
+                    "equal_system_ci_lo": lo, "equal_system_ci_hi": hi,
+                    "positive_systems": int((system_delta > 0).sum()),
+                    "twfe_estimate": fe.get("estimate"), "twfe_se": fe.get("se"),
+                    "twfe_p": fe.get("p"), "twfe_rows": fe.get("n_rows"),
                 })
-            system_delta = means.groupby(level=0).delta.mean()
-            lo, hi = bootstrap(system_delta.to_numpy(), np.mean,
-                               np.random.default_rng(seed + len(summaries)))
-            fe = two_way_fe(use, outcome, "entity", "cc_year")
-            summaries.append({
-                "level": level, "metric": metric,
-                "n_switchers": len(means), "n_systems": len(system_delta),
-                "equal_system_mean": float(system_delta.mean()),
-                "equal_system_ci_lo": lo, "equal_system_ci_hi": hi,
-                "positive_systems": int((system_delta > 0).sum()),
-                "twfe_estimate": fe.get("estimate"), "twfe_se": fe.get("se"),
-                "twfe_p": fe.get("p"), "twfe_rows": fe.get("n_rows"),
-            })
     summary_frame = pd.DataFrame(summaries)
     summary_frame["twfe_p_holm_within_level"] = np.nan
     for _, index in summary_frame.groupby("level").groups.items():
@@ -469,7 +500,11 @@ def main() -> None:
         root / f"results/speaker_identity/{code}_w36_h50_{level}_annual.tsv.gz"
         for code in CODES for level in (
             "power", "party", "speaker", "reward", "minister", "orientation", "mp", "gender")
-    ] + [root / "data/derived/vdem_v16/comparative_country_year.csv"]
+    ] + [
+        root / "data/derived/vdem_v16/comparative_country_year.csv",
+        root / "data/derived/speaker_identity/speaker_party_classification.tsv.gz",
+        root / "data/derived/speaker_identity/SPEAKER_PARTY_CLASSIFICATION_MANIFEST.json",
+    ]
     manifest = {
         "schema": "allparl-speaker-identity-synthesis-v1",
         "codes": CODES,
