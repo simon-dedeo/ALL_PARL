@@ -1,0 +1,4165 @@
+{
+  "created_utc": "2026-08-01T19:15:06.542130+00:00",
+  "records": [
+    {
+      "cc": "AT",
+      "rows": 231759,
+      "metadata_source": "corpora/AT/speeches.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 854,
+      "party_coverage": 0.9833663417601906,
+      "status_coverage": 0.5199539176472111,
+      "roles": [
+        [
+          "Chairperson",
+          125042
+        ],
+        [
+          "Regular",
+          106277
+        ],
+        [
+          "Guest",
+          440
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          111255
+        ],
+        [
+          "Coalition",
+          77431
+        ],
+        [
+          "Opposition",
+          43073
+        ]
+      ],
+      "top_parties": [
+        [
+          "SPÖ",
+          78091
+        ],
+        [
+          "ÖVP",
+          72468
+        ],
+        [
+          "FPÖ",
+          48411
+        ],
+        [
+          "Grüne",
+          16448
+        ],
+        [
+          "BZÖ",
+          4493
+        ],
+        [
+          "-",
+          3855
+        ],
+        [
+          "NEOS",
+          3565
+        ],
+        [
+          "LIF",
+          1919
+        ],
+        [
+          "STRONACH",
+          1612
+        ],
+        [
+          "JETZT",
+          618
+        ],
+        [
+          "GRÜNE",
+          279
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "BA",
+      "rows": 126252,
+      "metadata_source": "corpora/BA/speeches.tsv.gz",
+      "speaker_id_coverage": 0.9982416120140671,
+      "unique_speaker_ids": 597,
+      "party_coverage": 0.9227259766181922,
+      "status_coverage": 0.8552498178246681,
+      "roles": [
+        [
+          "Regular",
+          67754
+        ],
+        [
+          "Chairperson",
+          58498
+        ]
+      ],
+      "party_status": [
+        [
+          "Opposition",
+          89866
+        ],
+        [
+          "-",
+          18275
+        ],
+        [
+          "Coalition",
+          18111
+        ]
+      ],
+      "top_parties": [
+        [
+          "SNSD",
+          21078
+        ],
+        [
+          "SDA",
+          17606
+        ],
+        [
+          "HDZ_BiH",
+          13240
+        ],
+        [
+          "SDP_BiH",
+          12372
+        ],
+        [
+          "SBiH",
+          11380
+        ],
+        [
+          "SDS",
+          11282
+        ],
+        [
+          "-",
+          9756
+        ],
+        [
+          "Koalicija",
+          8492
+        ],
+        [
+          "PDP",
+          3886
+        ],
+        [
+          "HDZ-HK-HNZ",
+          3414
+        ],
+        [
+          "SBB",
+          1994
+        ],
+        [
+          "KCD_BiH",
+          1629
+        ],
+        [
+          "HDZ_1990",
+          1201
+        ],
+        [
+          "DF",
+          1104
+        ],
+        [
+          "BPS",
+          1006
+        ],
+        [
+          "K-SNSD",
+          938
+        ],
+        [
+          "SPRS",
+          661
+        ],
+        [
+          "HSS",
+          489
+        ],
+        [
+          "NS_RB",
+          467
+        ],
+        [
+          "DNS",
+          441
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "BE",
+      "rows": 199305,
+      "metadata_source": "corpora/BE/speeches.tsv.gz",
+      "speaker_id_coverage": 0.9968841724994355,
+      "unique_speaker_ids": 521,
+      "party_coverage": 0.7885803166001857,
+      "status_coverage": 0.7529214018715035,
+      "roles": [
+        [
+          "Regular",
+          153578
+        ],
+        [
+          "Chairperson",
+          42345
+        ],
+        [
+          "Guest",
+          3382
+        ]
+      ],
+      "party_status": [
+        [
+          "Opposition",
+          77597
+        ],
+        [
+          "Coalition",
+          72464
+        ],
+        [
+          "-",
+          49244
+        ]
+      ],
+      "top_parties": [
+        [
+          "-",
+          42137
+        ],
+        [
+          "N-VA",
+          36484
+        ],
+        [
+          "PS",
+          26254
+        ],
+        [
+          "Ecolo",
+          14074
+        ],
+        [
+          "MR",
+          12334
+        ],
+        [
+          "sp.a",
+          12182
+        ],
+        [
+          "CD&V",
+          10380
+        ],
+        [
+          "Open Vld",
+          10277
+        ],
+        [
+          "VB",
+          8094
+        ],
+        [
+          "Groen",
+          7192
+        ],
+        [
+          "cdH",
+          7166
+        ],
+        [
+          "PTB",
+          6941
+        ],
+        [
+          "PVDA-PTB",
+          2186
+        ],
+        [
+          "DéFi",
+          1892
+        ],
+        [
+          "FDF",
+          660
+        ],
+        [
+          "Vuye_Wouters",
+          391
+        ],
+        [
+          "Les Engagés",
+          303
+        ],
+        [
+          "PP",
+          229
+        ],
+        [
+          "LDD",
+          129
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "BG",
+      "rows": 210018,
+      "metadata_source": "corpora/BG/speeches.tsv.gz",
+      "speaker_id_coverage": 0.9930815453913474,
+      "unique_speaker_ids": 849,
+      "party_coverage": 0.9289251397499262,
+      "status_coverage": 0.8447561637573923,
+      "roles": [
+        [
+          "Regular",
+          107315
+        ],
+        [
+          "Chairperson",
+          102703
+        ]
+      ],
+      "party_status": [
+        [
+          "Coalition",
+          124294
+        ],
+        [
+          "Opposition",
+          53120
+        ],
+        [
+          "-",
+          32604
+        ]
+      ],
+      "top_parties": [
+        [
+          "GERB",
+          81655
+        ],
+        [
+          "BSPFB",
+          25841
+        ],
+        [
+          "WCC",
+          15201
+        ],
+        [
+          "-",
+          14927
+        ],
+        [
+          "MRF",
+          13701
+        ],
+        [
+          "UP",
+          10255
+        ],
+        [
+          "BSPLB",
+          9527
+        ],
+        [
+          "RB",
+          7592
+        ],
+        [
+          "GERB-UDF",
+          7363
+        ],
+        [
+          "TISP",
+          7165
+        ],
+        [
+          "PF",
+          4000
+        ],
+        [
+          "ABV",
+          2993
+        ],
+        [
+          "BDC-NU",
+          2227
+        ],
+        [
+          "DB",
+          2222
+        ],
+        [
+          "AP",
+          1621
+        ],
+        [
+          "VOLYA",
+          1321
+        ],
+        [
+          "RP",
+          1073
+        ],
+        [
+          "RUTO",
+          725
+        ],
+        [
+          "RUBGWC",
+          550
+        ],
+        [
+          "DPS",
+          58
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "CZ",
+      "rows": 196185,
+      "metadata_source": "corpora/CZ/speeches.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 590,
+      "party_coverage": 0.9732803221449142,
+      "status_coverage": 0.8840635114815097,
+      "roles": [
+        [
+          "Chairperson",
+          104865
+        ],
+        [
+          "Regular",
+          86022
+        ],
+        [
+          "Guest",
+          5298
+        ]
+      ],
+      "party_status": [
+        [
+          "Opposition",
+          92744
+        ],
+        [
+          "Coalition",
+          80696
+        ],
+        [
+          "-",
+          22745
+        ]
+      ],
+      "top_parties": [
+        [
+          "ANO",
+          43055
+        ],
+        [
+          "KSČM",
+          25605
+        ],
+        [
+          "ODS",
+          24365
+        ],
+        [
+          "ČSSD",
+          22847
+        ],
+        [
+          "KDU-ČSL",
+          17878
+        ],
+        [
+          "Piráti",
+          16038
+        ],
+        [
+          "TOP09-S",
+          16020
+        ],
+        [
+          "SPD",
+          11861
+        ],
+        [
+          "STAN",
+          5757
+        ],
+        [
+          "-",
+          5242
+        ],
+        [
+          "TOP09",
+          4971
+        ],
+        [
+          "Úsvit",
+          1932
+        ],
+        [
+          "Usvit",
+          594
+        ],
+        [
+          "ANO2011",
+          17
+        ],
+        [
+          "CSSD",
+          3
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "DK",
+      "rows": 398610,
+      "metadata_source": "corpora/DK/speeches.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 372,
+      "party_coverage": 0.9996512882265874,
+      "status_coverage": 0.7128621961315572,
+      "roles": [
+        [
+          "Chairperson",
+          207969
+        ],
+        [
+          "Regular",
+          190641
+        ]
+      ],
+      "party_status": [
+        [
+          "Opposition",
+          164754
+        ],
+        [
+          "Coalition",
+          119400
+        ],
+        [
+          "-",
+          114456
+        ]
+      ],
+      "top_parties": [
+        [
+          "S",
+          100008
+        ],
+        [
+          "DF",
+          72178
+        ],
+        [
+          "V",
+          69481
+        ],
+        [
+          "EL",
+          47237
+        ],
+        [
+          "SF",
+          30138
+        ],
+        [
+          "LA",
+          27822
+        ],
+        [
+          "RV",
+          21412
+        ],
+        [
+          "KF",
+          11507
+        ],
+        [
+          "ALT",
+          8650
+        ],
+        [
+          "NB",
+          5058
+        ],
+        [
+          "UFG",
+          1315
+        ],
+        [
+          "IA",
+          1029
+        ],
+        [
+          "KD",
+          678
+        ],
+        [
+          "FG",
+          639
+        ],
+        [
+          "JF",
+          399
+        ],
+        [
+          "SIU",
+          390
+        ],
+        [
+          "T",
+          261
+        ],
+        [
+          "SP",
+          172
+        ],
+        [
+          "-",
+          139
+        ],
+        [
+          "NQ",
+          97
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "EE",
+      "rows": 227872,
+      "metadata_source": "corpora/EE/speeches.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 488,
+      "party_coverage": 0.8432277769976126,
+      "status_coverage": 0.4489494101951973,
+      "roles": [
+        [
+          "Regular",
+          126225
+        ],
+        [
+          "Chairperson",
+          96938
+        ],
+        [
+          "Guest",
+          4709
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          125569
+        ],
+        [
+          "Coalition",
+          102303
+        ]
+      ],
+      "top_parties": [
+        [
+          "RE",
+          48867
+        ],
+        [
+          "KE",
+          48251
+        ],
+        [
+          "-",
+          35724
+        ],
+        [
+          "ISA",
+          32199
+        ],
+        [
+          "SDE",
+          30600
+        ],
+        [
+          "EKRE",
+          25677
+        ],
+        [
+          "VABA",
+          6554
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "ES",
+      "rows": 76369,
+      "metadata_source": "corpora/ES/speeches.tsv.gz",
+      "speaker_id_coverage": 0.5746572562165276,
+      "unique_speaker_ids": 928,
+      "party_coverage": 0.5615760321596459,
+      "status_coverage": 0.5579750946064502,
+      "roles": [
+        [
+          "Chairperson",
+          43630
+        ],
+        [
+          "Regular",
+          32551
+        ],
+        [
+          "Guest",
+          188
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          33757
+        ],
+        [
+          "Opposition",
+          26055
+        ],
+        [
+          "Coalition",
+          16557
+        ]
+      ],
+      "top_parties": [
+        [
+          "-",
+          33482
+        ],
+        [
+          "PSOE",
+          12401
+        ],
+        [
+          "PP",
+          8310
+        ],
+        [
+          "Cs",
+          4936
+        ],
+        [
+          "UP",
+          2755
+        ],
+        [
+          "Vox",
+          1890
+        ],
+        [
+          "EAJ-PNV",
+          1853
+        ],
+        [
+          "ERC-S",
+          1287
+        ],
+        [
+          "JxCat-Junts",
+          1051
+        ],
+        [
+          "EH Bildu",
+          800
+        ],
+        [
+          "PP-Foro",
+          658
+        ],
+        [
+          "BNG",
+          575
+        ],
+        [
+          "Més Compromís",
+          461
+        ],
+        [
+          "PSC-PSOE",
+          456
+        ],
+        [
+          "CiU",
+          428
+        ],
+        [
+          "ERC-CATSÍ",
+          413
+        ],
+        [
+          "ECP-GeC",
+          388
+        ],
+        [
+          "CDC",
+          385
+        ],
+        [
+          "CUP-PR",
+          320
+        ],
+        [
+          "EC-UP",
+          298
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "ES-CT",
+      "rows": 50824,
+      "metadata_source": "corpora/ES-CT/speeches.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 348,
+      "party_coverage": 1.0,
+      "status_coverage": 0.47048638438532975,
+      "roles": [
+        [
+          "Regular",
+          27031
+        ],
+        [
+          "Chairperson",
+          23793
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          26912
+        ],
+        [
+          "Opposition",
+          14517
+        ],
+        [
+          "Coalition",
+          9395
+        ]
+      ],
+      "top_parties": [
+        [
+          "JuntsPelSí",
+          11355
+        ],
+        [
+          "GP-JxSi;GP-REP",
+          9107
+        ],
+        [
+          "GP-JxCAT",
+          8586
+        ],
+        [
+          "GP-Cs",
+          4248
+        ],
+        [
+          "GP-CUP",
+          2110
+        ],
+        [
+          "GP-PSC-UNITS",
+          2043
+        ],
+        [
+          "ERC",
+          1652
+        ],
+        [
+          "GP-ECP",
+          1509
+        ],
+        [
+          "GP-JxSi",
+          1297
+        ],
+        [
+          "GP-PPC",
+          1133
+        ],
+        [
+          "GP-CSP",
+          993
+        ],
+        [
+          "GP-CCP",
+          987
+        ],
+        [
+          "GP-PSC",
+          935
+        ],
+        [
+          "PP",
+          911
+        ],
+        [
+          "GP-ERC",
+          831
+        ],
+        [
+          "JxCAT",
+          807
+        ],
+        [
+          "GP-GM",
+          507
+        ],
+        [
+          "GP-VOX",
+          483
+        ],
+        [
+          "Independent",
+          408
+        ],
+        [
+          "GP-CUP;GP-CUP",
+          359
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "ES-GA",
+      "rows": 83078,
+      "metadata_source": "corpora/ES-GA/speeches.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 216,
+      "party_coverage": 0.9620717879583043,
+      "status_coverage": 0.9620717879583043,
+      "roles": [
+        [
+          "Chairperson",
+          44988
+        ],
+        [
+          "Regular",
+          38040
+        ],
+        [
+          "Guest",
+          50
+        ]
+      ],
+      "party_status": [
+        [
+          "Coalition",
+          57256
+        ],
+        [
+          "Opposition",
+          22671
+        ],
+        [
+          "-",
+          3151
+        ]
+      ],
+      "top_parties": [
+        [
+          "PPdeG",
+          57256
+        ],
+        [
+          "PSdeG-PSOE",
+          8337
+        ],
+        [
+          "BNG",
+          7855
+        ],
+        [
+          "EM",
+          4811
+        ],
+        [
+          "-",
+          3151
+        ],
+        [
+          "AGE",
+          1668
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "ES-PV",
+      "rows": 39148,
+      "metadata_source": "corpora/ES-PV/speeches.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 175,
+      "party_coverage": 0.9982119137631552,
+      "status_coverage": 0.9610197200367835,
+      "roles": [
+        [
+          "Chairperson",
+          21134
+        ],
+        [
+          "Regular",
+          18012
+        ],
+        [
+          "Guest",
+          2
+        ]
+      ],
+      "party_status": [
+        [
+          "Coalition",
+          27977
+        ],
+        [
+          "Opposition",
+          9645
+        ],
+        [
+          "-",
+          1526
+        ]
+      ],
+      "top_parties": [
+        [
+          "EAJ/PNV",
+          26575
+        ],
+        [
+          "EH Bildu",
+          3363
+        ],
+        [
+          "PSE-EE",
+          2748
+        ],
+        [
+          "PP",
+          2539
+        ],
+        [
+          "EP-IU",
+          1871
+        ],
+        [
+          "UPyD",
+          481
+        ],
+        [
+          "PP+Cs",
+          469
+        ],
+        [
+          "EzAn-IU",
+          384
+        ],
+        [
+          "Vox",
+          365
+        ],
+        [
+          "PP;PP+Cs",
+          283
+        ],
+        [
+          "-",
+          70
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "FI",
+      "rows": 146858,
+      "metadata_source": "corpora/FI/speeches.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 314,
+      "party_coverage": 0.9986177123479824,
+      "status_coverage": 0.9983861961895164,
+      "roles": [
+        [
+          "Regular",
+          116755
+        ],
+        [
+          "Chairperson",
+          30103
+        ]
+      ],
+      "party_status": [
+        [
+          "Coalition",
+          82348
+        ],
+        [
+          "Opposition",
+          64273
+        ],
+        [
+          "-",
+          237
+        ]
+      ],
+      "top_parties": [
+        [
+          "SDP",
+          32666
+        ],
+        [
+          "KESK",
+          31589
+        ],
+        [
+          "PS",
+          27463
+        ],
+        [
+          "KOK",
+          26574
+        ],
+        [
+          "VAS",
+          8783
+        ],
+        [
+          "VIHR",
+          7971
+        ],
+        [
+          "KD",
+          4677
+        ],
+        [
+          "RKP",
+          3736
+        ],
+        [
+          "SIN",
+          2948
+        ],
+        [
+          "-",
+          203
+        ],
+        [
+          "LIIK",
+          200
+        ],
+        [
+          "KP",
+          31
+        ],
+        [
+          "TL",
+          14
+        ],
+        [
+          "PV",
+          3
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "FR",
+      "rows": 714860,
+      "metadata_source": "corpora/FR/speeches.tsv.gz",
+      "speaker_id_coverage": 0.9751489802199031,
+      "unique_speaker_ids": 713,
+      "party_coverage": 0.8485521640600957,
+      "status_coverage": 0.7372772291077974,
+      "roles": [
+        [
+          "Regular",
+          595600
+        ],
+        [
+          "Chairperson",
+          93054
+        ],
+        [
+          "Guest",
+          26206
+        ]
+      ],
+      "party_status": [
+        [
+          "Opposition",
+          278568
+        ],
+        [
+          "Coalition",
+          248482
+        ],
+        [
+          "-",
+          187810
+        ]
+      ],
+      "top_parties": [
+        [
+          "LAREM",
+          208164
+        ],
+        [
+          "LR",
+          166607
+        ],
+        [
+          "-",
+          108264
+        ],
+        [
+          "FI",
+          42610
+        ],
+        [
+          "SOC",
+          39664
+        ],
+        [
+          "MODEM",
+          37143
+        ],
+        [
+          "GDR",
+          32288
+        ],
+        [
+          "DEM",
+          20740
+        ],
+        [
+          "UDI-AGIR",
+          20400
+        ],
+        [
+          "LT",
+          14145
+        ],
+        [
+          "NG",
+          9147
+        ],
+        [
+          "UDI_I",
+          4960
+        ],
+        [
+          "AGIR-E",
+          3175
+        ],
+        [
+          "UDI-A-I",
+          2246
+        ],
+        [
+          "LC",
+          2213
+        ],
+        [
+          "UDI-I",
+          2134
+        ],
+        [
+          "EDS",
+          949
+        ],
+        [
+          "RE",
+          11
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "GB",
+      "rows": 670912,
+      "metadata_source": "corpora/GB/analysis_metadata.tsv.gz",
+      "speaker_id_coverage": 0.9955344367070496,
+      "unique_speaker_ids": 1951,
+      "party_coverage": 0.9919557259372317,
+      "status_coverage": 0.26826021892588,
+      "roles": [
+        [
+          "Regular",
+          654567
+        ],
+        [
+          "Chairperson",
+          16345
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          490933
+        ],
+        [
+          "Opposition",
+          162760
+        ],
+        [
+          "Coalition",
+          17219
+        ]
+      ],
+      "top_parties": [
+        [
+          "CON",
+          388715
+        ],
+        [
+          "LAB",
+          161215
+        ],
+        [
+          "LD",
+          36955
+        ],
+        [
+          "SNP",
+          31888
+        ],
+        [
+          "CB",
+          19767
+        ],
+        [
+          "DUP",
+          7970
+        ],
+        [
+          "-",
+          3138
+        ],
+        [
+          "GP",
+          2834
+        ],
+        [
+          "PC",
+          2739
+        ],
+        [
+          "I",
+          2607
+        ],
+        [
+          "BI",
+          2378
+        ],
+        [
+          "NA",
+          2259
+        ],
+        [
+          "I;CON",
+          1766
+        ],
+        [
+          "LAB;NA",
+          1178
+        ],
+        [
+          "SDLP",
+          968
+        ],
+        [
+          "UUP",
+          774
+        ],
+        [
+          "UKIP",
+          490
+        ],
+        [
+          "A",
+          271
+        ],
+        [
+          "NA;CB",
+          268
+        ],
+        [
+          "SNP;I",
+          267
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "GR",
+      "rows": 342274,
+      "metadata_source": "corpora/GR/speeches.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 603,
+      "party_coverage": 0.9675961364287091,
+      "status_coverage": 0.8423806657823849,
+      "roles": [
+        [
+          "Regular",
+          220705
+        ],
+        [
+          "Chairperson",
+          121514
+        ],
+        [
+          "Guest",
+          55
+        ]
+      ],
+      "party_status": [
+        [
+          "Opposition",
+          198282
+        ],
+        [
+          "Coalition",
+          90043
+        ],
+        [
+          "-",
+          53949
+        ]
+      ],
+      "top_parties": [
+        [
+          "SY.RIZ.A.",
+          100915
+        ],
+        [
+          "N.D.",
+          87944
+        ],
+        [
+          "K.K.E.",
+          28240
+        ],
+        [
+          "DĪ.SY.",
+          27342
+        ],
+        [
+          "T.P.",
+          16758
+        ],
+        [
+          "E.K.",
+          13059
+        ],
+        [
+          "KIN.AL.",
+          12173
+        ],
+        [
+          "E.L.",
+          11742
+        ],
+        [
+          "Ch.A.",
+          11697
+        ],
+        [
+          "AN.EL.",
+          11112
+        ],
+        [
+          "-",
+          11091
+        ],
+        [
+          "MéRA25",
+          8322
+        ],
+        [
+          "PA.SO.K.",
+          1485
+        ],
+        [
+          "PA.SO.K.;DĪ.SY.",
+          170
+        ],
+        [
+          "PA.SO.K.;KIN.AL.",
+          133
+        ],
+        [
+          "PA.SO.K.;DĪ.SY.;KIN.AL.",
+          59
+        ],
+        [
+          "DĪM.AR",
+          19
+        ],
+        [
+          "LA.E.",
+          13
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "GRDEEP",
+      "rows": 1280918,
+      "metadata_source": "corpora/GRDEEP/analysis_metadata.tsv.gz",
+      "speaker_id_coverage": 0.0,
+      "unique_speaker_ids": 0,
+      "party_coverage": 0.9999008523574499,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Regular",
+          818283
+        ],
+        [
+          "Chairperson",
+          462635
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          1280918
+        ]
+      ],
+      "top_parties": [
+        [
+          "νεα δημοκρατια",
+          410593
+        ],
+        [
+          "πανελληνιο σοσιαλιστικο κινημα",
+          380270
+        ],
+        [
+          "συνασπισμος ριζοσπαστικης αριστερας",
+          144380
+        ],
+        [
+          "κομμουνιστικο κομμα ελλαδας",
+          89084
+        ],
+        [
+          "βουλη",
+          46595
+        ],
+        [
+          "συνασπισμος της αριστερας των κινηματων και της οικολογιας",
+          33090
+        ],
+        [
+          "δημοκρατικη συμπαραταξη (πανελληνιο σοσιαλιστικο κινημα - δημοκρατικη αριστερα)",
+          27023
+        ],
+        [
+          "λαικος ορθοδοξος συναγερμος",
+          24875
+        ],
+        [
+          "ανεξαρτητοι ελληνες - πανος καμμενος",
+          19288
+        ],
+        [
+          "εξωκοινοβουλευτικός",
+          16538
+        ],
+        [
+          "το ποταμι",
+          16536
+        ],
+        [
+          "λαικος συνδεσμος - χρυση αυγη",
+          15463
+        ],
+        [
+          "ενωση κεντρωων",
+          12247
+        ],
+        [
+          "ανεξαρτητοι ελληνες εθνικη πατριωτικη δημοκρατικη συμμαχια",
+          11001
+        ],
+        [
+          "δημοκρατικο κοινωνικο κινημα",
+          6056
+        ],
+        [
+          "κινημα αλλαγης",
+          5304
+        ],
+        [
+          "ανεξαρτητοι (εκτος κομματος)",
+          4938
+        ],
+        [
+          "ελληνικη λυση - κυριακος βελοπουλος",
+          4847
+        ],
+        [
+          "δημοκρατικη αριστερα",
+          4490
+        ],
+        [
+          "πολιτικη ανοιξη",
+          3623
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "HK",
+      "rows": 812954,
+      "metadata_source": "corpora/HK/analysis_metadata.tsv.gz",
+      "speaker_id_coverage": 0.0,
+      "unique_speaker_ids": 0,
+      "party_coverage": 0.0,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Regular",
+          468295
+        ],
+        [
+          "Chairperson",
+          344659
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          812954
+        ]
+      ],
+      "top_parties": [
+        [
+          "-",
+          812954
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "HR",
+      "rows": 504338,
+      "metadata_source": "corpora/HR/analysis_metadata.tsv.gz",
+      "speaker_id_coverage": 0.9857218769951898,
+      "unique_speaker_ids": 1032,
+      "party_coverage": 0.9326919645158604,
+      "status_coverage": 0.8500231987278373,
+      "roles": [
+        [
+          "Regular",
+          257753
+        ],
+        [
+          "Chairperson",
+          246585
+        ]
+      ],
+      "party_status": [
+        [
+          "Coalition",
+          277802
+        ],
+        [
+          "Opposition",
+          150897
+        ],
+        [
+          "-",
+          75639
+        ]
+      ],
+      "top_parties": [
+        [
+          "HDZ",
+          232922
+        ],
+        [
+          "SDP",
+          100067
+        ],
+        [
+          "nezavisni",
+          41205
+        ],
+        [
+          "-",
+          33946
+        ],
+        [
+          "MOST",
+          19589
+        ],
+        [
+          "HNS",
+          17866
+        ],
+        [
+          "HSS",
+          10621
+        ],
+        [
+          "HDSSB",
+          9136
+        ],
+        [
+          "IDS",
+          3932
+        ],
+        [
+          "Živi zid",
+          3725
+        ],
+        [
+          "GLAS",
+          3413
+        ],
+        [
+          "HSP",
+          2525
+        ],
+        [
+          "SDSS",
+          2470
+        ],
+        [
+          "HSLS",
+          2298
+        ],
+        [
+          "HSU",
+          2268
+        ],
+        [
+          "ZK",
+          2190
+        ],
+        [
+          "DP",
+          2126
+        ],
+        [
+          "PH",
+          1660
+        ],
+        [
+          "ORaH",
+          1515
+        ],
+        [
+          "Hrvatski laburisti",
+          1375
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "HU",
+      "rows": 116346,
+      "metadata_source": "corpora/HU/analysis_metadata.tsv.gz",
+      "speaker_id_coverage": 0.9998195038935589,
+      "unique_speaker_ids": 452,
+      "party_coverage": 0.932872638509274,
+      "status_coverage": 0.892028948137452,
+      "roles": [
+        [
+          "Chairperson",
+          58620
+        ],
+        [
+          "Regular",
+          50975
+        ],
+        [
+          "Guest",
+          6751
+        ]
+      ],
+      "party_status": [
+        [
+          "Coalition",
+          63015
+        ],
+        [
+          "Opposition",
+          40769
+        ],
+        [
+          "-",
+          12562
+        ]
+      ],
+      "top_parties": [
+        [
+          "Fidesz-frakció",
+          43217
+        ],
+        [
+          "KNDP-frakció",
+          20355
+        ],
+        [
+          "JOBBIK-frakció",
+          15260
+        ],
+        [
+          "MSZP-frakció",
+          15140
+        ],
+        [
+          "-",
+          7810
+        ],
+        [
+          "LMP-frakció",
+          5192
+        ],
+        [
+          "DK-frakció",
+          2882
+        ],
+        [
+          "Fidesz",
+          1855
+        ],
+        [
+          "Párbeszéd-frakció",
+          1337
+        ],
+        [
+          "Mi Hazánk-frakció",
+          990
+        ],
+        [
+          "KDNP",
+          830
+        ],
+        [
+          "DK",
+          372
+        ],
+        [
+          "Momentum-frakció",
+          307
+        ],
+        [
+          "MNOÖ",
+          162
+        ],
+        [
+          "Mi Hazánk",
+          125
+        ],
+        [
+          "MSZP",
+          116
+        ],
+        [
+          "JOBBIK",
+          93
+        ],
+        [
+          "EGYÜTT",
+          83
+        ],
+        [
+          "MLP",
+          79
+        ],
+        [
+          "LMP",
+          61
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "IL",
+      "rows": 2478342,
+      "metadata_source": "corpora/IL/analysis_metadata.tsv.gz",
+      "speaker_id_coverage": 0.9610772040339872,
+      "unique_speaker_ids": 637,
+      "party_coverage": 0.912000038735574,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Regular",
+          1680807
+        ],
+        [
+          "Chairperson",
+          797535
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          2478342
+        ]
+      ],
+      "top_parties": [
+        [
+          "הליכוד",
+          522109
+        ],
+        [
+          "מפלגת העבודה הישראלית",
+          221743
+        ],
+        [
+          "-",
+          218094
+        ],
+        [
+          "התאחדות הספרדים שומרי תורה - תנועת ש\"ס",
+          201586
+        ],
+        [
+          "מרצ",
+          125115
+        ],
+        [
+          "קדימה",
+          94110
+        ],
+        [
+          "יהדות התורה",
+          88530
+        ],
+        [
+          "ליכוד-גשר-צומת",
+          79028
+        ],
+        [
+          "יש עתיד",
+          72231
+        ],
+        [
+          "המחנה הציוני",
+          63460
+        ],
+        [
+          "עבודה-מימד",
+          55224
+        ],
+        [
+          "ישראל ביתנו",
+          51373
+        ],
+        [
+          "מפלגה דתית לאומית",
+          45679
+        ],
+        [
+          "חזית דמוקרטית לשלום ושוויון",
+          41545
+        ],
+        [
+          "ישראל אחת (2)",
+          37874
+        ],
+        [
+          "רשימה ערבית מאוחדת",
+          37691
+        ],
+        [
+          "הרשימה המשותפת (חד\"ש, רע\"מ, בל\"ד, תע\"ל)",
+          33952
+        ],
+        [
+          "שינוי - התנועה החילונית",
+          30674
+        ],
+        [
+          "איחוד לאומי",
+          26077
+        ],
+        [
+          "כחול לבן",
+          23143
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "IS",
+      "rows": 95286,
+      "metadata_source": "corpora/IS/speeches.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 261,
+      "party_coverage": 0.886740969292446,
+      "status_coverage": 0.33622987637218477,
+      "roles": [
+        [
+          "Regular",
+          89571
+        ],
+        [
+          "Chairperson",
+          5713
+        ],
+        [
+          "Guest",
+          2
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          63248
+        ],
+        [
+          "Coalition",
+          32038
+        ]
+      ],
+      "top_parties": [
+        [
+          "Vg",
+          15881
+        ],
+        [
+          "S",
+          14731
+        ],
+        [
+          "Sf",
+          12720
+        ],
+        [
+          "P",
+          10950
+        ],
+        [
+          "-",
+          10792
+        ],
+        [
+          "M",
+          10435
+        ],
+        [
+          "F",
+          9302
+        ],
+        [
+          "V",
+          4842
+        ],
+        [
+          "Bf",
+          2986
+        ],
+        [
+          "Flf",
+          2647
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "IT",
+      "rows": 172796,
+      "metadata_source": "corpora/IT/speeches.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 740,
+      "party_coverage": 0.9569318734229959,
+      "status_coverage": 0.688465010764138,
+      "roles": [
+        [
+          "Regular",
+          89226
+        ],
+        [
+          "Chairperson",
+          79634
+        ],
+        [
+          "Guest",
+          3936
+        ]
+      ],
+      "party_status": [
+        [
+          "Coalition",
+          67137
+        ],
+        [
+          "-",
+          53832
+        ],
+        [
+          "Opposition",
+          51827
+        ]
+      ],
+      "top_parties": [
+        [
+          "PD",
+          48640
+        ],
+        [
+          "LN-Aut",
+          17954
+        ],
+        [
+          "PdL",
+          16343
+        ],
+        [
+          "M5S.1",
+          15538
+        ],
+        [
+          "FI-BP",
+          11750
+        ],
+        [
+          "Misto",
+          10332
+        ],
+        [
+          "L-SP",
+          9674
+        ],
+        [
+          "M5S.2",
+          9252
+        ],
+        [
+          "-",
+          7442
+        ],
+        [
+          "FdI",
+          6511
+        ],
+        [
+          "NCD",
+          2517
+        ],
+        [
+          "SCpI",
+          2409
+        ],
+        [
+          "GAL",
+          1976
+        ],
+        [
+          "FI-PdL XVII",
+          1740
+        ],
+        [
+          "IV-PSI",
+          1395
+        ],
+        [
+          "AL-A",
+          1365
+        ],
+        [
+          "CRi",
+          1134
+        ],
+        [
+          "Aut (SVP, UV, PATT, UPT)-PSI-MAIE",
+          1114
+        ],
+        [
+          "Aut (SVP, UV, PATT, UPT) - PSI",
+          1111
+        ],
+        [
+          "AP (NCD-UDC)",
+          847
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "LV",
+      "rows": 162782,
+      "metadata_source": "corpora/LV/speeches.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 234,
+      "party_coverage": 0.4919032816896217,
+      "status_coverage": 0.8802324581341917,
+      "roles": [
+        [
+          "Chairperson",
+          82035
+        ],
+        [
+          "Regular",
+          78763
+        ],
+        [
+          "Guest",
+          1984
+        ]
+      ],
+      "party_status": [
+        [
+          "Coalition",
+          127857
+        ],
+        [
+          "-",
+          19496
+        ],
+        [
+          "Opposition",
+          15429
+        ]
+      ],
+      "top_parties": [
+        [
+          "NA",
+          66530
+        ],
+        [
+          "ZZS",
+          16994
+        ],
+        [
+          "-",
+          16179
+        ],
+        [
+          "JK",
+          16121
+        ],
+        [
+          "VIENOTĪBA",
+          12513
+        ],
+        [
+          "AP",
+          9337
+        ],
+        [
+          "SASKAŅA",
+          9231
+        ],
+        [
+          "JV",
+          7663
+        ],
+        [
+          "KPV-LV",
+          4510
+        ],
+        [
+          "LRA",
+          1907
+        ],
+        [
+          "NSL",
+          1797
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "NL",
+      "rows": 609248,
+      "metadata_source": "corpora/NL/speeches.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 583,
+      "party_coverage": 0.986832948159042,
+      "status_coverage": 0.7005981143967646,
+      "roles": [
+        [
+          "Regular",
+          404790
+        ],
+        [
+          "Chairperson",
+          163659
+        ],
+        [
+          "Guest",
+          40799
+        ]
+      ],
+      "party_status": [
+        [
+          "Coalition",
+          254077
+        ],
+        [
+          "-",
+          182410
+        ],
+        [
+          "Opposition",
+          172761
+        ]
+      ],
+      "top_parties": [
+        [
+          "PvdA",
+          151527
+        ],
+        [
+          "VVD",
+          117845
+        ],
+        [
+          "D66",
+          82854
+        ],
+        [
+          "CDA",
+          56496
+        ],
+        [
+          "SP",
+          43158
+        ],
+        [
+          "GL",
+          32458
+        ],
+        [
+          "PVV",
+          31799
+        ],
+        [
+          "CU",
+          24038
+        ],
+        [
+          "PvdD",
+          12596
+        ],
+        [
+          "SGP",
+          12194
+        ],
+        [
+          "DENK",
+          8498
+        ],
+        [
+          "-",
+          8022
+        ],
+        [
+          "FvD",
+          7748
+        ],
+        [
+          "50PLUS",
+          7713
+        ],
+        [
+          "BBB",
+          1857
+        ],
+        [
+          "DENK;GKÖ",
+          1776
+        ],
+        [
+          "Van Haga",
+          1085
+        ],
+        [
+          "Bontes/Van Klaveren",
+          1039
+        ],
+        [
+          "Omtzigt",
+          920
+        ],
+        [
+          "BIJ1",
+          825
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "NO",
+      "rows": 398809,
+      "metadata_source": "corpora/NO/speeches.tsv.gz",
+      "speaker_id_coverage": 0.9951079338731071,
+      "unique_speaker_ids": 1106,
+      "party_coverage": 0.9951079338731071,
+      "status_coverage": 0.4631991755451858,
+      "roles": [
+        [
+          "Regular",
+          275017
+        ],
+        [
+          "Chairperson",
+          123792
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          214081
+        ],
+        [
+          "Coalition",
+          184728
+        ]
+      ],
+      "top_parties": [
+        [
+          "A",
+          121318
+        ],
+        [
+          "H",
+          85699
+        ],
+        [
+          "FrP",
+          64469
+        ],
+        [
+          "Sp",
+          37253
+        ],
+        [
+          "SV",
+          36482
+        ],
+        [
+          "KrF",
+          29530
+        ],
+        [
+          "V",
+          18336
+        ],
+        [
+          "-",
+          1951
+        ],
+        [
+          "MDG",
+          1684
+        ],
+        [
+          "R",
+          1667
+        ],
+        [
+          "TF",
+          402
+        ],
+        [
+          "PF",
+          18
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "PL",
+      "rows": 228326,
+      "metadata_source": "corpora/PL/analysis_metadata.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 1209,
+      "party_coverage": 0.81366116867987,
+      "status_coverage": 0.7707444618659285,
+      "roles": [
+        [
+          "Regular",
+          107876
+        ],
+        [
+          "Chairperson",
+          105883
+        ],
+        [
+          "Guest",
+          14567
+        ]
+      ],
+      "party_status": [
+        [
+          "Opposition",
+          97918
+        ],
+        [
+          "Coalition",
+          78063
+        ],
+        [
+          "-",
+          52345
+        ]
+      ],
+      "top_parties": [
+        [
+          "PiS",
+          78350
+        ],
+        [
+          "KO",
+          69043
+        ],
+        [
+          "-",
+          42546
+        ],
+        [
+          "Lewica",
+          12638
+        ],
+        [
+          "KP-PSL",
+          12474
+        ],
+        [
+          "Kukiz15",
+          9613
+        ],
+        [
+          "Konfederacja",
+          2384
+        ],
+        [
+          "Teraz",
+          502
+        ],
+        [
+          "UPR",
+          485
+        ],
+        [
+          "PrzywrócićPrawo",
+          291
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "PSAT",
+      "rows": 199481,
+      "metadata_source": "corpora/PSAT/speeches.tsv.gz",
+      "speaker_id_coverage": 0.0,
+      "unique_speaker_ids": 0,
+      "party_coverage": 0.4500378482161208,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Chairperson",
+          109555
+        ],
+        [
+          "Regular",
+          89926
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          199481
+        ]
+      ],
+      "top_parties": [
+        [
+          "nan",
+          109707
+        ],
+        [
+          "SPÖ",
+          24747
+        ],
+        [
+          "ÖVP",
+          24063
+        ],
+        [
+          "FPÖ",
+          17308
+        ],
+        [
+          "Grüne",
+          12455
+        ],
+        [
+          "BZÖ",
+          4170
+        ],
+        [
+          "LIF",
+          1942
+        ],
+        [
+          "NEOS",
+          1866
+        ],
+        [
+          "independent",
+          1555
+        ],
+        [
+          "STRONACH",
+          1322
+        ],
+        [
+          "PILZ",
+          214
+        ],
+        [
+          "JETZT",
+          80
+        ],
+        [
+          "Jetzt – Liste PILZ",
+          52
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "PSCZ",
+      "rows": 329135,
+      "metadata_source": "corpora/PSCZ/speeches.tsv.gz",
+      "speaker_id_coverage": 0.0,
+      "unique_speaker_ids": 0,
+      "party_coverage": 1.0,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Chairperson",
+          173900
+        ],
+        [
+          "Regular",
+          155235
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          329135
+        ]
+      ],
+      "top_parties": [
+        [
+          "ODS",
+          98520
+        ],
+        [
+          "ČSSD",
+          98220
+        ],
+        [
+          "KSČM",
+          35830
+        ],
+        [
+          "KDU-ČSL",
+          32639
+        ],
+        [
+          "other",
+          13334
+        ],
+        [
+          "TOP 09 a Starostové",
+          10912
+        ],
+        [
+          "ODA",
+          8169
+        ],
+        [
+          "TOP09",
+          7999
+        ],
+        [
+          "ANO",
+          4302
+        ],
+        [
+          "VV",
+          4194
+        ],
+        [
+          "US",
+          2821
+        ],
+        [
+          "Nezařazení",
+          2290
+        ],
+        [
+          "SPR-RSČ",
+          2276
+        ],
+        [
+          "KDS",
+          2271
+        ],
+        [
+          "Úsvit",
+          1541
+        ],
+        [
+          "US-DEU",
+          1208
+        ],
+        [
+          "LB",
+          1116
+        ],
+        [
+          "ČMUS",
+          543
+        ],
+        [
+          "LSU",
+          464
+        ],
+        [
+          "LSNS",
+          179
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "PSDK",
+      "rows": 772180,
+      "metadata_source": "corpora/PSDK/speeches.tsv.gz",
+      "speaker_id_coverage": 0.0,
+      "unique_speaker_ids": 0,
+      "party_coverage": 0.5947952549923593,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Regular",
+          459289
+        ],
+        [
+          "Chairperson",
+          312891
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          772180
+        ]
+      ],
+      "top_parties": [
+        [
+          "nan",
+          312891
+        ],
+        [
+          "S",
+          92651
+        ],
+        [
+          "V",
+          92381
+        ],
+        [
+          "DF",
+          58199
+        ],
+        [
+          "EL",
+          54971
+        ],
+        [
+          "SF",
+          47481
+        ],
+        [
+          "KF",
+          41518
+        ],
+        [
+          "RV",
+          34322
+        ],
+        [
+          "LA",
+          14804
+        ],
+        [
+          "ALT",
+          5819
+        ],
+        [
+          "KRF",
+          4769
+        ],
+        [
+          "CD",
+          3363
+        ],
+        [
+          "FP",
+          1693
+        ],
+        [
+          "KD",
+          1460
+        ],
+        [
+          "UP",
+          1198
+        ],
+        [
+          "IA",
+          933
+        ],
+        [
+          "FRI",
+          918
+        ],
+        [
+          "UFG",
+          891
+        ],
+        [
+          "T",
+          634
+        ],
+        [
+          "NY",
+          591
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "PSES",
+      "rows": 262276,
+      "metadata_source": "corpora/PSES/speeches.tsv.gz",
+      "speaker_id_coverage": 0.0,
+      "unique_speaker_ids": 0,
+      "party_coverage": 0.40860391343470237,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Chairperson",
+          153759
+        ],
+        [
+          "Regular",
+          108517
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          262276
+        ]
+      ],
+      "top_parties": [
+        [
+          "nan",
+          155109
+        ],
+        [
+          "GPP",
+          32420
+        ],
+        [
+          "GPSOE",
+          28302
+        ],
+        [
+          "GMX",
+          13881
+        ],
+        [
+          "GC-CiU",
+          7916
+        ],
+        [
+          "GV EAJ-PNV",
+          4737
+        ],
+        [
+          "GIU",
+          4084
+        ],
+        [
+          "GIP",
+          2289
+        ],
+        [
+          "GER-IU-ICV",
+          1784
+        ],
+        [
+          "GV-PNV",
+          1722
+        ],
+        [
+          "GUPyD",
+          1670
+        ],
+        [
+          "GCUP-EC-EM",
+          1619
+        ],
+        [
+          "GCC",
+          1613
+        ],
+        [
+          "GIU-ICV",
+          1446
+        ],
+        [
+          "GER-ERC",
+          1377
+        ],
+        [
+          "GCs",
+          1197
+        ],
+        [
+          "GER",
+          856
+        ],
+        [
+          "GCC-NC",
+          200
+        ],
+        [
+          "GC-DL",
+          54
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "PSGB",
+      "rows": 1956222,
+      "metadata_source": "corpora/PSGB/speeches.tsv.gz",
+      "speaker_id_coverage": 0.0,
+      "unique_speaker_ids": 0,
+      "party_coverage": 0.9509825571944288,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Regular",
+          1856596
+        ],
+        [
+          "Chairperson",
+          99626
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          1956222
+        ]
+      ],
+      "top_parties": [
+        [
+          "Con",
+          878079
+        ],
+        [
+          "Lab",
+          754895
+        ],
+        [
+          "LibDem",
+          126912
+        ],
+        [
+          "nan",
+          95889
+        ],
+        [
+          "SNP",
+          41833
+        ],
+        [
+          "DUP",
+          16542
+        ],
+        [
+          "PlaidCymru",
+          10462
+        ],
+        [
+          "other",
+          9174
+        ],
+        [
+          "UUP",
+          9097
+        ],
+        [
+          "SDLP",
+          4693
+        ],
+        [
+          "Independent",
+          4561
+        ],
+        [
+          "GPEW",
+          1786
+        ],
+        [
+          "Change UK",
+          434
+        ],
+        [
+          "APNI",
+          433
+        ],
+        [
+          "UKIP",
+          405
+        ],
+        [
+          "UKUP",
+          375
+        ],
+        [
+          "UPUP",
+          286
+        ],
+        [
+          "Respect",
+          155
+        ],
+        [
+          "SDP",
+          152
+        ],
+        [
+          "The Independents",
+          41
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "PSNL",
+      "rows": 1143360,
+      "metadata_source": "corpora/PSNL/speeches.tsv.gz",
+      "speaker_id_coverage": 0.0,
+      "unique_speaker_ids": 0,
+      "party_coverage": 0.9023658340330255,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Regular",
+          966776
+        ],
+        [
+          "Chairperson",
+          176584
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          1143360
+        ]
+      ],
+      "top_parties": [
+        [
+          "VVD",
+          168275
+        ],
+        [
+          "PvdA",
+          165515
+        ],
+        [
+          "CDA",
+          161799
+        ],
+        [
+          "other",
+          131338
+        ],
+        [
+          "nan",
+          111631
+        ],
+        [
+          "D66",
+          103579
+        ],
+        [
+          "SP",
+          87637
+        ],
+        [
+          "GL",
+          81225
+        ],
+        [
+          "PVV",
+          38494
+        ],
+        [
+          "CU",
+          34177
+        ],
+        [
+          "SGP",
+          23460
+        ],
+        [
+          "PvdD",
+          10242
+        ],
+        [
+          "LPF",
+          6573
+        ],
+        [
+          "RPF",
+          5860
+        ],
+        [
+          "GPV",
+          5279
+        ],
+        [
+          "50PLUS",
+          3221
+        ],
+        [
+          "DENK",
+          3021
+        ],
+        [
+          "FvD",
+          2034
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "PSNZ",
+      "rows": 925759,
+      "metadata_source": "corpora/PSNZ/speeches.tsv.gz",
+      "speaker_id_coverage": 0.0,
+      "unique_speaker_ids": 0,
+      "party_coverage": 0.8659197480121716,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Regular",
+          801659
+        ],
+        [
+          "Chairperson",
+          124100
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          925759
+        ]
+      ],
+      "top_parties": [
+        [
+          "National",
+          329562
+        ],
+        [
+          "Labour",
+          325684
+        ],
+        [
+          "nan",
+          124126
+        ],
+        [
+          "NZ First",
+          53848
+        ],
+        [
+          "ACT",
+          32087
+        ],
+        [
+          "Green",
+          28119
+        ],
+        [
+          "Alliance",
+          13059
+        ],
+        [
+          "United Future",
+          6880
+        ],
+        [
+          "Maori",
+          5456
+        ],
+        [
+          "Progressive",
+          2001
+        ],
+        [
+          "United NZ",
+          1635
+        ],
+        [
+          "Independent",
+          981
+        ],
+        [
+          "Mauri Pacific",
+          806
+        ],
+        [
+          "NewLabour",
+          417
+        ],
+        [
+          "Christian Democrat Party",
+          264
+        ],
+        [
+          "Te Tawharau",
+          241
+        ],
+        [
+          "Mana",
+          189
+        ],
+        [
+          "Liberal",
+          172
+        ],
+        [
+          "Conservative Party",
+          135
+        ],
+        [
+          "Future",
+          46
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "PSSE",
+      "rows": 365560,
+      "metadata_source": "corpora/PSSE/speeches.tsv.gz",
+      "speaker_id_coverage": 0.0,
+      "unique_speaker_ids": 0,
+      "party_coverage": 0.9870582120582121,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Regular",
+          361530
+        ],
+        [
+          "Chairperson",
+          4030
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          365560
+        ]
+      ],
+      "top_parties": [
+        [
+          "S",
+          115764
+        ],
+        [
+          "M",
+          70484
+        ],
+        [
+          "V",
+          34953
+        ],
+        [
+          "FP",
+          34219
+        ],
+        [
+          "C",
+          33871
+        ],
+        [
+          "KD",
+          29490
+        ],
+        [
+          "MP",
+          29447
+        ],
+        [
+          "SD",
+          7278
+        ],
+        [
+          "nan",
+          4731
+        ],
+        [
+          "NYD",
+          2962
+        ],
+        [
+          "L",
+          2361
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "PT",
+      "rows": 248577,
+      "metadata_source": "corpora/PT/speeches.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 753,
+      "party_coverage": 0.9989460006356179,
+      "status_coverage": 0.9923363786673747,
+      "roles": [
+        [
+          "Regular",
+          179711
+        ],
+        [
+          "Chairperson",
+          68862
+        ],
+        [
+          "Guest",
+          4
+        ]
+      ],
+      "party_status": [
+        [
+          "Opposition",
+          152107
+        ],
+        [
+          "Coalition",
+          94565
+        ],
+        [
+          "-",
+          1905
+        ]
+      ],
+      "top_parties": [
+        [
+          "GP-PS",
+          87370
+        ],
+        [
+          "GP-PSD",
+          54499
+        ],
+        [
+          "GP-PCP",
+          29051
+        ],
+        [
+          "GP-BE",
+          25945
+        ],
+        [
+          "GP-CDS-PP",
+          21721
+        ],
+        [
+          "GP-CH",
+          12670
+        ],
+        [
+          "GP-IL",
+          6036
+        ],
+        [
+          "GP-PEV",
+          3782
+        ],
+        [
+          "GP-PAN",
+          3552
+        ],
+        [
+          "GP-L",
+          1924
+        ],
+        [
+          "Independente",
+          1094
+        ],
+        [
+          "CDS-PP",
+          474
+        ],
+        [
+          "-",
+          262
+        ],
+        [
+          "Não-inscrito",
+          195
+        ],
+        [
+          "PSD",
+          2
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "RS",
+      "rows": 316069,
+      "metadata_source": "corpora/RS/analysis_metadata.tsv.gz",
+      "speaker_id_coverage": 0.9994526511616134,
+      "unique_speaker_ids": 1492,
+      "party_coverage": 0.9548136641049897,
+      "status_coverage": 0.9398928714932498,
+      "roles": [
+        [
+          "Chairperson",
+          159913
+        ],
+        [
+          "Regular",
+          156156
+        ]
+      ],
+      "party_status": [
+        [
+          "Coalition",
+          231950
+        ],
+        [
+          "Opposition",
+          65121
+        ],
+        [
+          "-",
+          18998
+        ]
+      ],
+      "top_parties": [
+        [
+          "SNS",
+          76108
+        ],
+        [
+          "SRS",
+          42950
+        ],
+        [
+          "SPS",
+          38683
+        ],
+        [
+          "DS",
+          33253
+        ],
+        [
+          "DOS",
+          20821
+        ],
+        [
+          "G17",
+          20748
+        ],
+        [
+          "-",
+          14282
+        ],
+        [
+          "SDPS",
+          10528
+        ],
+        [
+          "DSS",
+          9485
+        ],
+        [
+          "PUPS",
+          7310
+        ],
+        [
+          "SPO",
+          5385
+        ],
+        [
+          "LDP",
+          4243
+        ],
+        [
+          "Nova",
+          3475
+        ],
+        [
+          "NS",
+          3036
+        ],
+        [
+          "SDS",
+          2990
+        ],
+        [
+          "NSS",
+          2351
+        ],
+        [
+          "Dveri",
+          2251
+        ],
+        [
+          "DJB",
+          1983
+        ],
+        [
+          "SVM",
+          1836
+        ],
+        [
+          "JS",
+          1643
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "SE",
+      "rows": 84662,
+      "metadata_source": "corpora/SE/speeches.tsv.gz",
+      "speaker_id_coverage": 0.9855188868677801,
+      "unique_speaker_ids": 613,
+      "party_coverage": 0.9787035505894026,
+      "status_coverage": 0.39793531926956605,
+      "roles": [
+        [
+          "Regular",
+          84662
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          50972
+        ],
+        [
+          "Coalition",
+          33690
+        ]
+      ],
+      "top_parties": [
+        [
+          "S",
+          27922
+        ],
+        [
+          "M",
+          15245
+        ],
+        [
+          "MP",
+          8650
+        ],
+        [
+          "SD",
+          7904
+        ],
+        [
+          "V",
+          6709
+        ],
+        [
+          "KD",
+          5664
+        ],
+        [
+          "C",
+          5593
+        ],
+        [
+          "L",
+          4765
+        ],
+        [
+          "-",
+          1803
+        ],
+        [
+          "MP;Q61791721",
+          146
+        ],
+        [
+          "MP;Q10585380",
+          121
+        ],
+        [
+          "SD;M",
+          72
+        ],
+        [
+          "Q50383811",
+          36
+        ],
+        [
+          "S;SD",
+          13
+        ],
+        [
+          "Q50383811;M",
+          12
+        ],
+        [
+          "C;Q3360009",
+          7
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "SI",
+      "rows": 311354,
+      "metadata_source": "corpora/SI/speeches.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 973,
+      "party_coverage": 0.9377942791806111,
+      "status_coverage": 0.8898681243857474,
+      "roles": [
+        [
+          "Chairperson",
+          157584
+        ],
+        [
+          "Regular",
+          153770
+        ]
+      ],
+      "party_status": [
+        [
+          "Coalition",
+          180092
+        ],
+        [
+          "Opposition",
+          96972
+        ],
+        [
+          "-",
+          34290
+        ]
+      ],
+      "top_parties": [
+        [
+          "SDS",
+          63347
+        ],
+        [
+          "DeSUS",
+          38613
+        ],
+        [
+          "SD",
+          38269
+        ],
+        [
+          "LDS",
+          29246
+        ],
+        [
+          "SMC",
+          21156
+        ],
+        [
+          "-",
+          19368
+        ],
+        [
+          "SNS",
+          14198
+        ],
+        [
+          "NSi",
+          13601
+        ],
+        [
+          "Zares",
+          13065
+        ],
+        [
+          "ZLSD",
+          11940
+        ],
+        [
+          "SLS",
+          8784
+        ],
+        [
+          "LMŠ",
+          8372
+        ],
+        [
+          "PS",
+          7208
+        ],
+        [
+          "DL",
+          5525
+        ],
+        [
+          "Levica",
+          4802
+        ],
+        [
+          "NP",
+          4436
+        ],
+        [
+          "ZL",
+          2434
+        ],
+        [
+          "SAB",
+          1978
+        ],
+        [
+          "Lipa",
+          1643
+        ],
+        [
+          "NeP",
+          822
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "TR",
+      "rows": 681052,
+      "metadata_source": "corpora/TR/analysis_metadata.tsv.gz",
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 1338,
+      "party_coverage": 0.9982409566376723,
+      "status_coverage": 0.9659556098506429,
+      "roles": [
+        [
+          "Regular",
+          486197
+        ],
+        [
+          "Chairperson",
+          194642
+        ],
+        [
+          "Guest",
+          213
+        ]
+      ],
+      "party_status": [
+        [
+          "Opposition",
+          371821
+        ],
+        [
+          "Coalition",
+          286045
+        ],
+        [
+          "-",
+          23186
+        ]
+      ],
+      "top_parties": [
+        [
+          "AKP",
+          286045
+        ],
+        [
+          "CHP",
+          201425
+        ],
+        [
+          "HDP",
+          94447
+        ],
+        [
+          "MHP",
+          78278
+        ],
+        [
+          "IYI",
+          15246
+        ],
+        [
+          "BDP",
+          2201
+        ],
+        [
+          "-",
+          1198
+        ],
+        [
+          "TIP",
+          693
+        ],
+        [
+          "Saadet",
+          413
+        ],
+        [
+          "EMEP",
+          276
+        ],
+        [
+          "BBP",
+          199
+        ],
+        [
+          "BDP;DBP",
+          189
+        ],
+        [
+          "DBP",
+          113
+        ],
+        [
+          "Memleket",
+          107
+        ],
+        [
+          "DP",
+          76
+        ],
+        [
+          "ANAP",
+          69
+        ],
+        [
+          "DEVA",
+          68
+        ],
+        [
+          "Zafer",
+          5
+        ],
+        [
+          "DYP",
+          3
+        ],
+        [
+          "eParti",
+          1
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "TR50",
+      "rows": 414258,
+      "metadata_source": "corpora/TR50/analysis_metadata.tsv.gz",
+      "speaker_id_coverage": 0.5446388482539867,
+      "unique_speaker_ids": 6555,
+      "party_coverage": 0.5441222619720077,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Regular",
+          414258
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          414258
+        ]
+      ],
+      "top_parties": [
+        [
+          "-",
+          188851
+        ],
+        [
+          "CHP",
+          68990
+        ],
+        [
+          "AKP",
+          39352
+        ],
+        [
+          "MHP",
+          17773
+        ],
+        [
+          "ANAP",
+          13683
+        ],
+        [
+          "HDP",
+          12972
+        ],
+        [
+          "DYP",
+          11394
+        ],
+        [
+          "RP",
+          9618
+        ],
+        [
+          "AP",
+          8995
+        ],
+        [
+          "IYI",
+          6855
+        ],
+        [
+          "DP",
+          6636
+        ],
+        [
+          "SHP",
+          5276
+        ],
+        [
+          "DSP",
+          4217
+        ],
+        [
+          "BAG",
+          3972
+        ],
+        [
+          "FP",
+          3636
+        ],
+        [
+          "HP_83",
+          2821
+        ],
+        [
+          "BAGIMSIZ",
+          1723
+        ],
+        [
+          "MDP",
+          1316
+        ],
+        [
+          "HP",
+          990
+        ],
+        [
+          "MSP",
+          895
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "UA",
+      "rows": 429437,
+      "metadata_source": "corpora/UA/analysis_metadata.tsv.gz",
+      "speaker_id_coverage": 0.9999534273944723,
+      "unique_speaker_ids": 2526,
+      "party_coverage": 0.9162205399162159,
+      "status_coverage": 0.44761862624785476,
+      "roles": [
+        [
+          "Regular",
+          213321
+        ],
+        [
+          "Chairperson",
+          207736
+        ],
+        [
+          "Guest",
+          8380
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          237213
+        ],
+        [
+          "Coalition",
+          100050
+        ],
+        [
+          "Opposition",
+          92174
+        ]
+      ],
+      "top_parties": [
+        [
+          "-",
+          35978
+        ],
+        [
+          "frPR",
+          26220
+        ],
+        [
+          "NF",
+          25483
+        ],
+        [
+          "CPU",
+          25182
+        ],
+        [
+          "frCPU",
+          23766
+        ],
+        [
+          "bZaEdU",
+          22766
+        ],
+        [
+          "BPP",
+          21540
+        ],
+        [
+          "frNUNS",
+          20346
+        ],
+        [
+          "frBYuT",
+          19727
+        ],
+        [
+          "SN",
+          19027
+        ],
+        [
+          "frNP10",
+          16661
+        ],
+        [
+          "frBPP",
+          15355
+        ],
+        [
+          "bLytvyn",
+          14667
+        ],
+        [
+          "frBatkivshchyna",
+          13858
+        ],
+        [
+          "frSPU",
+          12151
+        ],
+        [
+          "frNU02",
+          11245
+        ],
+        [
+          "Samopomich",
+          8738
+        ],
+        [
+          "frSN",
+          8563
+        ],
+        [
+          "frNF",
+          7980
+        ],
+        [
+          "PR",
+          7714
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "ZA",
+      "rows": 152834,
+      "metadata_source": "corpora/ZA/analysis_metadata.tsv.gz",
+      "speaker_id_coverage": 0.0,
+      "unique_speaker_ids": 0,
+      "party_coverage": 0.0,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Regular",
+          128029
+        ],
+        [
+          "Chairperson",
+          24805
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          152834
+        ]
+      ],
+      "top_parties": [
+        [
+          "-",
+          152834
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "allparl-speaker-identity-validation-v1",
+  "corpora": [
+    "AT",
+    "BA",
+    "BE",
+    "BG",
+    "CZ",
+    "DK",
+    "ES",
+    "ES-CT",
+    "ES-GA",
+    "ES-PV",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IT",
+    "LV",
+    "NL",
+    "PL",
+    "PT",
+    "RS",
+    "SI",
+    "TR",
+    "UA"
+  ],
+  "corpus_count": 25,
+  "design": {
+    "window": 36,
+    "minlen": 50,
+    "nperm": 200
+  },
+  "execution": {
+    "local_mac": [
+      "AT",
+      "BA",
+      "BE",
+      "BG",
+      "CZ",
+      "DK",
+      "ES",
+      "ES-CT",
+      "ES-GA",
+      "ES-PV",
+      "FI",
+      "FR",
+      "GR",
+      "IT",
+      "LV",
+      "NL",
+      "PT",
+      "SI"
+    ],
+    "akdeniz_niced_single_core": [
+      "GB"
+    ],
+    "orchard_slurm": [
+      "HR",
+      "HU",
+      "PL",
+      "RS",
+      "TR",
+      "UA"
+    ]
+  },
+  "verified_local_input_files": 90,
+  "remote_input_hash_records": 35,
+  "empty_optional_outputs": 24,
+  "frozen_files": 253,
+  "freeze_manifest": "results/speaker_identity/PRODUCTION_FILES.tsv",
+  "freeze_manifest_sha256": "90faeac30c1f58bcd8c9994c2fa6bcca0d7a18927b36e1af50b30d49063817ef",
+  "status": "PASS"
+}

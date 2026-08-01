@@ -1,0 +1,571 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=.72in,columnsep=.24in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,array}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{placeins}
+\usepackage{balance}
+\setlength{\emergencystretch}{1em}
+\hypersetup{colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,
+  urlcolor=blue!45!black,
+  pdftitle={Who Gets to Innovate? Novelty and Propagation across 24 Parliaments}}
+\setlist{nosep,leftmargin=*}
+\captionsetup{font=small,labelfont=bf}
+\renewcommand{\dbltopfraction}{.95}
+\renewcommand{\dblfloatpagefraction}{.75}
+\renewcommand{\textfraction}{.05}
+\setcounter{dbltopnumber}{2}
+\input{tables/results_macros.tex}
+\newcommand{\N}{\ensuremath{N}}
+\newcommand{\R}{\ensuremath{R}}
+\newcommand{\D}{\ensuremath{D}}
+\newcommand{\G}{\ensuremath{\Gamma}}
+
+\title{\textbf{Who Gets to Innovate?}\\
+The Political Division of Novelty and Propagation\\
+across 24 Parliaments}
+\author{ALL\_PARL Project Working Paper}
+\date{1 August 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Collective problem solving requires both exploration and selective propagation,
+but political institutions may assign those functions to different actors. We
+extend the information-theoretic novelty--resonance framework developed for the
+French Revolution to \SelectedSpeechN{} speeches in \SystemN{} modern
+legislatures. For government coalitions, opposition parties, parties, and
+speakers, we estimate who departs from recent debate, whose departures persist,
+and whether content flows from opposition to government or the reverse. Every
+quantity is compared with 200 within-day permutations that preserve speeches,
+speakers, parties, topic mixtures, and daily agendas while destroying only
+order. This correction changes the substantive result: raw opposition novelty
+is positive in only 9 legislatures, whereas sequence-excess opposition novelty
+is positive in \NoveltyPositive{}/\SystemN{} (median \NoveltyMedian{} within-year
+SD, 95\% system-bootstrap interval [\NoveltyLo{}, \NoveltyHi{}]). Innovation
+payoff, the role-specific resonance-on-novelty slope beyond its order-null, is
+lower for opposition in \RewardNegative{}/\SystemN{}, although its cross-system
+interval includes zero. Directed uptake has no universal government or
+opposition advantage. Among actors observed on both sides, the same \PartySwitcherN{}
+parties and \SpeakerSwitcherN{} speakers become modestly but significantly more
+novel in opposition. These relationships are stable from 2015--2021; neither
+COVID-19 nor first-differenced legislative constraints produce a general shift.
+Parliamentary debate thus shows a durable but asymmetric cognitive division:
+oppositions disproportionately supply departures, while propagation remains
+institutionally heterogeneous and tends to favor coalition novelty.
+\end{abstract}
+
+\section{The political allocation of cognition}
+
+Legislative speech is strategic political action: parties allocate floor access,
+leaders manage reputations, governments control much of the agenda, and
+oppositions criticize, differentiate, and advertise alternatives
+\cite{proksch2012,tuttnauer2022,konig2023}. It is also a public sequence in which
+specialized actors introduce and transform information. That second perspective
+connects parliamentary politics to distributed cognition and collective
+learning without claiming that a chamber is literally a mind
+\cite{hutchins1995,mansbridge2012}.
+
+Collective search confronts a familiar exploration--exploitation dilemma.
+Exploration preserves diversity and discovers alternatives; exploitation spreads
+and refines selected solutions \cite{march1991}. Experiments show that rapid
+social influence can improve average performance while suppressing the best
+novel solution, and that slower or intermittent coupling can preserve search
+\cite{mason2012,bernstein2018,krafft2021}. Political conflict supplies an
+institutional version of this tension. Opposition parties have incentives to
+depart from the government's record and signal differentiation. Governing
+parties possess agenda control and privileged access to the administrative
+apparatus. A parliament might therefore distribute exploration to opposition
+and propagation to government rather than requiring each actor to balance both.
+
+Barron et al.'s study of the National Constituent Assembly made this allocation
+measurable \cite{barron2018}. Novelty was distance from prior speech; resonance
+was reduced distance to subsequent speech; the innovation payoff \G{} was the
+association between the two. Revolutionary left speakers produced more novelty,
+right speakers preserved existing patterns, and presidents and committees
+occupied distinct information-processing roles. Yet speaking position itself
+can create category differences. If governments open agenda items and
+oppositions reply, a naive actor comparison combines political identity with a
+procedural location in the sequence.
+
+We derive four expectations. First, opposition should display greater novelty
+after procedural position is removed. Second, gatekeeping predicts a larger
+innovation payoff for coalition speech, while challenge-and-response politics
+predicts a larger payoff for opposition speech. Third, if role matters beyond
+fixed style, the same party or speaker should become more novel after moving to
+opposition. Fourth, executive centralization may decouple production from
+reception: opposition novelty could persist while opposition-to-government
+uptake contracts during democratic backsliding or emergency government
+\cite{bermeo2016,waldner2018,bolleyer2021}. The second and fourth expectations
+are competing or falsifiable claims, not assumptions built into the statistic.
+
+\section{Data and identification}
+
+\subsection{Population and political metadata}
+
+ParlaMint provides comparable transcripts and speaker, party, and power-position
+metadata for national and regional European legislatures
+\cite{erjavec2025,coltekin2024}. The starting benchmark contains 25 corpora. A
+country-specific audit showed that Croatia's status field does not encode dated
+government membership: major parties retain or reverse labels across clear
+cabinet changes. We therefore exclude Croatia before confirmatory analysis and
+retain it only as a disclosed sensitivity case. The resulting \SystemN{}
+legislatures span 1996--2024: AT, BA, BE, BG, CZ, DK, ES, ES-CT, ES-GA, ES-PV,
+FI, FR, GB, GR, HU, IT, LV, NL, PL, PT, RS, SI, TR, and UA. The UK is the House
+of Commons, not the Lords.
+
+We lowercase Unicode words, remove language stoplists and terms appearing in
+more than 40\% of documents, and retain the 10,000 most frequent corpus-specific
+types. A density-weighted 100-topic LDA model is fit independently to each
+corpus. The analysis keeps dated, non-chair interventions with at least 50
+in-vocabulary tokens, yielding \SelectedSpeechN{} speeches. Exact
+Coalition/Opposition labels cover \LabeledSpeechN{} of them
+(\CoalitionSpeechN{} coalition; \OppositionSpeechN{} opposition). Unknown labels
+remain in conversational context but are never recoded. Chairs are removed
+\emph{before} neighborhoods are constructed because their procedural speech is
+neither a missing opposition category nor an ordinary party intervention.
+
+We validate the political field in three ways. Labels are required to be
+explicit, group-years must contain both roles, and party/speaker identifiers are
+audited for coverage. A conservative exact-alias comparison with ParlGov 2024
+\cite{doring2024} adjudicates 47\% of labeled speech in national systems and
+agrees for \ParlGovAgreement{}\% after Croatia is removed. Unmatched coalitions
+and parliamentary groups are not forced onto national party records. This audit
+cannot prove every label correct, but it detects a defect large enough to change
+country inference.
+
+\subsection{Novelty, payoff, and directed uptake}
+
+Let $\theta_i$ be speech $i$'s topic distribution. Within each source sequence,
+novelty and transience use the prior and following $w=36$ retained speeches:
+\begin{align}
+N_i &= \frac{1}{w}\sum_{j=i-w}^{i-1}
+ D_{KL}(\theta_i\Vert\theta_j),\\
+T_i &= \frac{1}{w}\sum_{j=i+1}^{i+w}
+ D_{KL}(\theta_i\Vert\theta_j),\qquad R_i=N_i-T_i.
+\end{align}
+$R_i>0$ means the focal speech is more similar to what follows than to what
+preceded it. We standardize $N$ and $R$ inside parliament-group-year. Excess
+resonance is the residual from $z(R)\sim z(N)$ in that cell.
+
+The direct Barron innovation payoff is estimated separately for actor type $a$:
+\begin{equation}
+\Gamma_a=\frac{\operatorname{Cov}_a[z(N),z(R)]}
+{\operatorname{Var}_a[z(N)]}.
+\end{equation}
+It asks whether increasingly novel speech from that role receives increasingly
+high resonance. It is not a material reward or evidence of agreement.
+
+To distinguish source and recipient, directed resonance from speech $i$ to role
+$g$ compares only labeled $g$ speeches on each side:
+\begin{equation}
+D_g(i)=\overline{D_{KL}(\theta_i\Vert\theta_{j\in g})}_{\rm prior}
+-\overline{D_{KL}(\theta_i\Vert\theta_{j\in g})}_{\rm future}.
+\end{equation}
+At least three recipients are required before and after. The directional balance
+is opposition-source-to-government minus government-source-to-opposition. It
+identifies future transcript similarity, not listening, persuasion, policy
+adoption, or even a direct reply.
+
+\subsection{Matched order null and inference}
+
+For each corpus we draw 200 independent permutations. Complete speeches and
+their speaker, party, and power labels are shuffled among positions within the
+same source group and ISO date; all quantities, including \G{}, are recomputed.
+The null preserves who said what, speech length, the day's speakers and topics,
+and daily agenda composition. It removes only within-day order. Our estimand is
+the observed actor contrast minus its mean permutation contrast, which we call
+\emph{sequence excess}. It answers whether actor identity is associated with
+more novelty or propagation than the positions those actors occupy would
+generate mechanically.
+
+Systems, not speeches, are the comparative replication units. We report
+equal-system medians, system-bootstrap intervals, exact sign tests, and
+per-corpus randomization intervals. Party and speaker switch tests retain actors
+observed for at least two years in each role and estimate an opposition indicator
+with actor and parliament-year fixed effects; standard errors cluster by actor.
+V-Dem analyses exclude subnational legislatures, use legislative constraints
+($v2xlg\_legcon$), cluster by country, and impose the null in a 9,999-draw wild
+cluster bootstrap \cite{vdem2026}. First differences with year effects are the
+primary backsliding design. These are associational panels, not causal estimates.
+
+\section{Results}
+
+\subsection{Order hides opposition exploration}
+
+The order correction reverses the naive conclusion. Raw opposition novelty is
+positive in only 9 of \SystemN{} legislatures. After subtracting the position
+null, opposition novelty is positive in \NoveltyPositive{}/\SystemN{} (median
+\NoveltyMedian{} within-year SD, system-bootstrap 95\% interval
+[\NoveltyLo{}, \NoveltyHi{}], sign $p=\NoveltyP{}$). Fourteen corpora change
+sign; in most, opposition occupies positions where the daily topic mixture alone
+predicts \emph{lower} novelty. The result remains positive in
+\NationalNoveltyPositive{}/\NationalSystemN{} national legislatures and survives
+Holm correction across the seven reported system-level metrics
+($p=\NoveltyHolmP{}$).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/figure1_system_forest.pdf}
+\caption{\textbf{Actor contrasts after positional confounding is removed.}
+Points are opposition minus governing coalition, observed minus the matched
+within-day order null. Bars translate each corpus's 95\% permutation interval
+onto the same sequence-excess scale. Croatia is excluded before ordering or
+summarizing. Positive novelty is widespread; innovation payoff generally leans
+toward coalition speech; directed flow is heterogeneous.}
+\label{fig:systems}
+\end{figure*}
+
+\begin{table}[t]
+\centering
+\caption{Equal-system contrasts in the primary sample}
+\label{tab:main}
+\resizebox{\columnwidth}{!}{\input{tables/main_results.tex}}
+\begin{minipage}{\columnwidth}\footnotesize
+\emph{Notes:} Positive means opposition exceeds coalition. Intervals bootstrap
+the median across \SystemN{} legislatures. The innovation-payoff negative count
+is \RewardNegative{}/\SystemN{}; directed balance is opposition$\rightarrow$government
+minus government$\rightarrow$opposition.
+\end{minipage}
+\end{table}
+
+\subsection{Exploration and propagation separate}
+
+Opposition does not receive a correspondingly general propagation advantage.
+Its sequence-excess innovation payoff is lower in \RewardNegative{}/\SystemN{}
+legislatures (median \RewardMedian{}, interval [\RewardLo{}, \RewardHi{}], sign
+$p=\RewardP{}$). This direction appears in six of seven annual equal-system
+means from 2015--2021, but the pooled median interval includes zero. Mean excess
+resonance is positive in 15 systems, also with an interval spanning zero. These
+patterns support an asymmetric division of labor more than a universal penalty:
+opposition supplies departures reliably, while the novelty--resonance coupling
+tends, less decisively, to favor coalition speech.
+
+The directed measure rejects a single architecture. Opposition-to-government
+uptake exceeds the reverse in \DirectedPositive{}/\SystemN{} systems (median
+\DirectedMedian{}), with both strong positive cases (Spain and its regional
+legislatures, Greece) and strong negative cases (Denmark, Ukraine, Slovenia).
+Government agenda dominance and opposition challenge therefore organize
+different parliaments differently. This heterogeneity is theoretically useful:
+ordinary resonance cannot tell which actor's future speech supplies the apparent
+uptake.
+
+\subsection{Roles change actors}
+
+The pooled contrast could still reflect durable party or speaker style. It does
+not entirely. Among \PartySwitcherN{} parties in \PartySwitcherSystemN{}
+systems, the same party is more novel in opposition by \PartyRoleBeta{} SD after
+party and parliament-year fixed effects (cluster SE \PartyRoleSE{}, Holm
+$p=\PartyRoleHolmP{}$). Among \SpeakerSwitcherN{} speakers in
+\SpeakerSwitcherSystemN{} systems, the role effect is \SpeakerRoleBeta{} (SE
+\SpeakerRoleSE{}, Holm $p=\SpeakerRoleHolmP{}$). Equal-system bootstrap
+intervals are wider and include zero, so the magnitude is not uniform; the
+fixed-effect evidence nevertheless rules out a wholly immutable actor trait.
+No parallel switch effect appears for excess resonance or either directed
+recipient measure.
+
+\begin{figure*}[p]
+\centering
+\includegraphics[width=.94\textwidth]{figures/figure2_switchers_time.pdf}
+\caption{\textbf{Role switching and temporal stability.} Panel A gives
+opposition-role coefficients among parties and speakers observed at least two
+years on each side, with actor and parliament-year fixed effects and 95\%
+actor-cluster intervals. Panel B gives annual equal-system means and system-
+bootstrap intervals. The comparative opposition novelty advantage is stable;
+the innovation-payoff contrast generally favors coalition speech.}
+\label{fig:switchtime}
+\end{figure*}
+
+Secondary identities do not reproduce the main cleavage. Conditional on power
+role and parliament-year, left- versus right-oriented parties show essentially
+no average novelty difference across 18 systems; minister versus nonminister
+speech is also null across 14. This differs from the left--right allocation in
+the French Revolution and cautions against treating one historical ideological
+axis as a universal cognitive type. Gender and MP-status contrasts are reported
+in the appendix because missingness is country-specific and no directional
+hypothesis was registered.
+
+\section{Stability, crisis, and backsliding}
+
+From 2015--2021, country-fixed linear trends are indistinguishable from zero for
+the opposition novelty gap, payoff gap, and directed balance (wild-cluster
+$p=.58$, $.15$, and $.95$). The division is stable over this short common
+window, not monotonically converging across parliaments.
+
+The preregistered stress predictions are not supported. Comparing 2020--2021
+with 2017--2019 in \CovidSystemN{} continuously observed systems yields no
+general change in novelty, payoff, either directed flow, or their balance; every
+system-bootstrap interval includes zero. Emergency centralization may alter
+formal oversight \cite{bolleyer2021,louwerse2021}, but it does not leave a common
+signature in these transcript measures.
+
+Lower V-Dem legislative constraints are associated in levels with a larger
+opposition novelty gap and more opposition-to-government relative uptake. That
+direction is opposite the proposed decoupling mechanism. More importantly, it
+does not survive the change design: first-difference estimates for novelty,
+payoff, opposition-to-government uptake, and directional balance all have wild-
+cluster $p>.39$ and Holm $p=1$. Smooth country trends and measurement error can
+generate persuasive level associations in a short panel. We therefore reject
+the present textual measures as validated backsliding indicators. The sharper
+future test is event-based: align dated losses of question rights, committee
+control, or opposition agenda days with actor-to-actor uptake and a credible
+comparison legislature.
+
+\section{Interpretation and limitations}
+
+The robust result is a political allocation of exploration, not a score of
+deliberative quality. Opposition parties are supposed to challenge government;
+that institutional role predicts departure from recent debate. Coalition
+speech may propagate because governments set the agenda, answer questions, or
+return repeatedly to administrative proposals. Conversely, opposition novelty
+may be strategically performative rather than epistemically valuable. Topic
+departure, future similarity, legislative learning, and good policy are four
+different outcomes.
+
+Six limitations define the claim. First, LDA topics are corpus-specific latent
+representations. Multilingual preprocessing, inflection, transcription, and
+topic convergence can change distances even though inference is within corpus
+\cite{grimmer2013,denny2018}. Second, a 36-speech position window is not clock
+time or an agenda item; 12- and 72-speech results are sensitivity tests, not
+substitutes for bill and question metadata. Third, the null removes within-day
+order but retains day composition. It identifies order-linked actor dependence,
+not why that order exists. Fourth, role switching is not random: elections,
+leadership turnover, and crisis move actors across the boundary. Actor and year
+effects narrow but do not eliminate that selection. Fifth, exact power metadata
+are incomplete; three national systems cannot be externally adjudicated by
+ParlGov, and regional coalition validation requires regional sources. Sixth,
+the sample is European and unbalanced, not a random population of legislatures.
+
+These limits point to concrete extensions. Link novelty to amendments,
+ministerial answers, committee reports, and bill survival; define recipient
+windows by agenda item and reply structure; validate cabinet transitions from
+country sources; and use dated standing-order reforms as treatments. Multilingual
+embeddings and lemmatized topic models should reproduce the role contrast before
+fine country rankings. Most importantly, a claim that opposition ideas matter
+requires evidence that opposition-originating content changes government action,
+not merely later government language.
+
+\section{Conclusion}
+
+Across \SystemN{} legislatures, opposition supplies more sequence-dependent
+novelty in \NoveltyPositive{}. This pattern is invisible in the uncorrected
+comparison because parties systematically occupy different procedural
+positions. The same parties and speakers become more novel when they move into
+opposition, connecting the aggregate division to political role. Propagation is
+less universal: coalition novelty tends to receive the steeper payoff, and the
+direction of actor-to-actor uptake varies sharply by parliament. The foundational
+result is therefore not that one side is more creative or influential. It is
+that modern parliamentary institutions distribute the generation and retention
+of departures asymmetrically. Political conflict can preserve collective
+exploration even when agenda power governs which departures travel.
+
+\label{mainmatterend}
+\FloatBarrier
+\clearpage
+\onecolumn
+\begin{thebibliography}{99}\small
+\bibitem{barron2018} Barron, A. T. J., Huang, J., Spang, R. L., and DeDeo, S.
+2018. ``Individuals, Institutions, and Innovation in the Debates of the French
+Revolution.'' \emph{PNAS} 115(18):4607--4612.
+\href{https://doi.org/10.1073/pnas.1717729115}{doi:10.1073/pnas.1717729115}.
+
+\bibitem{bermeo2016} Bermeo, N. 2016. ``On Democratic Backsliding.''
+\emph{Journal of Democracy} 27(1):5--19.
+\href{https://doi.org/10.1353/jod.2016.0012}{doi:10.1353/jod.2016.0012}.
+
+\bibitem{bernstein2018} Bernstein, E., Shore, J., and Lazer, D. 2018. ``How
+Intermittent Breaks in Interaction Improve Collective Intelligence.''
+\emph{PNAS} 115(35):8734--8739.
+\href{https://doi.org/10.1073/pnas.1802407115}{doi:10.1073/pnas.1802407115}.
+
+\bibitem{bolleyer2021} Bolleyer, N., and Sal\'at, O. 2021. ``Parliaments in
+Times of Crisis: COVID-19, Populism and Executive Dominance.'' \emph{West
+European Politics} 44(5--6):1103--1128.
+\href{https://doi.org/10.1080/01402382.2021.1930733}{doi:10.1080/01402382.2021.1930733}.
+
+\bibitem{coltekin2024} \c{C}"oltekin, \c{C}., Kopp, M., Meden, K.,
+Morkevicius, V., Ljube\v{s}i\'c, N., and Erjavec, T. 2024. ``Multilingual Power
+and Ideology Identification in the Parliament.'' In \emph{ParlaCLARIN IV},
+94--100. \url{https://aclanthology.org/2024.parlaclarin-1.14/}.
+
+\bibitem{denny2018} Denny, M. J., and Spirling, A. 2018. ``Text Preprocessing
+for Unsupervised Learning.'' \emph{Political Analysis} 26(2):168--189.
+\href{https://doi.org/10.1017/pan.2017.44}{doi:10.1017/pan.2017.44}.
+
+\bibitem{doring2024} D\"oring, H., and Manow, P. 2024. \emph{Parliaments and
+Governments Database: Release 2024}. Harvard Dataverse, V1.
+\href{https://doi.org/10.7910/DVN/2VZ5ZC}{doi:10.7910/DVN/2VZ5ZC}.
+
+\bibitem{erjavec2025} Erjavec, T., Kopp, M., Ljube\v{s}i\'c, N., et al. 2025.
+``ParlaMint II: Advancing Comparable Parliamentary Corpora across Europe.''
+\emph{Language Resources and Evaluation} 59:2071--2102.
+\href{https://doi.org/10.1007/s10579-024-09798-w}{doi:10.1007/s10579-024-09798-w}.
+
+\bibitem{grimmer2013} Grimmer, J., and Stewart, B. M. 2013. ``Text as Data: The
+Promise and Pitfalls of Automatic Content Analysis Methods for Political
+Texts.'' \emph{Political Analysis} 21(3):267--297.
+\href{https://doi.org/10.1093/pan/mps028}{doi:10.1093/pan/mps028}.
+
+\bibitem{hutchins1995} Hutchins, E. 1995. \emph{Cognition in the Wild}.
+Cambridge, MA: MIT Press.
+
+\bibitem{konig2023} K\"onig, T., Lin, N., and Silva, T. N. 2023. ``Government
+Dominance and the Role of Opposition in Parliamentary Democracies.''
+\emph{European Journal of Political Research} 62(2):594--611.
+\href{https://doi.org/10.1111/1475-6765.12525}{doi:10.1111/1475-6765.12525}.
+
+\bibitem{krafft2021} Krafft, P. M., Shmueli, E., Griffiths, T. L., Tenenbaum,
+J. B., and Pentland, A. 2021. ``Bayesian Collective Learning Emerges from
+Heuristic Social Learning.'' \emph{Cognition} 212:104469.
+\href{https://doi.org/10.1016/j.cognition.2020.104469}{doi:10.1016/j.cognition.2020.104469}.
+
+\bibitem{louwerse2021} Louwerse, T., Sieberer, U., Tuttnauer, O., and Andeweg,
+R. B. 2021. ``Opposition in Times of Crisis: COVID-19 in Parliamentary
+Debates.'' \emph{West European Politics} 44(5--6):1025--1051.
+\href{https://doi.org/10.1080/01402382.2021.1886519}{doi:10.1080/01402382.2021.1886519}.
+
+\bibitem{mansbridge2012} Mansbridge, J., Bohman, J., Chambers, S., Christiano,
+T., Fung, A., Parkinson, J., Thompson, D. F., and Warren, M. E. 2012. ``A
+Systemic Approach to Deliberative Democracy.'' In \emph{Deliberative Systems},
+1--26. Cambridge University Press.
+\href{https://doi.org/10.1017/CBO9781139178914.002}{doi:10.1017/CBO9781139178914.002}.
+
+\bibitem{march1991} March, J. G. 1991. ``Exploration and Exploitation in
+Organizational Learning.'' \emph{Organization Science} 2(1):71--87.
+\href{https://doi.org/10.1287/orsc.2.1.71}{doi:10.1287/orsc.2.1.71}.
+
+\bibitem{mason2012} Mason, W., and Watts, D. J. 2012. ``Collaborative Learning
+in Networks.'' \emph{PNAS} 109(3):764--769.
+\href{https://doi.org/10.1073/pnas.1110069108}{doi:10.1073/pnas.1110069108}.
+
+\bibitem{proksch2012} Proksch, S.-O., and Slapin, J. B. 2012. ``Institutional
+Foundations of Legislative Speech.'' \emph{American Journal of Political
+Science} 56(3):520--537.
+\href{https://doi.org/10.1111/j.1540-5907.2011.00565.x}{doi:10.1111/j.1540-5907.2011.00565.x}.
+
+\bibitem{tuttnauer2022} Tuttnauer, O., and Wegmann, S. 2022. ``Voting for
+Votes: Opposition Parties' Legislative Activity and Electoral Outcomes.''
+\emph{American Political Science Review} 116(4):1357--1374.
+\href{https://doi.org/10.1017/S0003055422000338}{doi:10.1017/S0003055422000338}.
+
+\bibitem{vdem2026} Coppedge, M., Gerring, J., Knutsen, C. H., Lindberg, S. I.,
+Teorell, J., et al. 2026. \emph{V-Dem Country-Year Dataset v16}. Varieties of
+Democracy Project.
+\href{https://doi.org/10.23696/vdemds26}{doi:10.23696/vdemds26}.
+
+\bibitem{waldner2018} Waldner, D., and Lust, E. 2018. ``Unwelcome Change:
+Coming to Terms with Democratic Backsliding.'' \emph{Annual Review of Political
+Science} 21:93--113.
+\href{https://doi.org/10.1146/annurev-polisci-050517-114628}{doi:10.1146/annurev-polisci-050517-114628}.
+\end{thebibliography}
+
+\clearpage
+\appendix
+\section{Corpus and metadata audit}
+
+The unit is an intervention, aligned one-to-one across document counts, speech
+IDs, source groups, topic mixtures, and metadata. Each production manifest
+records SHA-256 for all five inputs and the executing estimator. The fail-closed
+gate checks arguments, the Commons override, all annual schemas, null identities,
+replicate counts, and program hashes. It passes 25 computed corpora and 253
+frozen files; Croatia is computed but excluded from inference.
+
+The Croatia decision preceded synthesis. ParlGov identifies HDZ as governing in
+2004--2010 and opposition in 2012--2015; the corpus status field gives the
+reverse labels over these periods and leaves other parties on implausibly fixed
+statuses after cabinet turnover. Outside Croatia, exact, unambiguous ParlGov
+matches agree on \ParlGovAgreement{}\% of speech. Latvia's principal residual
+disagreement is an alliance-level distinction: ParlGov codes the AP! alliance
+outside cabinet while its LA constituent is inside, whereas the transcript uses
+the parliamentary-group status. Bosnia, Serbia, and Ukraine are not covered by
+ParlGov and require national-source replication.
+
+\section{Mechanical checks and robustness}
+
+The optimized KL implementation is tested against direct pairwise calculations.
+Further deterministic tests verify within-day strata, residual orthogonality,
+directed recipient distances, role-specific slopes, and aggregation back to the
+original speech after permutation. Observed and null populations are identical.
+
+The primary analysis is accompanied by 100-permutation sensitivity runs at
+windows 12 and 72 and minimum recipient counts 2 and 5. The final robustness
+table is generated only after all 96 nonbaseline corpus-design cells pass their
+manifests. Opposition sequence-excess novelty is positive in 19/24 systems at
+$w=12$ (median $.069$, 95\% interval $[.023,.100]$), 19/24 at the primary
+$w=36$ ($.028$ $[.014,.049]$), and 16/24 at $w=72$ ($.009$
+$[-.0004,.017]$). Thus the direction and rank ordering persist at the longest
+horizon (Spearman $\rho=.88$ with the primary estimates), but its comparative
+interval no longer excludes zero. The coalition-leaning payoff is strongest at
+$w=12$ and directionally unchanged at $w=72$. Changing the recipient minimum
+barely affects novelty or payoff and leaves directed-flow conclusions null.
+
+\begin{table}[h]
+\centering
+\caption{Window and recipient-set sensitivity}
+\label{tab:robustness}
+\resizebox{.88\textwidth}{!}{\input{tables/robustness_results.tex}}
+\begin{minipage}{.88\textwidth}\footnotesize
+\emph{Notes:} $w$ is the number of prior and following speeches; $m$ is the
+minimum number of role-specific recipients on each side for directed uptake.
+All values are opposition minus coalition, observed minus the within-day null.
+Payoff medians are reported because none of the recipient-count variants changes
+the substantive inference.
+\end{minipage}
+\end{table}
+
+Minimum speech-length sensitivity remains an important representation
+test: short interventions are disproportionately procedural, while higher
+thresholds alter who speaks. We do not substitute the older chamber-level
+length analysis because its estimand is not actor-specific.
+
+\section{Secondary speaker types}
+
+Minister status is observed with both categories in 14 systems; MP status in 9,
+binary left/right orientation in 18, and gender in 19. Within power-role-year,
+the equal-system novelty contrasts are $-.031$ for ministers versus
+nonministers (95\% interval $[-.110,.038]$), $-.007$ for MPs versus non-MPs
+($[-.048,.033]$), and $-.001$ for left versus right ($[-.018,.016]$).
+Female-minus-male novelty is $-.025$ ($[-.040,-.010]$), but only 5 of 19 system
+contrasts are positive and the exact sign $p=.064$; this disagreement between a
+mean interval and cross-system prevalence, together with unmodeled office and
+party composition, makes it exploratory. None of the excess-resonance contrasts
+has an interval excluding zero.
+
+\section{Democratic-stress diagnostics}
+
+Figure~\ref{fig:democracy} displays the inferential ladder for V-Dem legislative
+constraints. Country and year fixed-effect levels produce inverse coefficients:
+greater constraints covary with a smaller opposition novelty and directed-flow
+advantage. Country trends attenuate these associations; first differences erase
+them. Because backsliding is a change claim, the last design governs our
+conclusion.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=.95\textwidth]{figures/appendix_democracy_diagnostics.pdf}
+\caption{Coefficient on V-Dem legislative constraints under increasingly
+demanding panel specifications. Intervals use country-clustered $t$ critical
+values; reported $p$-values in the replication tables use 9,999 null-imposed
+wild cluster draws and Holm adjustment.}
+\label{fig:democracy}
+\end{figure}
+
+\section{Reproducibility and interpretive boundary}
+
+The public repository contains source, frozen small outputs, exact data and
+software hashes, derivation scripts, claim-linked LaTeX macros, and the compiled
+paper: \url{https://github.com/simon-dedeo/ALL_PARL}. Bulk transcripts and topic
+matrices are not Git objects; manifests identify their authoritative and local
+copies. The sequence statistic must not be redescribed as persuasion, listening,
+agreement, policy influence, creativity, or democratic quality without an
+external outcome that validates that interpretation.
+
+\end{document}
