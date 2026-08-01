@@ -1,0 +1,37 @@
+{
+ "cc": "ES-GA",
+ "n_speeches": 83078,
+ "n_speakers": 216,
+ "n_words": 17941346,
+ "date_min": "2015-01-26",
+ "date_max": "2022-05-25",
+ "speeches_per_year": {
+  "2015": 13765,
+  "2016": 10098,
+  "2017": 13354,
+  "2018": 13148,
+  "2019": 14693,
+  "2020": 5192,
+  "2021": 9161,
+  "2022": 3667
+ },
+ "top_parties": {
+  "PPdeG": 57256,
+  "PSdeG-PSOE": 8337,
+  "BNG": 7855,
+  "EM": 4811,
+  "-": 3151,
+  "AGE": 1668
+ },
+ "party_status": {
+  "Coalition": 57256,
+  "Opposition": 22671,
+  "-": 3151
+ },
+ "party_orientation": {
+  "Centre-right to right": 57256,
+  "Centre-left": 8337,
+  "-": 3151,
+  "Left": 14334
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "cc": "PL",
+ "n_speeches": 228326,
+ "n_speakers": 1209,
+ "n_words": 36805892,
+ "date_min": "2015-11-12",
+ "date_max": "2022-06-30",
+ "speeches_per_year": {
+  "2015": 8716,
+  "2016": 48381,
+  "2017": 41482,
+  "2018": 34399,
+  "2019": 22359,
+  "2020": 24824,
+  "2021": 29533,
+  "2022": 18632
+ },
+ "top_parties": {
+  "PiS": 78350,
+  "KO": 69043,
+  "-": 42546,
+  "Lewica": 12638,
+  "KP-PSL": 12474,
+  "Kukiz15": 9613,
+  "Konfederacja": 2384,
+  "Teraz": 502,
+  "UPR": 485,
+  "PrzywrócićPrawo": 291
+ },
+ "party_status": {
+  "-": 52345,
+  "Coalition": 78063,
+  "Opposition": 97918
+ },
+ "party_orientation": {
+  "-": 111880,
+  "Right": 78350,
+  "Centre-right to right": 10098,
+  "Centre to centre-right": 12474,
+  "Centre": 502,
+  "Far-right": 2384,
+  "Centre-left to left": 12638
+ }
+}

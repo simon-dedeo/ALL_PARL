@@ -1,0 +1,11 @@
+# Bulk data lives on akdeniz:/mnt/constantinople/simon/ALL_PARL — see MANIFEST.md
+*.tgz
+*.tar.gz
+*.zip
+*.parquet
+*.rds
+speeches.tsv.gz
+documents.txt
+theta.txt
+ntr*.tsv.gz
+.DS_Store

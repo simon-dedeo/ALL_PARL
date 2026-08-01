@@ -1,0 +1,88 @@
+houses: {'DSPG': np.int64(58055), 'DSPGDP': np.int64(112)}
+group tables restricted to largest house: 'DSPG'
+note: 25965 chair speeches (44.8%) excluded from group tables below
+=== ES-GA: 57983 speeches with NTR at w=36, 2015-01-27..2022-05-25
+corr(N,T)=0.620  global slope R~N (Gamma)=0.391
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2015   9599.0  6.907  1.030  0.470
+2016   7259.0  6.952  0.931  0.431
+2017   9367.0  7.033  1.079  0.418
+2018   9131.0  7.096  0.941  0.383
+2019  10063.0  7.020  0.951  0.369
+2020   3567.0  7.502  0.916  0.401
+2021   6508.0  7.753  0.950  0.478
+2022   2489.0  7.599  0.879  0.409
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+Opposition    18422  0.065  0.054
+Coalition     10843 -0.055 -0.139
+-              2753  0.188 -0.045
+
+--- by Party_orientation:
+                           n     zN     zR
+Party_orientation                         
+Left                   11590  0.109  0.063
+Centre-right to right  10843 -0.055 -0.139
+Centre-left             6832 -0.011  0.038
+-                       2753  0.188 -0.045
+
+--- by Speaker_gender:
+                    n     zN     zR
+Speaker_gender                     
+M               17550  0.032 -0.050
+F               14468  0.038  0.017
+
+--- by Speaker_role:
+                  n     zN     zR
+Speaker_role                     
+Regular       31970  0.034 -0.021
+Chairperson   25965 -0.043  0.025
+Guest            48  0.143  0.410
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+BNG             6613  0.161  0.118
+PSdeG-PSOE      6876 -0.014  0.038
+AGE             1470  0.059 -0.002
+EM              3879  0.017 -0.014
+PPdeG          36392 -0.045 -0.024
+-               2753  0.188 -0.045
+
+--- top 15 speakers by zR (n>=200):
+                                                    n     zN     zR
+Speaker_name                      Speaker_party                    
+Martínez García, María Consuelo   -               534  0.313  0.328
+Paz Franco, María Tareixa         BNG             326  0.060  0.230
+Iglesias Sueiro, Carmen           -               264  0.257  0.217
+Prado Cores, María Montserrat     BNG            1420  0.427  0.171
+Losada Álvarez, Abel Fermín       PSdeG-PSOE      638  0.399  0.163
+Bará Torres, Xosé Luis            BNG             839  0.062  0.143
+Rivas Cruz, José Luis             BNG             276  0.205  0.128
+Casal Vidal, Francisco            EM              290 -0.056  0.125
+Álvarez Martínez, Luis Manuel     PSdeG-PSOE      305 -0.370  0.120
+Caballero Míguez, Gonzalo         PSdeG-PSOE      307  0.269  0.109
+Vilán Lorenzo, Patricia           PSdeG-PSOE      446 -0.146  0.101
+Rodríguez Rumbo, Matilde Begoña   PSdeG-PSOE      481 -0.045  0.097
+Pontón Mondelo, Ana Belén         BNG             996  0.053  0.096
+Fernández Leiceaga, Xoaquín María PSdeG-PSOE      346  0.044  0.095
+Rodil Fernández, Olalla           BNG             506  0.112  0.091
+
+--- bottom 10 speakers by zR:
+                                                 n     zN     zR
+Speaker_name                    Speaker_party                   
+Conde López, Francisco José     PPdeG          649  0.949 -0.141
+Rodríguez González, Román       -              467 -0.092 -0.150
+Trenor López, Gonzalo           PPdeG          242 -0.008 -0.156
+Tellado Filgueira, Miguel Ángel PPdeG          698 -0.191 -0.162
+Vázquez Almuíña, Jesús          -              436  0.216 -0.173
+Egerique Mosquera, Teresa       PPdeG          213 -0.491 -0.173
+Fernández Prado, Martín         PPdeG          209 -0.121 -0.212
+Puy Fraga, Pedro                PPdeG          450 -0.105 -0.218
+Núñez Centeno, Aurelio Alfonso  PPdeG          222 -0.214 -0.276
+Vázquez Mejuto, María Ángeles   -              238  0.031 -0.308

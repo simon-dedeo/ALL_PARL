@@ -1,0 +1,108 @@
+houses: {'sejm': np.int64(136418), 'senat': np.int64(58563)}
+group tables restricted to largest house: 'sejm'
+note: 62272 chair speeches (45.7%) excluded from group tables below
+=== PL: 136346 speeches with NTR at w=36, 2015-11-12..2022-06-23
+corr(N,T)=0.729  global slope R~N (Gamma)=0.266
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2015   5091.0  7.111  1.237  0.250
+2016  29184.0  7.388  1.212  0.271
+2017  24619.0  7.407  1.237  0.254
+2018  20320.0  7.577  1.232  0.260
+2019  13972.0  7.620  1.260  0.269
+2020  13750.0  7.409  1.299  0.263
+2021  18304.0  7.423  1.382  0.289
+2022  11106.0  7.385  1.272  0.275
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+Opposition    37699 -0.137 -0.001
+Coalition     19000  0.164 -0.034
+-             17375  0.025 -0.027
+
+--- by Party_orientation:
+                            n     zN     zR
+Party_orientation                          
+-                       39824 -0.092 -0.032
+Right                   19005  0.164 -0.035
+Centre to centre-right   5135 -0.130  0.023
+Centre-left to left      4507 -0.024  0.046
+Centre-right to right    2880 -0.066  0.054
+Far-right                2289  0.027  0.105
+Centre                    434 -0.327  0.095
+
+--- by Speaker_gender:
+                    n     zN     zR
+Speaker_gender                     
+M               51249 -0.003 -0.021
+F               22825 -0.063 -0.006
+
+--- by Speaker_role:
+                  n     zN     zR
+Speaker_role                     
+Regular       66560 -0.034 -0.010
+Chairperson   62272  0.026  0.019
+Guest          7514  0.090 -0.069
+
+--- era x party status:
+                           n     zN     zR
+era      Party_status                     
+1_PiS_I  -             22718  0.040 -0.001
+         Coalition     31611  0.053 -0.028
+         Opposition    38857 -0.066  0.024
+2_PiS_II -              3575  0.171  0.001
+         Coalition     13950  0.188 -0.006
+         Opposition    25635 -0.126  0.003
+
+--- era gamma:
+                n  gamma  meanN   stdN
+era                                   
+1_PiS_I   93186.0  0.260  7.454  1.238
+2_PiS_II  43160.0  0.278  7.409  1.328
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+Konfederacja    2289  0.027  0.105
+Lewica          8440 -0.170  0.038
+Kukiz15         7545  0.143  0.037
+KP-PSL          8732 -0.069  0.033
+-              19654  0.082 -0.002
+KO             42919 -0.111 -0.007
+PiS            45595  0.094 -0.022
+
+--- top 15 speakers by zR (n>=200):
+                                         n     zN     zR
+Speaker_name            Speaker_party                   
+Adamczyk, Rafał         Lewica         251  0.131  0.296
+Brynkus, Józef          Kukiz15        244 -0.043  0.261
+Budka, Borys            KO             332 -0.088  0.235
+Bartuś, Barbara         PiS            306  0.202  0.235
+Leszczyna, Izabela      KO             322 -0.095  0.221
+Myrcha, Arkadiusz       KO             249 -0.239  0.218
+Rzońca, Bogdan          -              205  0.198  0.199
+Klimczak, Dariusz       KP-PSL         205 -0.184  0.184
+Cichoń, Janusz          KO             242  0.037  0.170
+Wielichowska, Monika    KO             297 -0.154  0.156
+Lubnauer, Katarzyna     KO             323 -0.281  0.155
+Kasprzak, Mieczysław    KP-PSL         559 -0.040  0.150
+Paluch, Anna            PiS            331  0.331  0.128
+Gasiuk-Pihowicz, Kamila KO             340 -0.251  0.116
+Gadowski, Krzysztof     KO             373 -0.121  0.113
+
+--- bottom 10 speakers by zR:
+                                          n     zN     zR
+Speaker_name             Speaker_party                   
+Skowrońska, Krystyna     KO             775 -0.227 -0.217
+Stępień, Elżbieta        KO             248 -0.154 -0.218
+Kwiecień, Anna           PiS            289  0.019 -0.226
+Romecki, Stefan          Kukiz15        322 -0.069 -0.284
+Szczurek-Żelazko, Józefa PiS            230 -0.017 -0.285
+Zyska, Ireneusz          PiS            320 -0.212 -0.286
+Chruszcz, Sylwester      PiS            285  0.125 -0.304
+Fabisiak, Joanna         KO             245 -0.127 -0.308
+Zwiercan, Małgorzata     PiS            572 -0.165 -0.510
+Kostuś, Tomasz           KO             201 -0.117 -0.981

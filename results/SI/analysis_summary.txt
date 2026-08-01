@@ -1,0 +1,120 @@
+houses: {'SDZRedna': np.int64(198521), 'SDZIzredna': np.int64(64129)}
+group tables restricted to largest house: 'SDZRedna'
+note: 85918 chair speeches (43.3%) excluded from group tables below
+=== SI: 198449 speeches with NTR at w=36, 2000-11-10..2022-03-23
+corr(N,T)=0.687  global slope R~N (Gamma)=0.310
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2000     13.0  6.931  0.624    NaN
+2001   9930.0  7.384  1.094  0.277
+2002   8782.0  7.372  1.123  0.256
+2003   8379.0  7.562  1.053  0.280
+2004   5997.0  7.542  1.077  0.312
+2005   9572.0  7.441  1.056  0.318
+2006  13203.0  7.588  1.118  0.325
+2007  10382.0  7.668  1.169  0.321
+2008   8199.0  7.645  1.168  0.348
+2009  13050.0  7.504  1.079  0.341
+2010  11373.0  7.672  1.125  0.348
+2011  10016.0  7.662  1.139  0.352
+2012   6089.0  7.682  1.032  0.324
+2013   9098.0  7.637  1.077  0.347
+2014   7614.0  7.462  1.096  0.340
+2015  12204.0  7.371  1.183  0.307
+2016  12500.0  7.460  1.226  0.291
+2017  11608.0  7.574  1.232  0.271
+2018   4934.0  7.569  1.211  0.279
+2019   9364.0  7.485  1.170  0.317
+2020   6240.0  7.376  1.168  0.301
+2021   7895.0  7.340  1.215  0.317
+2022   2007.0  7.625  1.214  0.262
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+Opposition    49750 -0.069 -0.032
+Coalition     41778 -0.071  0.003
+-             21003  0.098  0.054
+
+--- by Party_orientation:
+                            n     zN     zR
+Party_orientation                          
+Right                   25111 -0.123 -0.070
+Centre to centre-left   23613 -0.094 -0.005
+Centre-left             18709 -0.077 -0.013
+-                       17861  0.143  0.065
+Centre-right            15695 -0.126  0.031
+Right to far-right       5766  0.096  0.038
+Left                     4965  0.270 -0.036
+Centre to centre-right    757 -0.073  0.135
+Centre                     54 -0.028 -0.106
+
+--- by Speaker_gender:
+                    n     zN     zR
+Speaker_gender                     
+M               89257 -0.047 -0.010
+F               23274 -0.007  0.024
+
+--- by Speaker_role:
+                   n     zN     zR
+Speaker_role                      
+Regular       112531 -0.039 -0.003
+Chairperson    85918  0.050  0.004
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+-              15611  0.172  0.068
+NP              2917  0.079  0.054
+SLS             6016 -0.131  0.053
+SNS             9953  0.029  0.035
+DeSUS          22671 -0.002  0.025
+NSi             9750 -0.099  0.025
+DL              2542  0.167  0.019
+SMC            14597  0.060  0.006
+ZLSD            6536 -0.259  0.005
+LMŠ             4252 -0.133 -0.001
+ZL              2124  0.389 -0.002
+SD             26246 -0.042 -0.007
+Zares           8354  0.012 -0.010
+LDS            17407  0.006 -0.016
+SDS            38123 -0.008 -0.045
+PS              3925 -0.076 -0.060
+Levica          2841  0.181 -0.062
+SAB             1110 -0.032 -0.064
+Lipa            1255 -0.029 -0.082
+
+--- top 15 speakers by zR (n>=200):
+                                        n     zN     zR
+Speaker_name           Speaker_party                   
+Cerar, Miro            SMC            317  0.384  0.509
+Rop, Anton             LDS            230  0.216  0.382
+Pahor, Borut           SD             263  0.185  0.356
+Pozsonec, Maria        -              283  0.252  0.356
+Bratušek, Alenka       -              277  0.120  0.208
+Kucler Dolinar, Mojca  NSi            264  0.532  0.205
+Šircelj, Andrej        -              201  0.707  0.200
+Han, Matjaž            SD             493  0.004  0.196
+Prevc, Mihael          SLS            221 -0.246  0.189
+Janša, Ivan Janez      SDS            596  0.240  0.169
+Kangler, Franc         SLS            215  0.005  0.160
+Dimic, Iva             NSi            697  0.063  0.157
+Novak, Ljudmila        NSi            424  0.029  0.152
+Zalokar Oražem, Cvetka LDS            207 -0.232  0.144
+Brenčič, Stanislav     SLS            465  0.203  0.139
+
+--- bottom 10 speakers by zR:
+                                     n     zN     zR
+Speaker_name        Speaker_party                   
+Juri, Luka          SD             246 -0.206 -0.175
+Žnidar, Ljubo       SDS            377 -0.058 -0.193
+Breznik, Franc      SDS            459 -0.068 -0.199
+Grill, Ivan         SDS            548 -0.407 -0.200
+Meh, Srečko         SD             202 -0.193 -0.208
+Rožej, Vito         Zares          297 -0.383 -0.211
+Cvikl, Milan Martin SD             358 -0.363 -0.214
+Koražija, Boštjan   Levica         249  0.116 -0.216
+Kovačič, Dimitrij   SDS            231 -0.284 -0.228
+Pečan, Breda        SD             637 -0.351 -0.256

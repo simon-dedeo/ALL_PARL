@@ -1,0 +1,98 @@
+houses: {'PSAT_': np.int64(174307)}
+note: 85043 chair speeches (48.8%) excluded from group tables below
+=== PSAT: 174235 speeches with NTR at w=36, 1996-01-15..2018-12-13
+corr(N,T)=0.798  global slope R~N (Gamma)=0.184
+
+--- yearly (n, meanN, gamma):
+           n  meanN   stdN  gamma
+year                             
+1996  8069.0  7.286  1.254  0.163
+1997  8882.0  7.237  1.219  0.170
+1998  8275.0  7.238  1.238  0.160
+1999  6375.0  7.251  1.210  0.163
+2000  9509.0  7.432  1.212  0.178
+2001  7275.0  7.381  1.213  0.181
+2002  5623.0  7.471  1.219  0.220
+2003  7253.0  7.263  1.247  0.141
+2004  8782.0  7.107  1.286  0.175
+2005  8390.0  7.103  1.309  0.138
+2006  6264.0  7.282  1.319  0.148
+2007  7637.0  7.169  1.329  0.144
+2008  6989.0  7.186  1.379  0.141
+2009  9816.0  7.384  1.308  0.189
+2010  7735.0  7.454  1.291  0.234
+2011  7699.0  7.571  1.333  0.217
+2012  7242.0  7.604  1.334  0.234
+2013  6703.0  7.654  1.301  0.246
+2014  7764.0  7.577  1.298  0.236
+2015  8113.0  7.508  1.303  0.200
+2016  7115.0  7.470  1.279  0.241
+2017  5583.0  7.514  1.277  0.206
+2018  7142.0  7.408  1.223  0.191
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+-             89192  0.094 -0.005
+
+--- by Party_orientation:
+                       n     zN     zR
+Party_orientation                     
+-                  89192  0.094 -0.005
+
+--- by Speaker_gender:
+                    n     zN     zR
+Speaker_gender                     
+-               89192  0.094 -0.005
+
+--- by Speaker_role:
+                  n     zN     zR
+Speaker_role                     
+Regular       89192  0.094 -0.005
+Chairperson   85043 -0.099  0.005
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+Grüne          12314  0.214  0.045
+LIF             1916 -0.174  0.034
+NEOS            1849  0.076  0.025
+FPÖ            17123  0.071  0.018
+STRONACH        1313  0.011  0.011
+BZÖ             4154  0.095 -0.005
+ÖVP            23907  0.087 -0.021
+SPÖ            24593  0.073 -0.023
+independent     1539  0.028 -0.229
+
+--- top 15 speakers by zR (n>=200):
+                                                 n     zN     zR
+Speaker_name                    Speaker_party                   
+Alfred Gusenbauer               SPÖ            255  0.448  0.696
+Heinz-Christian Strache         FPÖ            369  1.159  0.675
+Matthias Strolz                 NEOS           236  0.321  0.476
+Reinhold Lopatka                ÖVP            220  0.165  0.473
+Eva Glawischnig-Piesczek        Grüne          512  0.577  0.404
+Andreas Khol                    ÖVP            321  0.277  0.404
+Josef Bucher                    BZÖ            341  0.200  0.397
+Bundeskanzler Werner Faymann    SPÖ            298  0.344  0.381
+Karlheinz Kopf                  ÖVP            383  0.286  0.360
+Maria Theresia Fekter           ÖVP            280  0.245  0.321
+Bundeskanzler Wolfgang Schüssel ÖVP            317  0.144  0.313
+Peter Kostelka                  SPÖ            255  0.150  0.306
+Jörg Haider                     FPÖ            203  0.111  0.296
+Peter Haubner                   ÖVP            250  0.405  0.295
+Norbert Hofer                   FPÖ            228  0.251  0.289
+
+--- bottom 10 speakers by zR:
+                                     n     zN     zR
+Speaker_name        Speaker_party                   
+Maximilian Hofmann  FPÖ            250 -0.004 -0.209
+Kurt Gaßner         SPÖ            272 -0.176 -0.223
+Marianne Hagenhofer SPÖ            219  0.105 -0.234
+Dietmar Keck        SPÖ            240  0.048 -0.262
+Wolfgang Großruck   ÖVP            220 -0.061 -0.268
+Franz Eßl           ÖVP            206 -0.109 -0.338
+Erwin Kaipel        SPÖ            239  0.015 -0.355
+Gertrude Aubauer    ÖVP            210  0.112 -0.356
+Nikolaus Prinz      ÖVP            208 -0.104 -0.406
+Rupert Doppler      FPÖ            324 -0.109 -0.436

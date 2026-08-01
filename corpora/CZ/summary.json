@@ -1,0 +1,54 @@
+{
+ "cc": "CZ",
+ "n_speeches": 196185,
+ "n_speakers": 590,
+ "n_words": 30965480,
+ "date_min": "2013-11-25",
+ "date_max": "2023-07-26",
+ "speeches_per_year": {
+  "2013": 1356,
+  "2014": 20031,
+  "2015": 20683,
+  "2016": 22062,
+  "2017": 17602,
+  "2018": 19672,
+  "2019": 23974,
+  "2020": 22173,
+  "2021": 17444,
+  "2022": 17549,
+  "2023": 13639
+ },
+ "top_parties": {
+  "ANO": 43055,
+  "KSČM": 25605,
+  "ODS": 24365,
+  "ČSSD": 22847,
+  "KDU-ČSL": 17878,
+  "Piráti": 16038,
+  "TOP09-S": 16020,
+  "SPD": 11861,
+  "STAN": 5757,
+  "-": 5242,
+  "TOP09": 4971,
+  "Úsvit": 1932,
+  "Usvit": 594,
+  "ANO2011": 17,
+  "CSSD": 3
+ },
+ "party_status": {
+  "-": 22745,
+  "Coalition": 80696,
+  "Opposition": 92744
+ },
+ "party_orientation": {
+  "Centre-right to right": 24365,
+  "Centre-left": 22850,
+  "Centre to centre-right": 66707,
+  "Left to far-left": 25605,
+  "Far-right": 2526,
+  "Centre-right": 20991,
+  "-": 5242,
+  "Centre to centre-left": 16038,
+  "Right to far-right": 11861
+ }
+}

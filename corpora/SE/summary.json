@@ -1,0 +1,54 @@
+{
+ "cc": "SE",
+ "n_speeches": 84662,
+ "n_speakers": 614,
+ "n_words": 29023401,
+ "date_min": "2015-09-15",
+ "date_max": "2022-05-17",
+ "speeches_per_year": {
+  "2015": 4980,
+  "2016": 13800,
+  "2017": 12921,
+  "2018": 10051,
+  "2019": 11944,
+  "2020": 10730,
+  "2021": 14072,
+  "2022": 6164
+ },
+ "top_parties": {
+  "S": 27922,
+  "M": 15245,
+  "MP": 8650,
+  "SD": 7904,
+  "V": 6709,
+  "KD": 5664,
+  "C": 5593,
+  "L": 4765,
+  "-": 1803,
+  "MP;Q61791721": 146,
+  "MP;Q10585380": 121,
+  "SD;M": 72,
+  "Q50383811": 36,
+  "S;SD": 13,
+  "Q50383811;M": 12,
+  "C;Q3360009": 7
+ },
+ "party_status": {
+  "Coalition": 33690,
+  "-": 50972
+ },
+ "party_orientation": {
+  "Centre-left": 36839,
+  "-": 1803,
+  "Centre-right": 20010,
+  "Right to far-right": 7904,
+  "Centre to centre-right": 5593,
+  "Centre-right to right": 5664,
+  "Left": 6709,
+  "Centre-left;Right to far-right": 13,
+  "Right to far-right;Centre-right": 72,
+  "Far-right": 36,
+  "Far-right;Centre-right": 12,
+  "Centre to centre-right;Centre": 7
+ }
+}

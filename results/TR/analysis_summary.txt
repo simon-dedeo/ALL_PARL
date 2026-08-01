@@ -1,0 +1,117 @@
+note: 87484 chair speeches (25.3%) excluded from group tables below
+=== TR: 346437 speeches with NTR at w=36, 2011-07-05..2022-11-16
+corr(N,T)=0.732  global slope R~N (Gamma)=0.257
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2011  11462.0  6.750  1.108  0.305
+2012  30233.0  7.017  1.245  0.308
+2013  30657.0  7.039  1.224  0.304
+2014  32182.0  7.051  1.246  0.275
+2015  21319.0  6.825  1.292  0.251
+2016  49719.0  7.008  1.197  0.269
+2017  34436.0  7.098  1.230  0.245
+2018  29425.0  7.336  1.185  0.294
+2019  26243.0  7.600  1.199  0.267
+2020  30903.0  7.607  1.231  0.243
+2021  27021.0  7.550  1.314  0.244
+2022  22837.0  7.775  1.245  0.288
+
+--- by Party_status:
+                   n     zN     zR
+Party_status                      
+Opposition    166550 -0.136  0.009
+Coalition      84025 -0.196  0.043
+-               8378  0.174  0.032
+
+--- by Party_orientation:
+                              n     zN     zR
+Party_orientation                            
+Centre-left               89182 -0.143 -0.014
+Right                     84025 -0.196  0.043
+Centre-left to left       41184 -0.130  0.062
+Right to far-right        31158 -0.080  0.002
+Centre-right              11572 -0.028  0.034
+-                           674 -0.082  0.035
+Left to far-left            437 -0.493  0.023
+Far-left                    232  0.356  0.073
+Far-right                   160 -0.219 -0.275
+Centre-left to left;Left    118  0.042  0.077
+
+--- by Speaker_gender:
+                     n     zN     zR
+Speaker_gender                      
+M               228932 -0.154  0.021
+F                29942 -0.081  0.022
+U                   79 -0.031 -0.011
+
+--- by Speaker_role:
+                   n     zN     zR
+Speaker_role                      
+Regular       258874 -0.145  0.021
+Chairperson    87484  0.430 -0.062
+Guest             79 -0.031 -0.011
+
+--- era x party status:
+                                     n     zN     zR
+era                Party_status                     
+1_AKP_predominance -               502  0.070  0.090
+                   Coalition     46568  0.082  0.031
+                   Opposition    57464 -0.067 -0.026
+2_Crisis           -               260  0.007 -0.015
+                   Coalition     43786 -0.005  0.013
+                   Opposition    61428  0.004 -0.009
+3_Presidential     -             11914  0.406 -0.015
+                   Coalition     43250 -0.117 -0.026
+                   Opposition    81265  0.003  0.016
+
+--- era gamma:
+                           n  gamma  meanN   stdN
+era                                              
+1_AKP_predominance  104534.0  0.294  7.005  1.228
+2_Crisis            105474.0  0.256  7.000  1.231
+3_Presidential      136429.0  0.262  7.564  1.242
+
+--- parties (n>1000) by zR:
+                    n     zN     zR
+Speaker_party                      
+BDP              1111 -0.241  0.043
+IYI             11507 -0.026  0.035
+HDP             49759  0.027  0.034
+AKP            133604 -0.011  0.007
+MHP             40258  0.111 -0.013
+CHP            107967 -0.033 -0.023
+
+--- top 15 speakers by zR (n>=200):
+                                        n     zN     zR
+Speaker_name          Speaker_party                    
+Kılıçdaroğlu, Kemal   CHP             275 -0.347  0.434
+Erdoğan, Mehmet       AKP             308  0.147  0.392
+Paylan, Garo          HDP            1322 -0.003  0.339
+Baydemir, Osman       HDP             405 -0.069  0.313
+Nazlıaka, Aylin       CHP             206 -0.085  0.305
+Acar Başaran, Ayşe    HDP             382 -0.120  0.299
+Özsoy, Hişyar         HDP             452 -0.279  0.282
+Kaçmaz, Hüseyin       HDP             229  0.042  0.280
+Özdağ, Ahmet Selçuk   AKP             213  0.241  0.261
+Davutoğlu, Ahmet      AKP             365 -0.194  0.242
+Yurdakul, Ahmet Selim MHP             205 -0.038  0.232
+Şahin, İdris          AKP             268 -0.165  0.229
+Hakverdi, Ali Haydar  CHP             238 -0.069  0.228
+Özdiş, İbrahim        CHP             295  0.064  0.221
+Külünk, Metin         AKP             299 -0.235  0.218
+
+--- bottom 10 speakers by zR:
+                                       n     zN     zR
+Speaker_name         Speaker_party                    
+Erdem, Arzu          MHP             279  0.158 -0.145
+Kayan, Türabi        CHP             326 -0.111 -0.148
+Aygun, İlhami Özcan  CHP             376 -0.096 -0.151
+Uzunırmak, Ali       MHP             612 -0.379 -0.163
+Demirel, Çağlar      HDP             949 -0.338 -0.165
+Bak, Osman Aşkın     AKP            1168 -0.499 -0.166
+Aslan, Mehmet Ali    HDP             229  0.079 -0.175
+Çilez, Hasan         AKP             293 -0.708 -0.205
+Özdemir, Malik Ecder CHP             235 -0.688 -0.224
+Cora, Salih          AKP             433 -0.503 -0.251

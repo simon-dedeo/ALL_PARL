@@ -1,0 +1,93 @@
+houses: {'_U': np.int64(177569)}
+note: 50741 chair speeches (28.6%) excluded from group tables below
+=== EE: 177497 speeches with NTR at w=36, 2011-04-05..2022-06-16
+corr(N,T)=0.745  global slope R~N (Gamma)=0.249
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2011   8660.0  7.579  1.042  0.220
+2012  18702.0  7.443  1.050  0.245
+2013  14543.0  7.487  1.316  0.179
+2014  15453.0  7.615  1.034  0.224
+2015  12190.0  7.644  1.048  0.252
+2016  15962.0  7.658  1.041  0.308
+2017  15563.0  7.667  0.982  0.271
+2018  13247.0  7.706  0.993  0.263
+2019   9754.0  7.582  1.020  0.273
+2020  15073.0  7.633  1.054  0.252
+2021  23173.0  7.295  1.088  0.274
+2022  15177.0  7.368  1.036  0.300
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+-             97166 -0.144  0.017
+Coalition     29590 -0.110 -0.039
+
+--- by Party_orientation:
+                           n     zN     zR
+Party_orientation                         
+Centre-left            35615 -0.213  0.000
+-                      34890  0.077  0.023
+Centre-right           28913 -0.217  0.012
+Centre-right to right  13748 -0.186 -0.026
+Right to far-right     13590 -0.258 -0.022
+
+--- by Speaker_gender:
+                    n     zN     zR
+Speaker_gender                     
+M               92847 -0.155  0.002
+F               28105 -0.091  0.007
+U                5804 -0.044  0.022
+
+--- by Speaker_role:
+                   n     zN     zR
+Speaker_role                      
+Regular       122265 -0.151  0.004
+Chairperson    50741  0.340 -0.010
+Guest           4491  0.283 -0.004
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+-              34890  0.077  0.023
+VABA            6426 -0.312  0.017
+RE             36522 -0.006  0.006
+SDE            21268  0.029 -0.000
+KE             35650  0.010 -0.011
+ISA            23685  0.032 -0.015
+EKRE           19056 -0.114 -0.021
+
+--- top 15 speakers by zR (n>=200):
+                                       n     zN     zR
+Speaker_name         Speaker_party                    
+Kallo, Kalev         KE              406 -0.215  0.214
+Jaani, K             -               306  0.430  0.174
+Tõniste, Toomas      -               446  0.033  0.147
+Tsahkna, Margus      -               323 -0.050  0.134
+Juske, Jaak          SDE             278 -0.109  0.123
+Kersna, Liina        RE              377 -0.323  0.120
+Aeg, Raivo           -               236  0.287  0.109
+Võsa, Peeter         KE              261 -0.228  0.104
+Kiisler, Siim Valmar ISA             412 -0.248  0.102
+Ligi, Jürgen         -              1660 -0.064  0.101
+Lenk, Heimar         KE              511 -0.200  0.097
+Ossinovski, Jevgeni  -               847  0.035  0.092
+Parts, Juhan         -               814  0.041  0.092
+Võrklaev, Mart       RE              384 -0.257  0.090
+Hansson, A           -               226  0.099  0.089
+
+--- bottom 10 speakers by zR:
+                                  n     zN     zR
+Speaker_name     Speaker_party                   
+Õunapuu, Jaan    SDE            222 -0.344 -0.097
+Lember, Kajar    SDE            205 -0.297 -0.098
+Marrandi, Jaanus SDE            204 -0.359 -0.116
+Pomerants, Marko ISA            492 -0.237 -0.117
+Riisalu, Aivar   KE             380 -0.299 -0.138
+Luigas, Inara    -              350 -0.290 -0.149
+Vakra, Rainer    SDE            266  0.036 -0.160
+Nool, Erki       ISA            255 -0.234 -0.161
+Hallemaa, Helmut KE             280 -0.320 -0.166
+Mikser, Sven     SDE            308 -0.441 -0.322

@@ -1,0 +1,59 @@
+{
+ "cc": "DK",
+ "n_speeches": 398610,
+ "n_speakers": 372,
+ "n_words": 40950171,
+ "date_min": "2014-10-07",
+ "date_max": "2022-06-07",
+ "speeches_per_year": {
+  "2014": 12322,
+  "2015": 43063,
+  "2016": 57871,
+  "2017": 51683,
+  "2018": 44060,
+  "2019": 41390,
+  "2020": 59748,
+  "2021": 59943,
+  "2022": 28530
+ },
+ "top_parties": {
+  "S": 100008,
+  "DF": 72178,
+  "V": 69481,
+  "EL": 47237,
+  "SF": 30138,
+  "LA": 27822,
+  "RV": 21412,
+  "KF": 11507,
+  "ALT": 8650,
+  "NB": 5058,
+  "UFG": 1315,
+  "IA": 1029,
+  "KD": 678,
+  "FG": 639,
+  "JF": 399,
+  "SIU": 390,
+  "T": 261,
+  "SP": 172,
+  "-": 139,
+  "NQ": 97
+ },
+ "party_status": {
+  "Opposition": 164754,
+  "Coalition": 119400,
+  "-": 114456
+ },
+ "party_orientation": {
+  "Centre-right": 81160,
+  "Centre-left": 100797,
+  "Centre to centre-left": 30062,
+  "Centre-left to left": 30138,
+  "Right": 72178,
+  "Left to far-left": 47237,
+  "Centre-right to right": 27822,
+  "-": 1454,
+  "Left": 2026,
+  "Right to far-right": 5058,
+  "Centre to centre-right": 678
+ }
+}

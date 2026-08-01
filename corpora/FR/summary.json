@@ -1,0 +1,52 @@
+{
+ "cc": "FR",
+ "n_speeches": 714860,
+ "n_speakers": 714,
+ "n_words": 48166019,
+ "date_min": "2017-06-27",
+ "date_max": "2022-06-29",
+ "speeches_per_year": {
+  "2017": 76310,
+  "2018": 179848,
+  "2019": 153107,
+  "2020": 145269,
+  "2021": 140101,
+  "2022": 20225
+ },
+ "top_parties": {
+  "LAREM": 208164,
+  "LR": 166607,
+  "-": 108264,
+  "FI": 42610,
+  "SOC": 39664,
+  "MODEM": 37143,
+  "GDR": 32288,
+  "DEM": 20740,
+  "UDI-AGIR": 20400,
+  "LT": 14145,
+  "NG": 9147,
+  "UDI_I": 4960,
+  "AGIR-E": 3175,
+  "UDI-A-I": 2246,
+  "LC": 2213,
+  "UDI-I": 2134,
+  "EDS": 949,
+  "RE": 11
+ },
+ "party_status": {
+  "Opposition": 278568,
+  "Coalition": 248482,
+  "-": 187810
+ },
+ "party_orientation": {
+  "Centre-right": 168820,
+  "Centre": 208175,
+  "-": 111439,
+  "Left to far-left": 42610,
+  "Left": 42384,
+  "Centre to centre-right": 57883,
+  "Right": 29740,
+  "Centre-left to left": 39664,
+  "Big tent": 14145
+ }
+}

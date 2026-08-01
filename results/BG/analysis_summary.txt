@@ -1,0 +1,104 @@
+houses: {'': np.int64(159236)}
+note: 71046 chair speeches (44.6%) excluded from group tables below
+=== BG: 159164 speeches with NTR at w=36, 2014-10-27..2022-07-29
+corr(N,T)=0.631  global slope R~N (Gamma)=0.365
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2014   5564.0  7.443  1.049  0.375
+2015  26211.0  7.587  1.057  0.379
+2016  22539.0  7.650  1.084  0.396
+2017  15549.0  7.387  1.351  0.301
+2018  22591.0  7.438  1.203  0.387
+2019  16473.0  7.462  1.284  0.382
+2020  16973.0  7.654  1.175  0.359
+2021  13050.0  7.347  1.225  0.329
+2022  20214.0  7.301  1.031  0.414
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+Opposition    36310  0.037  0.007
+Coalition     34361  0.306  0.024
+-             17447  0.068 -0.075
+
+--- by Party_orientation:
+                                   n     zN     zR
+Party_orientation                                 
+Centre-right                   30798  0.292  0.019
+Centre-left                    24381  0.026  0.013
+-                              11565  0.135 -0.108
+Centre                          8976  0.076  0.019
+Right to far-right              4286  0.129 -0.012
+Right                           2870  0.027  0.013
+Far-right                       2131  0.061 -0.046
+Big tent                        1951  0.258  0.063
+Centre to centre-right          1159 -0.051 -0.057
+Centre to centre-right;Centre      1 -0.007  0.849
+
+--- by Speaker_gender:
+                    n     zN     zR
+Speaker_gender                     
+M               65981  0.119 -0.002
+F               22036  0.232 -0.003
+-                 101  0.796  0.036
+
+--- by Speaker_role:
+                  n     zN     zR
+Speaker_role                     
+Regular       88118  0.148 -0.003
+Chairperson   71046 -0.184  0.003
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+RB              6388 -0.097  0.047
+BSPLB           7788 -0.068  0.020
+TISP            4145  0.129  0.019
+BSPFB          20612 -0.026  0.014
+GERB           61285  0.058  0.013
+WCC             8472 -0.103  0.006
+PF              3380 -0.067  0.005
+GERB-UDF        5191 -0.019  0.004
+ABV             2448 -0.276  0.004
+MRF            11004 -0.082  0.003
+DB              1627 -0.055  0.000
+UP              8270 -0.055 -0.021
+BDC-NU          1798 -0.264 -0.064
+AP              1396 -0.100 -0.089
+-              12364  0.155 -0.097
+VOLYA           1178 -0.173 -0.098
+
+--- top 15 speakers by zR (n>=200):
+                                               n     zN     zR
+Speaker_name                 Speaker_party                    
+Kanev, Petar Georgiev        BSPFB           422  0.851  0.285
+Yordanov, Georgi Yordanov    BSPFB           235  0.157  0.253
+Gechev, Rumen Vasilev        BSPLB           218  0.232  0.214
+Hristov, Roumen Dimitrov     RB              376  0.505  0.206
+Nunev, Plamen Dulchev        GERB            350  0.574  0.198
+Ninova, Korneliya Petrova    BSPLB           314  0.184  0.196
+Stoyanova, Menda Kirilova    GERB           2145  0.731  0.189
+Atanasov, Slavcho Stoev      UP              315  0.294  0.182
+Mikov, Mihail Raykov         BSPLB           357  0.060  0.156
+Stoynev, Dragomir Velkov     BSPFB           551  0.094  0.155
+Zelenogorski, Nayden Marinov RB              260  0.256  0.154
+Shopov, Pavel Dimitrov       -               277  0.219  0.142
+Slavov, Peter Vladislavov    RB              618  0.056  0.141
+Ninova, Korneliya Petrova    BSPFB           665  0.157  0.131
+Ananiev, Nastimir Ananiev    WCC             288  0.188  0.121
+
+--- bottom 10 speakers by zR:
+                                            n     zN     zR
+Speaker_name               Speaker_party                   
+Porozhanov, Rumen          -              226  0.227 -0.164
+Garnevski, Spas Georgiev   GERB           222 -0.129 -0.173
+Goranov, Vladislav Ivanov  -              329  0.319 -0.179
+Nedyalkov, Milko Nedyalkov BSPFB          204 -0.214 -0.180
+Nankov, Nikolay Nankov     -              352 -0.044 -0.186
+Ibryamov, Dzheyhan Hasanov MRF            207  0.016 -0.196
+Atalay, Ramadan Bayram     MRF            496 -0.302 -0.203
+Avramova, Petya Tsvetanova -              398  0.425 -0.223
+Taneva, Desislava Zhekova  -              386  0.151 -0.233
+Notev, Yavor Bozhilov      AP             223 -0.728 -0.273

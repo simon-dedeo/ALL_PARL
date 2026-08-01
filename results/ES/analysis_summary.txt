@@ -1,0 +1,99 @@
+houses: {'CD': np.int64(60631), 'CDbis': np.int64(160)}
+group tables restricted to largest house: 'CD'
+note: 29308 chair speeches (48.4%) excluded from group tables below
+=== ES: 60559 speeches with NTR at w=36, 2015-01-20..2023-02-23
+corr(N,T)=0.697  global slope R~N (Gamma)=0.305
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2015   7734.0  6.705  2.364  0.303
+2016   3187.0  7.480  1.381  0.398
+2017   7415.0  7.546  1.118  0.499
+2018   9301.0  7.144  1.799  0.288
+2019   2304.0  7.355  1.057  0.486
+2020   8926.0  7.254  1.004  0.473
+2021  10452.0  7.235  1.152  0.447
+2022   9984.0  6.633  2.329  0.230
+2023   1256.0  7.534  0.900  0.494
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+Opposition    20816  0.248  0.031
+Coalition      9202  0.171 -0.115
+-              1233  0.289 -0.022
+
+--- by Party_orientation:
+                           n     zN     zR
+Party_orientation                         
+Centre-right to right   7016  0.268 -0.047
+Centre-left             6610  0.135 -0.081
+Left                    4452  0.254 -0.035
+Centre-right            3719  0.159  0.042
+Centre-left to left     2709  0.180 -0.017
+Centre                  1793  0.186  0.084
+Right to far-right      1750  0.346 -0.025
+-                       1455  0.344  0.097
+Centre to centre-right   836  0.335  0.041
+Centre to centre-left    456  0.268  0.111
+
+--- by Speaker_gender:
+                    n     zN     zR
+Speaker_gender                     
+M               19569  0.250  0.000
+F               11672  0.187 -0.038
+U                  10  0.667 -0.088
+
+--- by Speaker_role:
+                  n     zN     zR
+Speaker_role                     
+Regular       31067  0.225 -0.018
+Chairperson   29308 -0.242  0.015
+Guest           184  0.610  0.639
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+EAJ-PNV         1793  0.186  0.084
+Cs              4192  0.135  0.071
+-              22204 -0.308  0.003
+PSOE           10688  0.049 -0.022
+Vox             1752  0.344 -0.025
+JxCat-Junts     1008  0.164 -0.043
+PP              7161  0.200 -0.066
+UP              2544  0.081 -0.074
+ERC-S           1204  0.124 -0.153
+
+--- top 15 speakers by zR (n>=200):
+                                                        n     zN     zR
+Speaker_name                          Speaker_party                    
+Casado Blanco, Pablo                  PP              238  0.367  0.412
+Martínez Oblanca, Isidro Manuel       PP-Foro         603  1.024  0.334
+Gamarra Ruiz-Clavijo, Concepción      PP              204  0.274  0.227
+Sánchez Pérez-Castejón, Pedro         PSOE            813  0.421  0.204
+Oramas González-Moro, Ana María       CCa-PNC-NC      256  0.449  0.162
+Legarda Uriarte, Mikel                EAJ-PNV         354  0.386  0.162
+Iglesias Turrión, Pablo               UP              276 -0.022  0.137
+Villalobos Talero, Celia              PP              522  0.376  0.111
+Prendes Prendes, José Ignacio         Cs             1927  0.127  0.093
+Matute García De Jalón, Oskar         EH Bildu        251  0.272  0.092
+Díaz Pérez, Yolanda                   EC-UP           213 -0.056  0.081
+Agirretxea Urresti, Joseba Andoni     EAJ-PNV         283  0.106  0.075
+Baldoví Roda, Joan                    Més Compromís   426  0.557  0.071
+Sagastizabal Unzetabarrenetxea, Idoia EAJ-PNV         333  0.160  0.068
+Navarro Garzón, Micaela               PSOE            716  0.071  0.050
+
+--- bottom 10 speakers by zR:
+                                                           n     zN     zR
+Speaker_name                            Speaker_party                     
+Espinosa De Los Monteros De Simón, Iván Vox              231  0.318  0.014
+Montero Cuadrado, María Jesús           PSOE             476  0.034  0.002
+-                                       -              21230 -0.339 -0.002
+Pastor Julián, Ana María                PP               368 -0.100 -0.012
+Bal Francés, Edmundo                    Cs               211  0.039 -0.036
+Rajoy Brey, Mariano                     PP               344  0.551 -0.041
+Montoro Romero, Cristóbal Ricardo       PP               369  0.194 -0.077
+Montserrat Montserrat, Dolors           PP               322  0.373 -0.087
+Grande-Marlaska Gómez, Fernando         PSOE             327  0.133 -0.149
+Báñez García, María Fátima              PP               228  0.357 -0.244

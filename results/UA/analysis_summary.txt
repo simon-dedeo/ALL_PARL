@@ -1,0 +1,168 @@
+note: 144830 chair speeches (42.7%) excluded from group tables below
+=== UA: 339400 speeches with NTR at w=36, 2002-05-14..2023-11-09
+corr(N,T)=0.739  global slope R~N (Gamma)=0.263
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2002  11296.0  7.603  0.948  0.304
+2003  20898.0  7.730  0.975  0.319
+2004  20665.0  7.780  1.046  0.258
+2005  18796.0  7.907  1.045  0.304
+2006  13658.0  7.894  1.029  0.300
+2007   9576.0  8.024  1.043  0.375
+2008  11754.0  7.751  1.020  0.367
+2009  16674.0  7.827  1.162  0.272
+2010  22300.0  7.653  1.194  0.283
+2011  18672.0  7.832  1.119  0.284
+2012  14435.0  7.654  1.375  0.231
+2013  10258.0  7.820  0.961  0.337
+2014  12292.0  7.793  0.914  0.292
+2015  17006.0  7.787  1.032  0.269
+2016  15882.0  7.819  1.129  0.247
+2017  17254.0  7.646  1.066  0.302
+2018  17918.0  7.665  1.046  0.321
+2019  23701.0  7.101  1.612  0.159
+2020  13626.0  7.748  1.211  0.232
+2021  18133.0  7.770  1.189  0.295
+2022   6438.0  8.063  1.035  0.345
+2023   8168.0  7.882  1.008  0.334
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+Opposition    76179  0.074 -0.032
+Coalition     71951  0.164  0.002
+-             46440  0.093  0.067
+
+--- by Party_orientation:
+                           n     zN     zR
+Party_orientation                         
+Centre-right           56647 -0.064 -0.021
+Centre                 50883  0.236  0.010
+Big tent               18372  0.016 -0.021
+Centre to centre-left  14993  0.142 -0.015
+-                      14984  0.193  0.181
+Far-left               14267  0.346 -0.020
+Centre-right to right   7191  0.143  0.015
+Left                    6275 -0.110 -0.050
+Syncretic politics      4591  0.432 -0.037
+Right to far-right      3230  0.194 -0.009
+
+--- by Speaker_gender:
+                     n     zN     zR
+Speaker_gender                      
+M               169730  0.107  0.004
+F                24830  0.145  0.004
+-                   10  0.159  0.428
+
+--- by Speaker_role:
+                   n     zN     zR
+Speaker_role                      
+Regular       186778  0.110 -0.005
+Chairperson   144830 -0.150 -0.005
+Guest           7792  0.151  0.226
+
+--- era x party status:
+                               n     zN     zR
+era          Party_status                     
+1_Kuchma     -             29638 -0.054  0.032
+             Coalition      4378  0.427  0.018
+             Opposition    18843 -0.014 -0.055
+2_Orange     -             26989 -0.021  0.032
+             Coalition     30502 -0.029 -0.019
+             Opposition    12967  0.111 -0.022
+3_Yanukovych -             33728 -0.109  0.005
+             Coalition     13783  0.286  0.005
+             Opposition    18154 -0.014 -0.012
+4_PostMaidan -             45434 -0.112  0.007
+             Coalition     22484  0.121  0.010
+             Opposition    12434  0.189 -0.042
+5_Zelensky   -             30979 -0.091  0.008
+             Coalition      9357  0.186  0.021
+             Opposition    15124  0.072 -0.029
+6_War        -              9241  0.026  0.027
+             Coalition      2846  0.000 -0.039
+             Opposition     2519 -0.096 -0.053
+
+--- era gamma:
+                    n  gamma  meanN   stdN
+era                                       
+1_Kuchma      52859.0  0.289  7.722  1.000
+2_Orange      70458.0  0.311  7.875  1.070
+3_Yanukovych  65665.0  0.272  7.730  1.187
+4_PostMaidan  80352.0  0.284  7.737  1.048
+5_Zelensky    55460.0  0.195  7.479  1.428
+6_War         14606.0  0.336  7.962  1.024
+
+--- parties (n>1000) by zR:
+                       n     zN     zR
+Speaker_party                         
+-                  29903  0.089  0.106
+Samopomich          5464 -0.704  0.049
+frSN                7225  0.144  0.049
+frBPP              12842 -0.125  0.025
+PR                  5400 -0.007  0.015
+frNF                6389  0.140  0.014
+frRegU              2130  0.702  0.010
+frPR               20603  0.290  0.009
+BPP                16159 -0.358  0.007
+bZaEdU             17199 -0.106  0.004
+Batkivshchyna       5603 -0.093  0.003
+frSvoboda           1684  0.079  0.002
+bLytvyn            10687 -0.281 -0.006
+frNP10             11998 -0.071 -0.009
+SN                 12678  0.147 -0.015
+frBatkivshchyna    12723 -0.038 -0.016
+frBYuT             16899 -0.006 -0.017
+frLiashko           3991  0.476 -0.017
+CPU                17170 -0.152 -0.018
+frNUNS             16006 -0.140 -0.021
+NF                 18200  0.067 -0.026
+frES                5088  0.033 -0.027
+Batkivshchyna;BPP   1431 -0.057 -0.027
+frCPU              19514  0.177 -0.028
+frUDAR              1594 -0.052 -0.029
+frSamopomich        4711 -0.002 -0.030
+frSPU               9625 -0.122 -0.032
+frOPZZh             4146 -0.053 -0.034
+frHolos             2445  0.118 -0.037
+frNU02             10402 -0.107 -0.048
+Svoboda             2460  0.052 -0.051
+frOpobloc           3763  0.420 -0.052
+frNU06              1887 -0.278 -0.066
+frSDPU(o)           1224 -0.014 -0.067
+grDovira            1242  0.227 -0.118
+
+--- top 15 speakers by zR (n>=200):
+                                                           n     zN     zR
+Speaker_name                           Speaker_party                      
+Samsin, Ihor Leonovyč                  -                 247  0.893  1.523
+Kivalov, Serhij Vasyl'ovyč             frPR              431  0.855  0.604
+Oniščuk, Mykola Vasyl'ovyč             frPPPU-TU         243 -0.026  0.582
+Papijev, Mychajlo Mykolajovyč          PR;Opobloc;OPZZh  204 -0.406  0.552
+Onopenko, Vasyl' Vasyl'ovyč            bBYuT             220  0.012  0.286
+Suchyj, Jaroslav Mychajlovyč           frSDPU(o)         207 -0.221  0.241
+Šlapak, Oleksandr Vitalijovyč          -                 232  0.088  0.234
+Onopenko, Vasyl' Vasyl'ovyč            frBYuT            470  0.285  0.215
+Lucenko, Jurij Vitalijovyč             -                 243 -0.166  0.189
+Rodionov, Mychajlo Kuz'myč             frCPU             239  0.481  0.185
+Venislavs'kyj, Fedir Volodymyrovyč     frSN              214  0.124  0.185
+Jarošenko, Fedir Oleksijovyč           -                 234 -0.053  0.174
+Spivakovs'kyj, Oleksandr Volodymyrovyč frBPP             245  0.151  0.170
+Zvaryč, Roman Mychajlovyč              NU;BPP            229 -0.311  0.170
+Azarov, Mykola Janovyč                 -                 203  0.631  0.169
+
+--- bottom 10 speakers by zR:
+                                              n     zN     zR
+Speaker_name                 Speaker_party                   
+Myronenko, Viktor Andrijovyč frCPU          234  2.101 -0.144
+Solomatin, Jurij Petrovyč    frCPU          723 -0.034 -0.144
+Kaplin, Serhij Mykolajovyč   frUDAR         207  0.162 -0.172
+Cuško, Vasyl' Petrovyč       frSPU          242  1.095 -0.182
+Barna, Oleh Stepanovyč       frBPP          239  0.254 -0.182
+Šurma, Ihor Mychajlovyč      frSDPU(o)      322 -0.175 -0.198
+Zajec', Ivan Oleksandrovyč   frNU02         276 -0.412 -0.201
+Ljaško, Oleh Valerijovyč     Liashko        322  0.225 -0.246
+Bakunec', Pavlo Andrijovyč   grDovira       243  0.252 -0.282
+Černjak, Volodymyr Kyrylovyč frNU02         579 -0.218 -0.393

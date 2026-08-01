@@ -1,0 +1,114 @@
+note: 87705 chair speeches (42.7%) excluded from group tables below
+=== GR: 205366 speeches with NTR at w=36, 2015-02-06..2022-02-01
+corr(N,T)=0.760  global slope R~N (Gamma)=0.216
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2015  24546.0  6.909  1.278  0.250
+2016  37482.0  6.618  1.863  0.249
+2017  28621.0  6.756  1.782  0.223
+2018  23505.0  6.950  1.651  0.174
+2019  26147.0  7.072  1.395  0.198
+2020  32307.0  7.128  1.176  0.200
+2021  30544.0  7.170  1.131  0.215
+2022   2214.0  7.047  1.158  0.228
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+Opposition    64636  0.058  0.051
+Coalition     28195  0.090 -0.011
+-             24830  0.015 -0.052
+
+--- by Party_orientation:
+                           n     zN     zR
+Party_orientation                         
+Centre-left to left    37782 -0.002  0.020
+Centre-right           32648 -0.069  0.021
+Centre-left            14246  0.024  0.036
+-                       8913  0.154 -0.108
+Far-left                7198  0.539  0.025
+Far-right               3234  0.205  0.035
+Centre to centre-left   3035 -0.035 -0.011
+Right                   3014  0.139  0.018
+Right to far-right      2915  0.614  0.114
+Left                    2370  0.149  0.022
+
+--- by Speaker_gender:
+                     n     zN     zR
+Speaker_gender                      
+M               101971  0.063  0.017
+F                15690  0.019 -0.005
+
+--- by Speaker_role:
+                   n     zN     zR
+Speaker_role                      
+Regular       117615  0.057  0.014
+Chairperson    87705 -0.076 -0.019
+Guest             46 -0.288  0.208
+
+--- era x party status:
+                           n     zN     zR
+era      Party_status                     
+1_SYRIZA -              4726  0.206 -0.070
+         Coalition     49111 -0.062 -0.014
+         Opposition    60317  0.034  0.017
+2_ND     -             36390  0.003 -0.040
+         Coalition      4856  0.004 -0.026
+         Opposition    49966 -0.002  0.032
+
+--- era gamma:
+                 n  gamma  meanN   stdN
+era                                    
+1_SYRIZA  114154.0  0.226  6.784  1.693
+2_ND       91212.0  0.204  7.124  1.229
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+Ch.A.           3234  0.205  0.035
+DĪ.SY.         14440  0.057  0.017
+K.K.E.         15193  0.248  0.016
+KIN.AL.         8559 -0.034  0.015
+E.L.            8525  0.105  0.013
+MéRA25          6761 -0.075  0.011
+SY.RIZ.A.      64303 -0.090  0.004
+N.D.           56687 -0.019  0.003
+AN.EL.          4085  0.156 -0.001
+T.P.            8018 -0.113 -0.023
+E.K.            5477  0.068 -0.029
+-               8969  0.154 -0.105
+
+--- top 15 speakers by zR (n>=200):
+                                              n     zN     zR
+Speaker_name                Speaker_party                    
+Giannoylīs, Chrīstos        SY.RIZ.A.       381 -0.297  0.254
+Velopoylos, Kyriakos        E.L.           1023  0.932  0.225
+Lappas, Spyridōnas          SY.RIZ.A.       366  0.021  0.178
+Kasidiarīs, Īlias           Ch.A.           285  0.255  0.173
+Loverdos, Andreas           KIN.AL.         772  0.153  0.148
+Amyras, Geōrgios            N.D.            293  0.045  0.144
+Tzakrī, Theodōra            SY.RIZ.A.       259  0.104  0.141
+Īgoymenidīs, Nikolaos       SY.RIZ.A.       235  0.059  0.140
+Geōrgiadīs, Spyridōn Adōnis N.D.           2200 -0.173  0.125
+Tzavaras, Kōnstantinos      N.D.            776 -0.219  0.121
+Mylōnakīs, Antōnios         E.L.            354  0.140  0.119
+Mayrōtas, Geōrgios          T.P.            333  0.174  0.119
+Filīs, Nikolaos             SY.RIZ.A.       720 -0.031  0.118
+Oikonomoy, Vasileios        N.D.            244 -0.095  0.111
+Dendias, Nikolaos Geōrgios  N.D.            880 -0.003  0.104
+
+--- bottom 10 speakers by zR:
+                                          n     zN     zR
+Speaker_name             Speaker_party                   
+Papaīlioy, Geōrgios      SY.RIZ.A.      245  0.123 -0.123
+Achtsiogloy, Eytychia    -              205  0.229 -0.126
+Livanios, Theodōros      -              220  0.273 -0.134
+Skylakakīs, Theodōros    -              238  0.160 -0.138
+Oikonomoy, Iōannīs       N.D.           351  0.084 -0.141
+Aygenakīs, Eleytherios   N.D.           500 -0.020 -0.146
+Michaīlidoy, Domna Maria -              215  0.177 -0.160
+Tsaklogloy, Panagiōtīs   -              271  0.412 -0.228
+Kontozamanīs, Vasileios  -              828 -0.201 -0.237
+Mendōnī, Stylianī        -              247  0.420 -0.291

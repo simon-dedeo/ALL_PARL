@@ -1,0 +1,86 @@
+houses: {'XXIVNRSITZ_de': np.int64(39816), 'XXNRSITZ_de': np.int64(31600), 'XXIINRSITZ_de': np.int64(30250), 'XXVNRSITZ_de': np.int64(29451), 'XXINRSITZ_de': np.int64(22935), 'XXVIINRSITZ_de': np.int64(21471), 'XXIIINRSITZ_de': np.int64(14607), 'XXVINRSITZ_de': np.int64(12258)}
+group tables restricted to largest house: 'XXIVNRSITZ_de'
+note: 18563 chair speeches (46.7%) excluded from group tables below
+=== AT: 39744 speeches with NTR at w=36, 2008-10-28..2013-09-25
+corr(N,T)=0.778  global slope R~N (Gamma)=0.201
+
+--- yearly (n, meanN, gamma):
+           n  meanN   stdN  gamma
+year                             
+2008   744.0  7.254  1.395  0.097
+2009  9884.0  7.294  1.321  0.171
+2010  7852.0  7.348  1.316  0.223
+2011  7813.0  7.486  1.324  0.180
+2012  7350.0  7.504  1.341  0.219
+2013  6101.0  7.503  1.284  0.246
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+-             12418  0.065 -0.018
+Coalition      5220 -0.006 -0.006
+Opposition     3543  0.166  0.070
+
+--- by Party_orientation:
+                          n     zN     zR
+Party_orientation                        
+Right to far-right     6502  0.099  0.062
+Centre-left            5716  0.018 -0.053
+Centre-right to right  5625  0.042 -0.014
+Centre-left to left    2883  0.165  0.027
+-                       455 -0.227 -0.225
+
+--- by Speaker_gender:
+                    n     zN     zR
+Speaker_gender                     
+M               15143  0.066  0.001
+F                6038  0.060 -0.004
+
+--- by Speaker_role:
+                  n     zN     zR
+Speaker_role                     
+Regular       21162  0.064  0.001
+Chairperson   18563 -0.073  0.000
+Guest            19 -0.295 -1.724
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+ÖVP            10383  0.084  0.094
+FPÖ            10335 -0.172  0.058
+Grüne           2877  0.167  0.032
+BZÖ             3023  0.014 -0.013
+SPÖ            12344  0.040 -0.121
+
+--- top 15 speakers by zR (n>=200):
+                                         n     zN     zR
+Speaker_name           Speaker_party                    
+Bucher, Josef          BZÖ             213  0.107  0.707
+Cap, Josef             SPÖ             215  0.097  0.403
+Faymann, Werner        SPÖ             203  0.136  0.354
+Neugebauer, Fritz      ÖVP            5090  0.126  0.214
+Fekter, Maria Theresia ÖVP             245  0.127  0.184
+Haubner, Ursula        BZÖ             216 -0.058  0.082
+Kogler, Werner         Grüne           287  0.405  0.064
+Graf, Martin           FPÖ            6924 -0.347  0.025
+Hundstorfer, Rudolf    SPÖ             238 -0.029  0.022
+Widmann, Rainer        BZÖ             217 -0.074 -0.037
+Scheibner, Herbert     BZÖ             265 -0.073 -0.057
+Stadler, Ewald         BZÖ             235  0.083 -0.063
+Öllinger, Karl         Grüne           227  0.130 -0.092
+Grosz, Gerald          BZÖ             268 -0.038 -0.116
+Spindelegger, Michael  ÖVP             224 -0.047 -0.174
+
+--- bottom 10 speakers by zR:
+                                        n     zN     zR
+Speaker_name          Speaker_party                    
+Kogler, Werner        Grüne           287  0.405  0.064
+Graf, Martin          FPÖ            6924 -0.347  0.025
+Hundstorfer, Rudolf   SPÖ             238 -0.029  0.022
+Widmann, Rainer       BZÖ             217 -0.074 -0.037
+Scheibner, Herbert    BZÖ             265 -0.073 -0.057
+Stadler, Ewald        BZÖ             235  0.083 -0.063
+Öllinger, Karl        Grüne           227  0.130 -0.092
+Grosz, Gerald         BZÖ             268 -0.038 -0.116
+Spindelegger, Michael ÖVP             224 -0.047 -0.174
+Prammer, Barbara      SPÖ            6725  0.050 -0.181

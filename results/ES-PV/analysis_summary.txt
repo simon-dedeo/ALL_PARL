@@ -1,0 +1,90 @@
+houses: {'': np.int64(37338)}
+note: 19657 chair speeches (52.7%) excluded from group tables below
+=== ES-PV: 37266 speeches with NTR at w=36, 2015-02-05..2022-10-28
+corr(N,T)=0.730  global slope R~N (Gamma)=0.274
+
+--- yearly (n, meanN, gamma):
+           n  meanN   stdN  gamma
+year                             
+2015  5035.0  8.467  1.038  0.344
+2016  3813.0  8.443  1.082  0.372
+2017  5611.0  8.575  1.059  0.241
+2018  5454.0  8.341  1.656  0.197
+2019  5087.0  8.528  1.145  0.346
+2020  2671.0  8.509  1.128  0.270
+2021  5468.0  8.497  1.152  0.218
+2022  4127.0  8.402  1.396  0.344
+
+--- by Party_status:
+                 n     zN     zR
+Party_status                    
+Opposition    9378 -0.036  0.093
+Coalition     7192 -0.229 -0.155
+-             1039  0.108  0.113
+
+--- by Party_orientation:
+                          n     zN     zR
+Party_orientation                        
+Centre                 5355 -0.226 -0.191
+Left to far-left       3642 -0.033  0.060
+Centre-right to right  3191 -0.067  0.104
+Centre-left            2705 -0.197  0.002
+Left                   1834 -0.059  0.122
+Centre to centre-left   452  0.483  0.176
+Far-right               361  0.224  0.097
+-                        69  0.137  0.097
+
+--- by Speaker_gender:
+                   n     zN     zR
+Speaker_gender                    
+M               9332 -0.125 -0.014
+F               8277 -0.086  0.001
+
+--- by Speaker_role:
+                  n     zN     zR
+Speaker_role                     
+Chairperson   19657  0.095  0.006
+Regular       17607 -0.106 -0.007
+Guest             2 -0.022  0.511
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+EP-IU           1834 -0.059  0.122
+PP              2456 -0.053  0.093
+EH Bildu        3265 -0.046  0.046
+PSE-EE          2705 -0.197  0.002
+EAJ/PNV        25012  0.027 -0.036
+
+--- top 15 speakers by zR (n>=200):
+                                                                   n     zN     zR
+Speaker_name                                      Speaker_party                   
+López de Okariz López de Munain, Maria del Carmen PP             326  0.052  0.211
+Prieto San Vicente, Txarli                        PSE-EE         220 -0.395  0.195
+Becerra Carollo, Jose Ramon                       EP-IU          282  0.052  0.193
+Garrido Knörr, Laura                              PP             326  0.100  0.189
+Barrio Baroja, Carmelo                            PP             587  0.301  0.186
+Hernández Hidalgo, Jon                            EzAn-IU        377  0.082  0.181
+Maneiro Labayen, Gorka                            UPyD           452  0.483  0.176
+Pastor, Garrido José Antonio                      PSE-EE         232 -0.233  0.118
+Martínez Grisaleña, Amaia                         Vox            361  0.224  0.097
+Casanova Alonso, Iker                             EH Bildu       335 -0.208  0.091
+Martínez Zatón, Iñigo                             EP-IU          269 -0.311  0.091
+Kortajarena Ibañez, Nerea                         EH Bildu       211  0.323  0.090
+Ubera Aranzeta, Rebeka                            EH Bildu       418  0.724  0.052
+Otero Gabirondo, Mikel                            EH Bildu       233 -0.362  0.036
+Damborenea Basterretxea, Antonio                  PP             233 -0.529  0.016
+
+--- bottom 10 speakers by zR:
+                                                    n     zN     zR
+Speaker_name                     Speaker_party                     
+Otero Gabirondo, Mikel           EH Bildu         233 -0.362  0.036
+Damborenea Basterretxea, Antonio PP               233 -0.529  0.016
+Tejeria Otermin, Bakartxo        EAJ/PNV        19665  0.096  0.006
+Llanos Gómez, Inés Nerea         PP               330 -0.112 -0.018
+Corcuera Leunda, Susana          PSE-EE           238 -0.299 -0.032
+Sánchez Martín, Gloria           PSE-EE           239 -0.227 -0.044
+Urkullu Renteria, Iñigo          EAJ/PNV          885  0.067 -0.075
+Tapia Otaegi, Miren Arantzazu    EAJ/PNV          471 -0.268 -0.097
+Uriarte Toledo, Cristina         EAJ/PNV          306 -0.317 -0.154
+Artolazabal Albeniz, Beatriz     EAJ/PNV          239  0.014 -0.218

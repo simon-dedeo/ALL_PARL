@@ -1,0 +1,57 @@
+{
+ "cc": "BE",
+ "n_speeches": 199305,
+ "n_speakers": 522,
+ "n_words": 43197792,
+ "date_min": "2014-06-19",
+ "date_max": "2022-07-13",
+ "speeches_per_year": {
+  "2014": 5777,
+  "2015": 28163,
+  "2016": 28120,
+  "2017": 25512,
+  "2018": 23792,
+  "2019": 14273,
+  "2020": 24897,
+  "2021": 31184,
+  "2022": 17587
+ },
+ "top_parties": {
+  "-": 42137,
+  "N-VA": 36484,
+  "PS": 26254,
+  "Ecolo": 14074,
+  "MR": 12334,
+  "sp.a": 12182,
+  "CD&V": 10380,
+  "Open Vld": 10277,
+  "VB": 8094,
+  "Groen": 7192,
+  "cdH": 7166,
+  "PTB": 6941,
+  "PVDA-PTB": 2186,
+  "DéFi": 1892,
+  "FDF": 660,
+  "Vuye_Wouters": 391,
+  "Les Engagés": 303,
+  "PP": 229,
+  "LDD": 129
+ },
+ "party_status": {
+  "Coalition": 72464,
+  "Opposition": 77597,
+  "-": 49244
+ },
+ "party_orientation": {
+  "Centre-left to left": 47520,
+  "Centre-right to right": 36484,
+  "Centre-left": 12182,
+  "-": 42528,
+  "Centre to centre-right": 20098,
+  "Right to far-right": 8323,
+  "Centre-right": 22611,
+  "Left to far-left": 9127,
+  "Right": 129,
+  "Centre": 303
+ }
+}

@@ -1,0 +1,93 @@
+houses: {'ps': np.int64(109578)}
+note: 14240 chair speeches (13.0%) excluded from group tables below
+=== FI: 109506 speeches with NTR at w=36, 2015-05-05..2022-01-25
+corr(N,T)=0.649  global slope R~N (Gamma)=0.358
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2015  11180.0  6.763  1.106  0.444
+2016  16933.0  6.799  1.149  0.413
+2017  17353.0  6.721  1.182  0.411
+2018  16044.0  6.912  1.150  0.341
+2019  14350.0  6.896  1.087  0.388
+2020  16130.0  6.954  1.251  0.303
+2021  17369.0  6.836  1.270  0.280
+2022    147.0  7.091  1.161    NaN
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+Coalition     49351 -0.124 -0.015
+Opposition    45692 -0.181  0.016
+-               223 -0.030  0.078
+
+--- by Party_orientation:
+                        n     zN     zR
+Party_orientation                      
+Centre-left         27285 -0.181  0.011
+Centre              21959 -0.063 -0.033
+Centre-right        21001 -0.151  0.009
+Right to far-right  15853 -0.219 -0.001
+Left                 6973 -0.155  0.039
+Right                2005 -0.151 -0.003
+-                     190  0.049  0.121
+
+--- by Speaker_gender:
+                    n     zN     zR
+Speaker_gender                     
+M               54581 -0.138 -0.004
+F               40683 -0.168  0.006
+U                   2 -0.144 -0.008
+
+--- by Speaker_role:
+                  n     zN     zR
+Speaker_role                     
+Regular       95266 -0.151  0.000
+Chairperson   14240  1.009 -0.003
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+VAS             6973 -0.155  0.039
+SIN             2430  0.029  0.025
+KD              4328 -0.079  0.020
+SDP            22886  0.009  0.019
+VIHR            7269 -0.237  0.011
+KOK            19749  0.011  0.011
+PS             18830 -0.035 -0.017
+RKP             2783  0.500 -0.020
+KESK           23827  0.083 -0.034
+
+--- top 15 speakers by zR (n>=200):
+                                        n     zN     zR
+Speaker_name           Speaker_party                   
+Halla-aho, Jussi       PS             231 -0.231  0.589
+Eloranta, Eeva-Johanna SDP            278  0.017  0.517
+Koskinen, Johannes     SDP            236 -0.130  0.298
+Modig, Silvia          VAS            221 -0.000  0.290
+Purra, Riikka          PS             366 -0.159  0.255
+Kaikkonen, Antti       KESK           276 -0.231  0.254
+Ohisalo, Maria         VIHR           343 -0.075  0.237
+Mustajärvi, Markus     VAS            241 -0.285  0.234
+Jokinen, Kalle         KOK            218 -0.125  0.203
+Haavisto, Pekka        VIHR           337 -0.331  0.167
+Stubb, Alexander       KOK            219 -0.073  0.162
+Tavio, Ville           PS             513 -0.198  0.156
+Berner, Anne           KESK           259  0.130  0.150
+Lohela, Maria          SIN            433  0.873  0.145
+Kanerva, Ilkka         KOK            232 -0.455  0.136
+
+--- bottom 10 speakers by zR:
+                                    n     zN     zR
+Speaker_name       Speaker_party                   
+Marttinen, Matias  KOK            269 -0.301 -0.166
+Hakkarainen, Teuvo PS             373 -0.172 -0.166
+Pakkanen, Markku   KESK           369 -0.339 -0.172
+al-Taee, Hussein   SDP            218 -0.319 -0.181
+Semi, Matti        VAS            328 -0.346 -0.191
+Könttä, Joonas     KESK           212 -0.379 -0.200
+Hopsu, Inka        VIHR           265 -0.321 -0.221
+Savio, Sami        PS             631 -0.224 -0.261
+Kinnunen, Mikko    KESK           398 -0.229 -0.273
+Kettunen, Tuomas   KESK           239 -0.236 -0.333

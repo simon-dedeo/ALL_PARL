@@ -1,0 +1,118 @@
+note: 53803 chair speeches (49.1%) excluded from group tables below
+=== HU: 109636 speeches with NTR at w=36, 2014-05-12..2023-07-07
+corr(N,T)=0.742  global slope R~N (Gamma)=0.255
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2014   8337.0  8.225  1.080  0.241
+2015  17169.0  8.244  1.075  0.226
+2016  14315.0  8.201  1.105  0.232
+2017  12978.0  8.209  1.095  0.250
+2018   9668.0  8.254  1.081  0.266
+2019   9769.0  8.227  1.104  0.259
+2020  14410.0  8.168  1.121  0.269
+2021   9803.0  8.347  1.087  0.292
+2022   7476.0  8.344  1.093  0.285
+2023   5711.0  8.317  1.121  0.276
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+Opposition    25253  0.106 -0.008
+Coalition     21602  0.170 -0.007
+-              8978  0.176 -0.055
+
+--- by Party_orientation:
+                            n     zN     zR
+Party_orientation                          
+Right to far-right      17276  0.134  0.004
+Centre-left             10624  0.027  0.012
+Centre-right             8871  0.177 -0.011
+Right                    7166  0.228 -0.063
+Centre to centre-left    4905  0.250 -0.040
+-                        4768  0.230 -0.054
+Centre-left to left      1261 -0.149 -0.030
+Far-right                 520  0.107 -0.100
+Centre                    364 -0.181  0.092
+Centre to centre-right     77 -0.231  0.087
+
+--- by Speaker_gender:
+                    n     zN     zR
+Speaker_gender                     
+M               48587  0.165 -0.019
+F                7225 -0.016  0.007
+-                  21  0.823  0.049
+
+--- by Speaker_role:
+                  n     zN     zR
+Speaker_role                     
+Chairperson   53803 -0.147  0.016
+Regular       49226  0.135 -0.010
+Guest          6607  0.192 -0.059
+
+--- era x party status:
+                            n     zN     zR
+era       Party_status                     
+1_Fidesz3 -              4667  0.182 -0.001
+          Coalition     28418 -0.055  0.015
+          Opposition    19714  0.036 -0.021
+2_Fidesz4 -              5227  0.197  0.002
+          Coalition     24385 -0.062  0.000
+          Opposition    14038  0.033 -0.002
+3_Fidesz5 -              1954  0.285  0.017
+          Coalition      7499 -0.084  0.002
+          Opposition     3734  0.019 -0.014
+
+--- era gamma:
+                 n  gamma  meanN   stdN
+era                                    
+1_Fidesz3  52799.0  0.236  8.221  1.089
+2_Fidesz4  43650.0  0.270  8.240  1.103
+3_Fidesz5  13187.0  0.281  8.332  1.105
+
+--- parties (n>1000) by zR:
+                       n     zN     zR
+Speaker_party                         
+-                   7241  0.257  0.036
+Fidesz-frakció     40967 -0.075  0.020
+MSZP-frakció       13546  0.055  0.013
+DK-frakció          2768 -0.110  0.007
+KNDP-frakció       19851 -0.024 -0.019
+JOBBIK-frakció     14166 -0.009 -0.026
+Párbeszéd-frakció   1233 -0.141 -0.027
+LMP-frakció         4846  0.261 -0.041
+Fidesz              1838  0.064 -0.077
+
+--- top 15 speakers by zR (n>=200):
+                                           n     zN     zR
+Speaker_name            Speaker_party                     
+Harangozó, Tamás Attila MSZP-frakció     451 -0.280  0.236
+Kövér, László           -               2481  0.309  0.209
+Tóth, Bertalan          MSZP-frakció     347 -0.077  0.205
+Kövér, László           Fidesz-frakció   429  0.399  0.131
+Korózs, Lajos           MSZP-frakció     272 -0.071  0.123
+Vas, Imre               Fidesz-frakció   308  0.480  0.115
+Orbán, Viktor           Fidesz-frakció   751 -0.183  0.113
+Hollik, István          KNDP-frakció     257 -0.157  0.110
+Volner, János           JOBBIK-frakció   224 -0.127  0.092
+Gulyás, Gergely         Fidesz-frakció   353 -0.122  0.089
+Farkas, Gergely         JOBBIK-frakció   202  0.059  0.086
+Szijjártó, Péter        Fidesz-frakció   265  0.244  0.068
+Arató, Gergely          DK-frakció       558 -0.155  0.064
+Németh, Szilárd István  Fidesz-frakció   243  0.087  0.062
+Dunai, Mónika           Fidesz-frakció   341  0.193  0.045
+
+--- bottom 10 speakers by zR:
+                                           n     zN     zR
+Speaker_name             Speaker_party                    
+Dömötör, Csaba           Fidesz          259 -0.021 -0.124
+Keresztes, László Lóránt LMP-frakció     746  1.078 -0.138
+Legény, Zsolt            MSZP-frakció    207 -0.339 -0.146
+Farkas, Sándor           Fidesz-frakció  281  0.206 -0.148
+Soltész, Miklós          KDNP            288 -0.017 -0.154
+Szilágyi, György         JOBBIK-frakció  597 -0.314 -0.155
+Mesterházy, Attila       MSZP-frakció    539 -0.150 -0.165
+Gyüre, Csaba             JOBBIK-frakció  316 -0.126 -0.181
+Kiss, László             MSZP-frakció    227 -0.125 -0.196
+Hiszékeny, Dezső         MSZP-frakció    248  0.551 -0.362

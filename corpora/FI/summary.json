@@ -1,0 +1,48 @@
+{
+ "cc": "FI",
+ "n_speeches": 146858,
+ "n_speakers": 314,
+ "n_words": 18043534,
+ "date_min": "2015-04-28",
+ "date_max": "2022-01-28",
+ "speeches_per_year": {
+  "2015": 13752,
+  "2016": 20703,
+  "2017": 21946,
+  "2018": 19896,
+  "2019": 19211,
+  "2020": 20132,
+  "2021": 30883,
+  "2022": 335
+ },
+ "top_parties": {
+  "SDP": 32666,
+  "KESK": 31589,
+  "PS": 27463,
+  "KOK": 26574,
+  "VAS": 8783,
+  "VIHR": 7971,
+  "KD": 4677,
+  "RKP": 3736,
+  "SIN": 2948,
+  "-": 203,
+  "LIIK": 200,
+  "KP": 31,
+  "TL": 14,
+  "PV": 3
+ },
+ "party_status": {
+  "Coalition": 82348,
+  "Opposition": 64273,
+  "-": 237
+ },
+ "party_orientation": {
+  "Centre-right": 31465,
+  "Centre": 35359,
+  "Right to far-right": 27463,
+  "Centre-left": 40637,
+  "Left": 8783,
+  "-": 203,
+  "Right": 2948
+ }
+}

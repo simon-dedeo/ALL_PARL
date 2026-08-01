@@ -1,0 +1,109 @@
+houses: {'PSGB_': np.int64(1756086)}
+note: 59045 chair speeches (3.4%) excluded from group tables below
+=== PSGB: 1756014 speeches with NTR at w=36, 1988-11-22..2019-11-05
+corr(N,T)=0.488  global slope R~N (Gamma)=0.521
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+1988   6650.0  5.997  1.125  0.547
+1989  56112.0  5.850  1.083  0.535
+1990  55904.0  5.860  1.078  0.520
+1991  52497.0  5.790  1.122  0.543
+1992  40041.0  5.848  1.125  0.516
+1993  51447.0  5.754  1.135  0.468
+1994  46156.0  5.857  1.105  0.527
+1995  45964.0  5.931  1.132  0.552
+1996  47843.0  5.884  1.165  0.541
+1997  37467.0  5.924  1.122  0.539
+1998  53095.0  5.827  1.173  0.507
+1999  48929.0  5.950  1.174  0.522
+2000  55898.0  5.964  1.127  0.529
+2001  46331.0  6.012  1.163  0.551
+2002  49284.0  6.055  1.200  0.540
+2003  55107.0  6.013  1.208  0.524
+2004  54605.0  6.069  1.182  0.526
+2005  46647.0  6.034  1.169  0.517
+2006  53014.0  6.023  1.170  0.513
+2007  52993.0  6.040  1.178  0.558
+2008  57042.0  5.968  1.196  0.510
+2009  52941.0  6.033  1.129  0.571
+2010  63574.0  5.865  1.116  0.495
+2011  73951.0  5.840  1.131  0.506
+2012  65784.0  5.872  1.140  0.505
+2013  71597.0  5.877  1.148  0.522
+2014  64792.0  5.960  1.155  0.532
+2015  61659.0  5.923  1.180  0.511
+2016  71566.0  5.942  1.166  0.553
+2017  65175.0  5.894  1.148  0.504
+2018  81536.0  5.865  1.183  0.506
+2019  70413.0  5.933  1.144  0.513
+
+--- by Party_status:
+                    n     zN     zR
+Party_status                       
+-             1696969 -0.008  0.003
+
+--- by Party_orientation:
+                         n     zN     zR
+Party_orientation                       
+-                  1696969 -0.008  0.003
+
+--- by Speaker_gender:
+                      n     zN     zR
+Speaker_gender                       
+-               1696969 -0.008  0.003
+
+--- by Speaker_role:
+                    n     zN     zR
+Speaker_role                       
+Regular       1696969 -0.008  0.003
+Chairperson     59045  0.226 -0.089
+
+--- parties (n>1000) by zR:
+                    n     zN     zR
+Speaker_party                      
+GPEW             1643 -0.106  0.075
+Independent      4103  0.110  0.048
+PlaidCymru       9675 -0.001  0.032
+Lab            686390  0.031  0.014
+LibDem         116816 -0.035  0.001
+Con            805197 -0.034 -0.004
+DUP             15514  0.075 -0.006
+SNP             37886 -0.083 -0.028
+other            5989  0.153 -0.040
+UUP              8314 -0.029 -0.050
+SDLP             4365 -0.163 -0.084
+
+--- top 15 speakers by zR (n>=200):
+                                        n     zN     zR
+Speaker_name           Speaker_party                   
+Angela Rayner          Lab            387 -0.030  0.535
+Stan Orme              Lab            214  0.206  0.493
+Tanmanjeet Singh Dhesi Lab            205  0.311  0.430
+Paul Scully            Con            409  0.105  0.427
+John Lamont            Con            276  0.095  0.425
+Nigel Lawson           Con            243 -0.194  0.414
+Scott Mann             Con            301  0.208  0.386
+William Wragg          Con            240 -0.014  0.382
+Ian Gibson             Lab            778  0.587  0.379
+Neil Thorne            Con            213  0.562  0.377
+Ellie Reeves           Lab            238  0.412  0.360
+Linda Perham           Lab            232  0.507  0.354
+Karen Lumley           Con            297  0.020  0.347
+Liz Twist              Lab            335  0.091  0.332
+Teresa Pearce          Lab            223  0.248  0.320
+
+--- bottom 10 speakers by zR:
+                                      n     zN     zR
+Speaker_name        Speaker_party                    
+Gavin Robinson      DUP             431 -0.050 -0.275
+Paul Sweeney        Lab             633 -0.058 -0.278
+Margaret Thatcher   Con            2275  0.147 -0.278
+George Eustice      Con            1352  0.145 -0.280
+John M Taylor       Con             281  0.008 -0.292
+Julie Cooper        Lab             215 -0.398 -0.310
+Anneliese Dodds     Lab             225 -0.062 -0.323
+Nick Gibb           Con            2684 -0.385 -0.324
+Imran Hussain       Lab             253 -0.139 -0.337
+Jeffrey M Donaldson UUP             204 -0.468 -0.460

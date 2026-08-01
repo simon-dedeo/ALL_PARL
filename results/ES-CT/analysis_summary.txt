@@ -1,0 +1,95 @@
+houses: {'..': np.int64(40479)}
+note: 16970 chair speeches (42.0%) excluded from group tables below
+=== ES-CT: 40407 speeches with NTR at w=36, 2015-11-09..2022-07-21
+corr(N,T)=0.786  global slope R~N (Gamma)=0.218
+
+--- yearly (n, meanN, gamma):
+           n  meanN   stdN  gamma
+year                             
+2015   125.0  8.400  1.264    NaN
+2016  5854.0  8.190  1.184  0.219
+2017  5792.0  7.938  1.172  0.252
+2018  4304.0  8.005  1.127  0.220
+2019  7746.0  8.002  1.146  0.244
+2020  6165.0  8.115  1.258  0.206
+2021  5015.0  7.986  1.180  0.207
+2022  5406.0  8.110  1.217  0.184
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+Opposition    12194  0.172  0.026
+-              7546 -0.013 -0.039
+Coalition      3697 -0.230 -0.087
+
+--- by Party_orientation:
+                          n     zN     zR
+Party_orientation                        
+Centre-right to right  5936 -0.058 -0.064
+Centre-right           3806  0.529 -0.008
+Left                   3181 -0.045  0.009
+Left to far-left       2177  0.083 -0.026
+Centre-left to left    1964 -0.179 -0.042
+Centre                 1850 -0.159  0.152
+Big tent               1727 -0.092 -0.045
+-                      1562 -0.033 -0.042
+Centre-left             790 -0.196  0.104
+Right to far-right      444  1.027  0.006
+
+--- by Speaker_gender:
+                    n     zN     zR
+Speaker_gender                     
+M               14807  0.012 -0.023
+F                8630  0.112  0.006
+
+--- by Speaker_role:
+                  n     zN     zR
+Speaker_role                     
+Regular       23437  0.049 -0.013
+Chairperson   16970 -0.068  0.017
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+GP-PSC-UNITS    1850 -0.159  0.152
+GP-JxSi;GP-REP  5898 -0.049  0.024
+JuntsPelSí      8120 -0.029  0.015
+GP-Cs           3306  0.559  0.006
+GP-JxCAT        7506 -0.184 -0.003
+GP-CUP          1835  0.131 -0.003
+ERC             1520 -0.185 -0.009
+GP-ECP          1301 -0.066 -0.015
+GP-JxSi         1183 -0.190 -0.182
+
+--- top 15 speakers by zR (n>=200):
+                                                  n     zN     zR
+Speaker_name                   Speaker_party                     
+Romero Llano, Alícia           GP-PSC-UNITS     208 -0.294  0.242
+Martín Blanco, Ignacio         GP-Cs            319  0.495  0.066
+Costa i Rosselló, Josep        GP-JxCAT        1150 -0.257  0.055
+Borràs i Castanyer, Laura      GP-JxCAT        4260 -0.142  0.051
+Aragonés Chicharro, Vidal      GP-CUP           257  0.762  0.032
+Forcadell i Lluís, Carme       GP-JxSi;GP-REP  5062 -0.038  0.032
+Torrent i Ramió, Roger         JuntsPelSí      7031 -0.032  0.021
+Sirvent Escrig, Maria          GP-CUP           235 -0.070  0.007
+Gallego i Herrera, Joan Carles GP-ECP           886 -0.096 -0.010
+García González, Joan          Cs               211 -0.109 -0.016
+Roldán Suárez, Lorena          GP-Cs            203  0.597 -0.031
+Arrimadas García, Inés         GP-Cs            289  0.647 -0.034
+Fernández Álvarez, Alejandro   PP               204  0.382 -0.042
+Aragonès i Garcia, Pere        ERC              234 -0.359 -0.054
+Carrizosa Torres, Carlos       GP-Cs            609  0.519 -0.076
+
+--- bottom 10 speakers by zR:
+                                               n     zN     zR
+Speaker_name                  Speaker_party                   
+Fernández Álvarez, Alejandro  PP             204  0.382 -0.042
+Aragonès i Garcia, Pere       ERC            234 -0.359 -0.054
+Carrizosa Torres, Carlos      GP-Cs          609  0.519 -0.076
+Coscubiela i Conesa, Joan     GP-CSP         212 -0.513 -0.080
+Sànchez Dipp, Natàlia         GP-CUP         277 -0.122 -0.138
+Riera i Albert, Carles        GP-CUP;GP-CUP  247 -0.188 -0.174
+Rodríguez i Serra, Santi      PP             385 -0.328 -0.216
+Torra i Pla, Joaquim          GP-JxCAT       477 -0.296 -0.261
+Aragonès i Garcia, Pere       GP-ERC         349  0.024 -0.268
+Puigdemont i Casamajó, Carles GP-JxSi        378 -0.351 -0.400

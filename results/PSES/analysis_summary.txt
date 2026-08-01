@@ -1,0 +1,104 @@
+houses: {'PSES_': np.int64(198938)}
+note: 94541 chair speeches (47.5%) excluded from group tables below
+=== PSES: 198866 speeches with NTR at w=36, 1996-05-03..2018-12-20
+corr(N,T)=0.694  global slope R~N (Gamma)=0.311
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+1996   5817.0  6.933  1.582  0.444
+1997  10347.0  6.952  1.620  0.403
+1998  11081.0  6.905  1.691  0.399
+1999  10635.0  6.970  1.704  0.349
+2000   5636.0  6.945  1.897  0.356
+2001   9223.0  6.949  1.922  0.300
+2002   9846.0  6.963  1.756  0.391
+2003  11835.0  6.885  1.742  0.403
+2004   6700.0  7.167  1.268  0.401
+2005   9243.0  7.001  1.726  0.301
+2006   9787.0  7.047  1.691  0.363
+2007   9156.0  7.034  1.877  0.327
+2008   5716.0  7.108  1.788  0.167
+2009   8671.0  6.962  1.774  0.244
+2010   8309.0  7.260  1.200  0.350
+2011   6495.0  7.108  1.498  0.336
+2012  10017.0  6.769  2.161  0.209
+2013  11075.0  6.921  1.990  0.258
+2014   9875.0  6.999  1.852  0.289
+2015   8064.0  6.659  2.298  0.263
+2016   3268.0  7.095  1.487  0.393
+2017   8681.0  7.011  1.760  0.245
+2018   9389.0  6.900  1.729  0.247
+
+--- by Party_status:
+                   n     zN     zR
+Party_status                      
+-             104325  0.264 -0.014
+
+--- by Party_orientation:
+                        n     zN     zR
+Party_orientation                      
+-                  104325  0.264 -0.014
+
+--- by Speaker_gender:
+                     n     zN     zR
+Speaker_gender                      
+-               104325  0.264 -0.014
+
+--- by Speaker_role:
+                   n     zN     zR
+Speaker_role                      
+Regular       104325  0.264 -0.014
+Chairperson    94541 -0.292  0.016
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+GER-IU-ICV      1706  0.374  0.200
+GMX            13406  0.361  0.184
+GIU-ICV         1399  0.350  0.156
+GCC             1593  0.589  0.110
+GIU             3938  0.232  0.072
+GV-PNV          1681  0.089  0.060
+GUPyD           1633  0.211  0.037
+GV EAJ-PNV      4565  0.376  0.035
+GIP             2168  0.280  0.032
+GCs             1146  0.176  0.013
+GER-ERC         1318  0.143  0.011
+GCUP-EC-EM      1545  0.234  0.005
+GC-CiU          7684  0.293 -0.035
+GPSOE          27096  0.223 -0.073
+GPP            31069  0.228 -0.108
+
+--- top 15 speakers by zR (n>=200):
+                                                   n     zN     zR
+Speaker_name                      Speaker_party                   
+Martínez Oblanca, Isidro Manuel   GMX            259  0.380  0.372
+Rajoy Brey, Mariano               GPP            694  0.189  0.348
+Aymerich Cano, Carlos Ignacio     GMX            310  0.434  0.283
+Chiquillo Barber, José María      GMX            263  0.466  0.256
+Mardones Sevilla, Luis            GMX            477  0.843  0.254
+Fernández Davila, Mª Olaia        GMX            993  0.285  0.241
+Pérez Fernández, Rosana           GMX            203  0.346  0.223
+Navarro Casillas, Isaura          GIU-ICV        211  0.332  0.221
+Oramas González-Moro, Ana María   GMX            430  0.430  0.220
+Llamazares Trigo, Gaspar          GER-IU-ICV     433  0.652  0.219
+Ridao i Martín, Joan              GER-IU-ICV     463  0.167  0.212
+Díez González, Rosa María         GMX            437  0.260  0.211
+Tardà i Coma, Joan                GMX            299  0.348  0.211
+Erkoreka Gervasio, Josu Iñaki     GV EAJ-PNV     271  0.160  0.210
+Llamazares Trigo, Gaspar          GIU-ICV        378  0.613  0.204
+
+--- bottom 10 speakers by zR:
+                                                   n     zN     zR
+Speaker_name                      Speaker_party                   
+Hernando Fraile, Rafael Antonio   GPP            306  0.115 -0.220
+Wert Ortega, José Ignacio         GPP            297  0.239 -0.222
+Moratinos Cuyaubé, Miguel Ángel   GPSOE          275  0.221 -0.271
+Alvarez Arza, Magdalena           GPSOE          342  0.309 -0.273
+Lara Carbó, María Teresa de       GPP            275  0.058 -0.276
+Corbacho Chaves, Celestino        GPSOE          219  0.149 -0.283
+Chacón Piqueras, Carme            GPSOE          217  0.216 -0.293
+Mato Adrover, Ana                 GPP            288  0.357 -0.320
+Sebastián Gascón, Miguel          GPSOE          281  0.365 -0.346
+Blanco López, José                GPSOE          214  0.165 -0.469

@@ -1,0 +1,46 @@
+{
+ "cc": "ES-PV",
+ "n_speeches": 39148,
+ "n_speakers": 175,
+ "n_words": 13564549,
+ "date_min": "2015-02-05",
+ "date_max": "2022-10-28",
+ "speeches_per_year": {
+  "2015": 5354,
+  "2016": 4058,
+  "2017": 5847,
+  "2018": 5792,
+  "2019": 5372,
+  "2020": 2792,
+  "2021": 5630,
+  "2022": 4303
+ },
+ "top_parties": {
+  "EAJ/PNV": 26575,
+  "EH Bildu": 3363,
+  "PSE-EE": 2748,
+  "PP": 2539,
+  "EP-IU": 1871,
+  "UPyD": 481,
+  "PP+Cs": 469,
+  "EzAn-IU": 384,
+  "Vox": 365,
+  "PP;PP+Cs": 283,
+  "-": 70
+ },
+ "party_status": {
+  "Coalition": 27977,
+  "Opposition": 9645,
+  "-": 1526
+ },
+ "party_orientation": {
+  "Centre": 26575,
+  "Centre-right to right": 3291,
+  "Centre-left": 2748,
+  "Centre to centre-left": 481,
+  "Left to far-left": 3747,
+  "-": 70,
+  "Left": 1871,
+  "Far-right": 365
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "cc": "LV",
+ "n_speeches": 162782,
+ "n_speakers": 234,
+ "n_words": 9305643,
+ "date_min": "2014-11-04",
+ "date_max": "2022-10-27",
+ "speeches_per_year": {
+  "2014": 3071,
+  "2015": 17946,
+  "2016": 17657,
+  "2017": 16914,
+  "2018": 16496,
+  "2019": 19191,
+  "2020": 29587,
+  "2021": 24588,
+  "2022": 17332
+ },
+ "top_parties": {
+  "NA": 66530,
+  "ZZS": 16994,
+  "-": 16179,
+  "JK": 16121,
+  "VIENOTĪBA": 12513,
+  "AP": 9337,
+  "SASKAŅA": 9231,
+  "JV": 7663,
+  "KPV-LV": 4510,
+  "LRA": 1907,
+  "NSL": 1797
+ },
+ "party_status": {
+  "-": 19496,
+  "Coalition": 127857,
+  "Opposition": 15429
+ },
+ "party_orientation": {
+  "-": 16179,
+  "Centre to centre-right": 16994,
+  "Centre-right": 36297,
+  "Centre-left": 9231,
+  "Centre": 11244,
+  "Right": 68327,
+  "Centre-right to right": 4510
+ }
+}

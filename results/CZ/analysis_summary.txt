@@ -1,0 +1,102 @@
+houses: {'ps': np.int64(185164)}
+note: 96897 chair speeches (52.4%) excluded from group tables below
+=== CZ: 185092 speeches with NTR at w=36, 2013-11-27..2023-07-26
+corr(N,T)=0.669  global slope R~N (Gamma)=0.319
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2013   1203.0  7.950  1.120  0.555
+2014  19016.0  7.923  1.076  0.365
+2015  19434.0  7.912  1.148  0.329
+2016  20569.0  7.859  1.278  0.325
+2017  16619.0  7.855  1.211  0.397
+2018  18602.0  7.888  1.133  0.373
+2019  22150.0  7.624  1.694  0.229
+2020  21234.0  7.846  1.167  0.383
+2021  16712.0  7.725  1.222  0.383
+2022  16823.0  7.968  1.207  0.351
+2023  12730.0  7.683  1.465  0.217
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+Opposition    44843  0.114 -0.018
+Coalition     32176  0.067 -0.040
+-             11176  0.158  0.009
+
+--- by Party_orientation:
+                            n     zN     zR
+Party_orientation                          
+Centre to centre-right  31578  0.078 -0.048
+Centre-right to right   14170  0.125 -0.023
+Centre-left              9739  0.040 -0.018
+Centre-right             8896  0.071 -0.012
+Left to far-left         6668 -0.038 -0.046
+Centre to centre-left    5577  0.079 -0.007
+-                        5173  0.413  0.046
+Right to far-right       3939  0.257  0.021
+Far-right                2455  0.180  0.069
+
+--- by Speaker_gender:
+                    n     zN     zR
+Speaker_gender                     
+M               69995  0.099 -0.030
+F               18108  0.115  0.006
+U                  92  0.402  0.003
+
+--- by Speaker_role:
+                  n     zN     zR
+Speaker_role                     
+Chairperson   96897 -0.093  0.021
+Regular       82977  0.077 -0.027
+Guest          5218  0.513  0.051
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+Úsvit           1880  0.110  0.049
+-               5173  0.413  0.046
+TOP09           4769  0.072  0.032
+STAN            5598 -0.227  0.029
+Piráti         14964 -0.073  0.019
+SPD            11475  0.127  0.015
+KSČM           24848 -0.063  0.003
+TOP09-S        15232 -0.054  0.003
+ČSSD           20141 -0.024 -0.005
+ODS            23709  0.032 -0.005
+ANO            40059  0.003 -0.015
+KDU-ČSL        16650 -0.000 -0.027
+
+--- top 15 speakers by zR (n>=200):
+                                            n     zN     zR
+Speaker_name              Speaker_party                    
+Faltýnek, Jaroslav        ANO             673  0.248  0.294
+Šafránková, Lucie         SPD             200  0.507  0.239
+Okamura, Tomio            Usvit           204  0.916  0.183
+Marksová, Michaela        -               280  0.535  0.177
+Hnyková, Jana             Úsvit           223  0.118  0.151
+Baxa, Martin              ODS             226  0.007  0.126
+Brázdil, Milan            ANO             239  0.150  0.125
+Klán, Jan                 KSČM            275  0.275  0.124
+Bauer, Jan                ODS             354 -0.240  0.123
+Maříková, Karla           SPD             287  0.201  0.103
+Pekarová Adamová, Markéta TOP09          2287  0.067  0.100
+Maláčová, Jana            -               422  0.372  0.097
+Plzák, Pavel              ANO             294  0.027  0.097
+Sklenák, Roman            ČSSD            565  0.364  0.093
+Hamáček, Jan              ČSSD           6398  0.038  0.087
+
+--- bottom 10 speakers by zR:
+                                          n     zN     zR
+Speaker_name            Speaker_party                    
+Klaška, Jaroslav        KDU-ČSL         202 -0.419 -0.120
+Hovorka, Ludvík         KDU-ČSL         494  0.180 -0.122
+Válek, Vlastimil        TOP09           570  0.001 -0.129
+Aulická Jírovcová, Hana KSČM            431 -0.057 -0.136
+Kaňkovský, Vít          KDU-ČSL         494  0.046 -0.169
+Pleticha, Lukáš         ČSSD            221 -0.987 -0.174
+Bělobrádek, Pavel       KDU-ČSL         335 -0.074 -0.178
+Benešík, Ondřej         KDU-ČSL         387  0.088 -0.186
+Kott, Josef             ANO             267  0.056 -0.193
+Kolovratník, Martin     ANO            2221 -0.027 -0.432

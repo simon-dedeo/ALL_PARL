@@ -1,0 +1,120 @@
+houses: {'': np.int64(411544)}
+note: 168634 chair speeches (41.0%) excluded from group tables below
+=== HR: 411472 speeches with NTR at w=36, 2003-12-22..2022-07-15
+corr(N,T)=0.705  global slope R~N (Gamma)=0.293
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2003    124.0  7.435  0.965    NaN
+2004  20612.0  6.767  1.087  0.355
+2005  17345.0  6.941  1.099  0.367
+2006  18456.0  6.923  1.100  0.323
+2007  11297.0  7.099  1.079  0.352
+2008  18340.0  6.986  1.147  0.396
+2009  16829.0  7.104  1.080  0.320
+2010  16083.0  7.125  1.086  0.376
+2011  12196.0  7.215  1.117  0.315
+2012  19752.0  6.794  1.142  0.248
+2013  26247.0  6.840  1.204  0.285
+2014  22225.0  6.908  1.171  0.291
+2015  15598.0  6.999  1.172  0.325
+2016  18616.0  6.512  1.106  0.233
+2017  29041.0  6.665  1.139  0.242
+2018  30540.0  6.747  1.168  0.235
+2019  26000.0  6.853  1.143  0.248
+2020  30935.0  6.889  1.093  0.270
+2021  34836.0  6.819  1.026  0.333
+2022  26400.0  6.769  1.036  0.329
+
+--- by Party_status:
+                   n     zN     zR
+Party_status                      
+Coalition     120503  0.118 -0.022
+Opposition     71866  0.198 -0.009
+-              50469  0.119  0.055
+
+--- by Party_orientation:
+                            n     zN     zR
+Party_orientation                          
+Centre-right            82841  0.119 -0.028
+-                       56389  0.120  0.046
+Centre-left             55302  0.118 -0.030
+Centre-right to right   13844  0.396  0.017
+Centre to centre-left   13177  0.311  0.040
+Centre to centre-right   7779  0.018  0.021
+Centre-left to left      2793  0.009  0.030
+Centre                   2725 -0.026 -0.090
+Far-right                2468  0.680  0.033
+Left                     2171 -0.116 -0.078
+
+--- by Speaker_gender:
+                     n     zN     zR
+Speaker_gender                      
+M               180821  0.148 -0.001
+F                56067  0.142 -0.011
+-                 5950 -0.029  0.024
+
+--- by Speaker_role:
+                   n     zN     zR
+Speaker_role                      
+Regular       242838  0.142 -0.002
+Chairperson   168634 -0.205  0.004
+
+--- parties (n>1000) by zR:
+                         n     zN     zR
+Speaker_party                           
+IDS                   3549  0.723  0.106
+-                    29653  0.160  0.088
+HSLS                  2079 -0.008  0.043
+DP                    1988  0.107  0.040
+HSP                   2322  0.718  0.036
+Hrvatski laburisti    1331  0.024  0.032
+SDSS                  2389  0.140  0.029
+ORaH                  1467 -0.005  0.027
+nezavisni            30411  0.021  0.015
+MOST                 16870  0.294  0.010
+HSS                   9807 -0.067  0.005
+HNS                  14834 -0.091  0.002
+GLAS                  3351  1.110 -0.005
+HDZ                 182267 -0.090 -0.012
+SDP                  82271 -0.042 -0.013
+Živi zid              3559  0.142 -0.023
+PH                    1616  0.104 -0.026
+HDSSB                 8462  0.181 -0.041
+HSU                   2191  0.008 -0.058
+ZK                    2067 -0.130 -0.079
+SIP                   1232 -0.014 -0.148
+
+--- top 15 speakers by zR (n>=200):
+                                        n     zN     zR
+Speaker_name          Speaker_party                    
+Kirin, Ivan           HDZ             263  0.616  0.451
+Petir, Marijana       HSS             390  0.155  0.413
+Plazonić, Željko      -               200  1.110  0.407
+Malenica, Ivan        HDZ             272  0.290  0.332
+Martinović, Juro      -               315  0.628  0.324
+Mikuš Žigman, Nataša  -               322  0.578  0.268
+Katić, Žarko          -               658  0.280  0.236
+Koračević, Zlatko     HNS             333  0.025  0.232
+Zrinušić, Zdravko     -               595  0.433  0.229
+Ćorić, Tomislav       HDZ             327  0.301  0.227
+Martinčević, Natalija Reformisti      239  0.067  0.226
+Lalovac, Boris        -               367  0.632  0.213
+Kajin, Damir          IDS            1734  1.406  0.211
+Širac, Marko          HDZ             249  0.393  0.208
+Vuljanić, Nikola      nezavisni       312  0.100  0.207
+
+--- bottom 10 speakers by zR:
+                                      n     zN     zR
+Speaker_name        Speaker_party                    
+Kapraljević, Antun  HNS             368 -0.187 -0.188
+Lučin, Šime         SDP             851 -0.168 -0.202
+Jelaš, Nadica       SDP             581 -0.138 -0.203
+Bodakoš, Dragutin   SDP             217 -0.064 -0.203
+Pandek, Draženko    SDP             253 -0.032 -0.208
+Šišljagić, Vladimir HDSSB           226 -0.392 -0.245
+Pavić, Željko       nezavisni      1006  0.086 -0.254
+Perman, Biserka     SDP             214 -0.365 -0.258
+Franić, Zdenko      SDP             284  0.032 -0.268
+Fabijanić, Erik     nezavisni       281 -0.261 -0.349

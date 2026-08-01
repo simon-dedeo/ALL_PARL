@@ -1,0 +1,95 @@
+houses: {'PTU': np.int64(109341)}
+note: 39248 chair speeches (35.9%) excluded from group tables below
+=== LV: 109269 speeches with NTR at w=36, 2014-11-04..2022-10-27
+corr(N,T)=0.694  global slope R~N (Gamma)=0.310
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2014   2195.0  8.320  1.525  0.451
+2015   9436.0  8.009  1.401  0.328
+2016  10851.0  7.694  1.680  0.260
+2017  10663.0  8.072  1.374  0.330
+2018  10026.0  8.159  1.517  0.346
+2019  12795.0  8.151  1.558  0.287
+2020  22925.0  7.937  1.249  0.312
+2021  18173.0  7.982  1.312  0.345
+2022  12205.0  8.039  1.459  0.292
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+Coalition     46444 -0.156  0.003
+Opposition    13803  0.161  0.016
+-              9774  0.039 -0.040
+
+--- by Party_orientation:
+                            n     zN     zR
+Party_orientation                          
+Centre-right            19501 -0.215 -0.019
+Centre to centre-right  10669 -0.261  0.015
+Centre                  10222 -0.021  0.013
+Right                    9649  0.004  0.023
+Centre-left              8151  0.326  0.011
+-                        7671 -0.036 -0.042
+Centre-right to right    4158  0.039  0.010
+
+--- by Speaker_gender:
+                    n     zN     zR
+Speaker_gender                     
+M               55453 -0.081  0.000
+F               14568 -0.010 -0.004
+
+--- by Speaker_role:
+                  n     zN     zR
+Speaker_role                     
+Regular       68182 -0.099 -0.001
+Chairperson   39248  0.118  0.001
+Guest          1839  1.173  0.006
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+LRA             1628 -0.022  0.031
+ZZS            12538 -0.203  0.011
+SASKAŅA         8151  0.326  0.011
+AP              8594 -0.021  0.010
+KPV-LV          4158  0.039  0.010
+JV              5416 -0.206  0.007
+VIENOTĪBA       8836 -0.145 -0.012
+-              11404  0.051 -0.024
+JK             12558 -0.112 -0.025
+NSL             1507  0.217 -0.027
+
+--- top 15 speakers by zR (n>=200):
+                                      n     zN     zR
+Speaker_name         Speaker_party                   
+Bondars, Mārtiņš     LRA            481 -0.314  0.163
+Skujiņš, Valdis      ZZS            201 -1.249  0.152
+Jurašs, Juris        JK             393  0.013  0.130
+Trupovnieks, Jānis   ZZS            611 -0.539  0.122
+Agešins, Valērijs    SASKAŅA        434  1.177  0.120
+Voika, Inese         AP             330  0.862  0.116
+Klementjevs, Ivans   SASKAŅA        239  0.256  0.112
+Tērauda, Vita Anda   AP             409  0.104  0.094
+Kalniņš, Ojārs Ēriks VIENOTĪBA      478 -0.036  0.091
+Judins, Andrejs      JV             255  0.335  0.086
+Orlovs, Vitālijs     SASKAŅA        395  0.840  0.086
+Zakatistovs, Atis    KPV-LV         300 -1.994  0.085
+Matīss, Anrijs       VIENOTĪBA      480  0.148  0.078
+Upenieks, Jānis      VIENOTĪBA      439 -0.258  0.073
+Šimfa, Silvija       NSL            285 -0.406  0.071
+
+--- bottom 10 speakers by zR:
+                                      n     zN     zR
+Speaker_name        Speaker_party                    
+Kūtris, Gunārs      -               303  0.242 -0.102
+Adamovičs, Aldis    VIENOTĪBA       448 -0.538 -0.106
+Smiltēns, Edvards   VIENOTĪBA      1123 -0.122 -0.110
+Žunna, Normunds     JK              214  0.134 -0.120
+Ražuks, Romualds    VIENOTĪBA       280 -0.244 -0.154
+Āboltiņa, Solvita   VIENOTĪBA       282 -0.120 -0.166
+Strīķe, Juta        JK              226  0.001 -0.175
+Znotiņš, Reinis     JK              705 -0.305 -0.189
+Bergmanis, Raimonds ZZS             406  0.070 -0.203
+Smiltēns, Edvards   -               281 -0.088 -0.244

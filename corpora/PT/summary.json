@@ -1,0 +1,52 @@
+{
+ "cc": "PT",
+ "n_speeches": 248577,
+ "n_speakers": 753,
+ "n_words": 24152426,
+ "date_min": "2015-01-07",
+ "date_max": "2024-03-13",
+ "speeches_per_year": {
+  "2015": 22601,
+  "2016": 24142,
+  "2017": 25949,
+  "2018": 27322,
+  "2019": 26358,
+  "2020": 25094,
+  "2021": 18821,
+  "2022": 24512,
+  "2023": 50650,
+  "2024": 3128
+ },
+ "top_parties": {
+  "GP-PS": 87370,
+  "GP-PSD": 54499,
+  "GP-PCP": 29051,
+  "GP-BE": 25945,
+  "GP-CDS-PP": 21721,
+  "GP-CH": 12670,
+  "GP-IL": 6036,
+  "GP-PEV": 3782,
+  "GP-PAN": 3552,
+  "GP-L": 1924,
+  "Independente": 1094,
+  "CDS-PP": 474,
+  "-": 262,
+  "Não-inscrito": 195,
+  "PSD": 2
+ },
+ "party_status": {
+  "Coalition": 94565,
+  "Opposition": 152107,
+  "-": 1905
+ },
+ "party_orientation": {
+  "Centre-right": 54501,
+  "Centre-right to right": 28231,
+  "Left to far-left": 54996,
+  "Centre-left": 90922,
+  "Left": 3782,
+  "-": 1551,
+  "Right to far-right": 12670,
+  "Centre-left to left": 1924
+ }
+}

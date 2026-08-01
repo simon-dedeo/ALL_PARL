@@ -1,0 +1,57 @@
+{
+ "cc": "GR",
+ "n_speeches": 342274,
+ "n_speakers": 603,
+ "n_words": 50481795,
+ "date_min": "2015-02-05",
+ "date_max": "2022-02-01",
+ "speeches_per_year": {
+  "2015": 39123,
+  "2016": 75847,
+  "2017": 58996,
+  "2018": 41731,
+  "2019": 39132,
+  "2020": 43899,
+  "2021": 40306,
+  "2022": 3240
+ },
+ "top_parties": {
+  "SY.RIZ.A.": 100915,
+  "N.D.": 87944,
+  "K.K.E.": 28240,
+  "DĪ.SY.": 27342,
+  "T.P.": 16758,
+  "E.K.": 13059,
+  "KIN.AL.": 12173,
+  "E.L.": 11742,
+  "Ch.A.": 11697,
+  "AN.EL.": 11112,
+  "-": 11091,
+  "MéRA25": 8322,
+  "PA.SO.K.": 1485,
+  "PA.SO.K.;DĪ.SY.": 170,
+  "PA.SO.K.;KIN.AL.": 133,
+  "PA.SO.K.;DĪ.SY.;KIN.AL.": 59,
+  "DĪM.AR": 19,
+  "LA.E.": 13
+ },
+ "party_status": {
+  "Opposition": 198282,
+  "Coalition": 90043,
+  "-": 53949
+ },
+ "party_orientation": {
+  "Centre-right": 87944,
+  "Centre-left to left": 100934,
+  "Centre to centre-left": 16758,
+  "Far-right": 11697,
+  "Far-left": 28240,
+  "Right": 11112,
+  "Centre-left": 41362,
+  "-": 11091,
+  "Left to far-left": 13,
+  "Centre": 13059,
+  "Right to far-right": 11742,
+  "Left": 8322
+ }
+}

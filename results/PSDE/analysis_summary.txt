@@ -1,0 +1,100 @@
+houses: {'PSDE_': np.int64(303530)}
+note: 110437 chair speeches (36.4%) excluded from group tables below
+=== PSDE: 303458 speeches with NTR at w=36, 1991-03-12..2018-12-14
+corr(N,T)=0.663  global slope R~N (Gamma)=0.338
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+1991   9446.0  6.880  1.168  0.404
+1992  10253.0  6.974  1.103  0.369
+1993  12792.0  6.918  1.013  0.386
+1994   8860.0  7.005  1.074  0.406
+1995  12405.0  7.031  1.115  0.391
+1996  12718.0  6.968  1.177  0.359
+1997  10309.0  7.152  1.178  0.362
+1998   7522.0  7.202  1.165  0.389
+1999  11908.0  6.961  1.069  0.351
+2000  11041.0  7.073  1.064  0.372
+2001  10799.0  7.094  1.163  0.328
+2002   8564.0  7.188  1.157  0.348
+2003   9029.0  7.230  1.146  0.362
+2004  10083.0  7.202  1.157  0.374
+2005   5922.0  7.317  1.129  0.354
+2006  10787.0  7.166  1.060  0.345
+2007  10052.0  7.183  1.049  0.378
+2008  10971.0  7.239  1.195  0.388
+2009   8706.0  7.439  1.314  0.311
+2010  13813.0  7.168  1.168  0.336
+2011  14381.0  7.235  1.237  0.365
+2012  13595.0  7.302  1.270  0.305
+2013   9473.0  7.388  1.355  0.282
+2014  12693.0  7.127  1.127  0.329
+2015  12365.0  7.069  1.142  0.292
+2016  11304.0  7.133  1.119  0.282
+2017   7444.0  7.205  1.157  0.255
+2018  16223.0  6.854  1.068  0.287
+
+--- by Party_status:
+                   n     zN    zR
+Party_status                     
+-             193021 -0.046 -0.02
+
+--- by Party_orientation:
+                        n     zN    zR
+Party_orientation                     
+-                  193021 -0.046 -0.02
+
+--- by Speaker_gender:
+                     n     zN    zR
+Speaker_gender                     
+-               193021 -0.046 -0.02
+
+--- by Speaker_role:
+                   n     zN     zR
+Speaker_role                      
+Regular       193021 -0.046 -0.020
+Chairperson   110437  0.080  0.035
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+AfD             1308  0.364  0.382
+FDP            38004  0.065  0.076
+PDS/LINKE      26155  0.100  0.063
+GRUENE         34082  0.083 -0.007
+SPD            72635 -0.020 -0.029
+CDU/CSU        78319 -0.036 -0.043
+
+--- top 15 speakers by zR (n>=200):
+                                         n     zN     zR
+Speaker_name            Speaker_party                   
+Frank-Walter Steinmeier SPD            316  0.132  0.839
+Ursula von der Leyen    CDU/CSU        259  0.356  0.679
+Rainer Brüderle         FDP            318  0.423  0.575
+Thomas de Maizière      CDU/CSU        333  0.016  0.549
+Klaus Kinkel            FDP            228  0.200  0.504
+Günter Rexrodt          FDP            390  0.287  0.494
+Annette Schavan         CDU/CSU        211  0.199  0.489
+Wolfgang Schäuble       CDU/CSU        604  0.145  0.461
+Johanna Wanka           CDU/CSU        211  0.111  0.458
+Andrea Nahles           SPD            219  0.191  0.442
+Renate Künast           GRUENE         436  0.274  0.432
+Ulla Schmidt            SPD            240  0.335  0.428
+Gregor Gysi             PDS/LINKE      850  0.311  0.422
+Klaus Ernst             PDS/LINKE      372  0.092  0.403
+Ulrike Flach            FDP            257  0.116  0.402
+
+--- bottom 10 speakers by zR:
+                                       n     zN     zR
+Speaker_name          Speaker_party                   
+Lothar Binding        SPD            230 -0.125 -0.317
+Sascha Raabe          SPD            235 -0.117 -0.345
+Siegfried Scheffler   SPD            280 -0.698 -0.396
+Hansgeorg Hauser      CDU/CSU        284 -0.458 -0.401
+Ernst Dieter Rossmann SPD            283 -0.298 -0.404
+Hans-Peter Uhl        CDU/CSU        225 -0.225 -0.418
+Stephan Mayer         CDU/CSU        297 -0.213 -0.440
+Max Straubinger       CDU/CSU        373 -0.318 -0.495
+Paul Lehrieder        CDU/CSU        267 -0.278 -0.533
+Ulrich Briefs         PDS/LINKE      204  0.086 -0.708

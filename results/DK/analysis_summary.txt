@@ -1,0 +1,99 @@
+houses: {'': np.int64(272076)}
+note: 83134 chair speeches (30.6%) excluded from group tables below
+=== DK: 272004 speeches with NTR at w=36, 2014-10-09..2022-06-07
+corr(N,T)=0.671  global slope R~N (Gamma)=0.333
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2014   8497.0  7.020  1.129  0.378
+2015  29582.0  6.971  1.083  0.302
+2016  38725.0  6.913  1.104  0.287
+2017  34695.0  7.002  1.094  0.339
+2018  30519.0  7.036  1.109  0.383
+2019  28351.0  6.977  1.107  0.347
+2020  40436.0  6.995  1.085  0.327
+2021  41408.0  6.996  1.058  0.352
+2022  19791.0  7.022  1.123  0.321
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+Opposition    86991 -0.252 -0.027
+Coalition     55687  0.009  0.025
+-             46192 -0.270 -0.035
+
+--- by Party_orientation:
+                           n     zN     zR
+Party_orientation                         
+Centre-right           44180 -0.146 -0.046
+Centre-left            40404 -0.015  0.141
+Right                  25443 -0.218  0.068
+Left to far-left       23072 -0.318 -0.047
+Centre to centre-left  20366 -0.279 -0.119
+Centre-left to left    13965 -0.296 -0.122
+Centre-right to right  12301 -0.126 -0.125
+Right to far-right      5018 -0.237 -0.212
+Left                    2015 -0.374  0.080
+-                       1440 -0.394 -0.175
+
+--- by Speaker_gender:
+                     n     zN     zR
+Speaker_gender                      
+M               124779 -0.168 -0.008
+F                64091 -0.201 -0.023
+
+--- by Speaker_role:
+                   n     zN     zR
+Speaker_role                      
+Regular       188870 -0.179 -0.013
+Chairperson    83134  0.408  0.031
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+IA              1025 -0.364  0.377
+S              64225  0.140  0.110
+DF             44684  0.085  0.061
+V              48156  0.054  0.022
+EL             31037 -0.125 -0.029
+LA             18758  0.042 -0.074
+RV             15661 -0.116 -0.085
+SF             19477 -0.108 -0.089
+ALT             8550 -0.287 -0.120
+UFG             1304 -0.453 -0.187
+NB              5018 -0.237 -0.212
+KF             11366 -0.240 -0.249
+
+--- top 15 speakers by zR (n>=200):
+                                        n     zN     zR
+Speaker_name          Speaker_party                    
+Larsen, Aaja Chemnitz IA              981 -0.373  0.392
+Ravn, Troels          S               560  0.026  0.365
+Vind, Birgitte        S               253 -0.099  0.331
+Christensen, Erik     S               274 -0.145  0.313
+Bramsen, Trine        S              1026  0.061  0.310
+Jensen, Leif Lahn     S               880 -0.306  0.309
+Rasmussen, Lars Aslan S               580 -0.074  0.307
+Johansen, Jan         S               231 -0.249  0.296
+Langhoff, Rasmus Horn S               445 -0.026  0.290
+Reissmann, Mette      S               262 -0.154  0.289
+Hav, Orla             S               434  0.022  0.288
+Brandenborg, Bjørn    S               267 -0.091  0.279
+Stoklund, Rasmus      S               905 -0.062  0.277
+Jensen, Thomas        S               459 -0.025  0.260
+Joel, Jens            S              1171 -0.240  0.255
+
+--- bottom 10 speakers by zR:
+                                            n     zN     zR
+Speaker_name               Speaker_party                   
+Dahl, Jonas                SF             228 -0.404 -0.271
+Mikkelsen, Brian           KF             612  0.023 -0.274
+Juul, Mona                 KF             284 -0.355 -0.296
+Christensen, Peter Seier   NB             413 -0.381 -0.319
+Khader, Naser              KF             717 -0.437 -0.507
+Johansson, Anders          KF             381 -0.246 -0.527
+Jerkel, Brigitte Klintskov KF             310 -0.368 -0.539
+Østerby, Orla              KF             253 -0.557 -0.594
+Arge, Magni                T              216 -0.643 -0.627
+Skaale, Sjúrður            JF             371 -0.552 -0.782

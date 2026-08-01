@@ -1,0 +1,43 @@
+{
+ "cc": "IS",
+ "n_speeches": 95286,
+ "n_speakers": 261,
+ "n_words": 31259320,
+ "date_min": "2015-01-20",
+ "date_max": "2022-06-16",
+ "speeches_per_year": {
+  "2015": 19496,
+  "2016": 8616,
+  "2017": 9010,
+  "2018": 12433,
+  "2019": 16964,
+  "2020": 11837,
+  "2021": 8816,
+  "2022": 8114
+ },
+ "top_parties": {
+  "Vg": 15881,
+  "S": 14731,
+  "Sf": 12720,
+  "P": 10950,
+  "-": 10792,
+  "M": 10435,
+  "F": 9302,
+  "V": 4842,
+  "Bf": 2986,
+  "Flf": 2647
+ },
+ "party_status": {
+  "Coalition": 32038,
+  "-": 63248
+ },
+ "party_orientation": {
+  "Centre to centre-right": 34468,
+  "Centre-left": 15367,
+  "Centre": 2986,
+  "Pirate Party": 10950,
+  "Centre-left to left": 15881,
+  "-": 10792,
+  "Centre-right": 4842
+ }
+}

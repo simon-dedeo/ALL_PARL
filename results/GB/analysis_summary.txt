@@ -1,0 +1,114 @@
+houses: {'commons': np.int64(435319), 'lords': np.int64(188808)}
+group tables restricted to largest house: 'commons'
+note: 11231 chair speeches (2.6%) excluded from group tables below
+=== GB: 435247 speeches with NTR at w=36, 2015-01-05..2022-07-21
+corr(N,T)=0.511  global slope R~N (Gamma)=0.496
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2015  53438.0  6.070  1.237  0.451
+2016  59950.0  6.108  1.248  0.501
+2017  55521.0  6.074  1.202  0.469
+2018  69647.0  6.031  1.226  0.485
+2019  59994.0  6.123  1.191  0.478
+2020  56698.0  6.191  1.274  0.510
+2021  44094.0  6.286  1.353  0.555
+2022  35905.0  6.275  1.268  0.552
+
+--- by Party_status:
+                   n     zN     zR
+Party_status                      
+-             307671 -0.043 -0.006
+Opposition    105384  0.095  0.022
+Coalition      10961  0.078 -0.006
+
+--- by Party_orientation:
+                               n     zN     zR
+Party_orientation                             
+Centre-right              265850 -0.054 -0.002
+Centre-left               135710  0.078  0.013
+Centre to centre-left       9786  0.045 -0.026
+Right                       6924  0.086 -0.064
+-                           2341  0.245  0.036
+Centre-left to left         2149 -0.075 -0.083
+Left                         875 -0.014  0.069
+Centre                       216 -0.105 -0.226
+Right to far-right           132 -0.155 -0.123
+Centre-right;Centre-left      22 -0.234 -0.198
+
+--- by Speaker_gender:
+                     n     zN     zR
+Speaker_gender                      
+M               296325 -0.032  0.002
+F               126895  0.051 -0.004
+-                  796  0.736  0.110
+
+--- by Speaker_role:
+                   n     zN     zR
+Speaker_role                      
+Regular       424016 -0.006  0.001
+Chairperson    11231  0.223 -0.027
+
+--- era x party status:
+                                   n     zN     zR
+era             Party_status                      
+1_Cameron       -              73026 -0.038 -0.016
+                Coalition      11361  0.084 -0.006
+                Opposition     29001  0.062  0.042
+2_Brexit_wars   -             138632 -0.035 -0.005
+                Opposition     46530  0.104  0.014
+3_Johnson_COVID -             104862 -0.043 -0.005
+                Opposition     31835  0.140  0.016
+
+--- era gamma:
+                        n  gamma  meanN   stdN
+era                                           
+1_Cameron        113388.0  0.478  6.090  1.243
+2_Brexit_wars    185162.0  0.478  6.074  1.208
+3_Johnson_COVID  136697.0  0.536  6.244  1.299
+
+--- parties (n>1000) by zR:
+                    n     zN     zR
+Speaker_party                      
+I;CON            1081 -0.109  0.164
+LAB            107239  0.103  0.022
+I                1545 -0.008 -0.002
+CON            273519 -0.047 -0.004
+SNP             29050  0.021 -0.013
+LD               9470  0.050 -0.022
+DUP              6924  0.086 -0.064
+PC               1955 -0.083 -0.091
+
+--- top 15 speakers by zR (n>=200):
+                                                   n     zN     zR
+Speaker_name                      Speaker_party                   
+Ashworth, Jonathan Michael Graham LAB            650  0.112  0.620
+Rayner, Angela                    LAB            515  0.173  0.583
+Healey, John                      LAB            430  0.117  0.549
+Mitchell, Andrew John Bower       CON            452  0.122  0.404
+Ryan, Joan Marie                  LAB            225  0.346  0.402
+Nandy, Lisa Eva                   LAB            238  0.162  0.395
+Abbott, Diane Julie               LAB            472  0.157  0.352
+Twigg, Stephen                    LAB            306 -0.094  0.349
+Jack, Alister William             CON            340  0.114  0.342
+Vaz, Keith Anthony                LAB            464  0.285  0.338
+Thornberry, Emily                 LAB            595  0.090  0.325
+Umunna, Chuka Harrison            LAB            244  0.117  0.321
+Hart, Simon Anthony               CON            430  0.167  0.320
+Nokes, Caroline Fiona Ellen       I;CON          206  0.020  0.305
+Tami, Mark Richard                LAB            261  0.198  0.304
+
+--- bottom 10 speakers by zR:
+                                              n     zN     zR
+Speaker_name                Speaker_party                    
+Rodda, Mathew Richard Allen LAB             303 -0.016 -0.277
+Kerevan, George             SNP             275 -0.219 -0.282
+Cadbury, Ruth Margaret      LAB             530  0.008 -0.293
+Ferrier, Margaret           SNP             351 -0.029 -0.305
+Gibb, Nicolas John          CON            1083 -0.581 -0.311
+Durkan, John Mark           SDLP            334 -0.209 -0.352
+Sweeney, Paul John          LAB             441  0.009 -0.384
+Mulholland, Gregory Thomas  LD              247  0.020 -0.402
+Sobel, Alexander David      LAB             284 -0.143 -0.435
+Ferrier, Margaret           SNP;I           262  0.137 -0.445

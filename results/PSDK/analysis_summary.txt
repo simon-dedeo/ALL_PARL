@@ -1,0 +1,102 @@
+houses: {'PSDK_': np.int64(601342)}
+note: 145145 chair speeches (24.1%) excluded from group tables below
+=== PSDK: 601270 speeches with NTR at w=36, 1997-10-09..2018-12-20
+corr(N,T)=0.582  global slope R~N (Gamma)=0.421
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+1997   5323.0  6.879  1.056  0.419
+1998  13652.0  6.845  1.068  0.415
+1999  16034.0  6.862  1.087  0.430
+2000  20216.0  6.708  1.104  0.482
+2001  18975.0  6.659  1.040  0.433
+2002  28579.0  6.530  1.032  0.406
+2003  30213.0  6.490  1.045  0.421
+2004  32596.0  6.469  1.017  0.414
+2005  27757.0  6.402  1.024  0.402
+2006  30323.0  6.409  0.994  0.412
+2007  23999.0  6.374  0.964  0.388
+2008  34873.0  6.205  0.890  0.426
+2009  33234.0  6.254  0.910  0.450
+2010  40235.0  6.237  0.891  0.460
+2011  29519.0  6.332  0.881  0.409
+2012  31092.0  6.257  0.935  0.453
+2013  28191.0  6.260  0.925  0.463
+2014  24820.0  6.247  1.013  0.478
+2015  28955.0  6.222  0.896  0.439
+2016  38301.0  6.122  0.913  0.401
+2017  34427.0  6.182  0.935  0.467
+2018  29956.0  6.167  0.995  0.520
+
+--- by Party_status:
+                   n     zN     zR
+Party_status                      
+-             456125 -0.092 -0.003
+
+--- by Party_orientation:
+                        n     zN     zR
+Party_orientation                      
+-                  456125 -0.092 -0.003
+
+--- by Speaker_gender:
+                     n     zN     zR
+Speaker_gender                      
+-               456125 -0.092 -0.003
+
+--- by Speaker_role:
+                   n     zN     zR
+Speaker_role                      
+Regular       456125 -0.092 -0.003
+Chairperson   145145  0.289  0.010
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+V              91616  0.059  0.114
+S              92110 -0.051  0.092
+UP              1193  0.003  0.088
+DF             57823 -0.169  0.004
+EL             54731 -0.168 -0.047
+SF             47203 -0.188 -0.051
+ALT             5751 -0.149 -0.086
+LA             14613 -0.044 -0.119
+KF             41178 -0.076 -0.128
+CD              3348 -0.284 -0.137
+RV             34073 -0.186 -0.139
+FP              1682 -0.267 -0.213
+KRF             4730 -0.244 -0.288
+KD              1453 -0.306 -0.367
+
+--- top 15 speakers by zR (n>=200):
+                                        n     zN     zR
+Speaker_name          Speaker_party                    
+Freddy Dam            V               232  0.309  0.494
+Charlotte Antonsen    V               887 -0.322  0.439
+Ulrik Kragh           V               461 -0.113  0.433
+Hanne Severinsen      V               283  0.177  0.424
+Annette Lind          S               412 -0.127  0.396
+Troels Christensen    V               222  0.252  0.387
+Jytte Wittrock        S               211  0.148  0.377
+Hans Andersen         V              1679 -0.001  0.358
+Else Winther Andersen V               209 -0.081  0.351
+Jørgen Winther        V               277 -0.285  0.350
+Trine Bramsen         S               958  0.136  0.342
+Inge-Lene Ebdrup      V               424 -0.171  0.340
+Mette Reissmann       S               412  0.057  0.338
+Claus Larsen-Jensen   S               425 -0.237  0.335
+Leif Mikkelsen        V               452  0.106  0.325
+
+--- bottom 10 speakers by zR:
+                                        n     zN     zR
+Speaker_name           Speaker_party                   
+Vivi Kier              KF             883 -0.399 -0.358
+Henrik Rasmussen       KF             239 -0.321 -0.366
+Jørgen Poulsen         RV             206 -0.242 -0.428
+Thorkild B. Fransgaard FP             223 -0.252 -0.428
+Anders Johansson       KF             292  0.016 -0.454
+Tom Behnke             FRI            355 -0.464 -0.470
+Tove Videbæk           KRF            972 -0.241 -0.479
+Bodil Kornbek          KD             219 -0.490 -0.486
+Magni Arge             T              200 -0.247 -0.516
+Tove Videbæk           KD             325 -0.345 -0.661

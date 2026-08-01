@@ -1,0 +1,62 @@
+{
+ "cc": "ES-CT",
+ "n_speeches": 50824,
+ "n_speakers": 348,
+ "n_words": 15648883,
+ "date_min": "2015-10-26",
+ "date_max": "2022-07-21",
+ "speeches_per_year": {
+  "2015": 194,
+  "2016": 7955,
+  "2017": 8055,
+  "2018": 5659,
+  "2019": 10059,
+  "2020": 7304,
+  "2021": 5726,
+  "2022": 5872
+ },
+ "top_parties": {
+  "JuntsPelSí": 11355,
+  "GP-JxSi;GP-REP": 9107,
+  "GP-JxCAT": 8586,
+  "GP-Cs": 4248,
+  "GP-CUP": 2110,
+  "GP-PSC-UNITS": 2043,
+  "ERC": 1652,
+  "GP-ECP": 1509,
+  "GP-JxSi": 1297,
+  "GP-PPC": 1133,
+  "GP-CSP": 993,
+  "GP-CCP": 987,
+  "GP-PSC": 935,
+  "PP": 911,
+  "GP-ERC": 831,
+  "JxCAT": 807,
+  "GP-GM": 507,
+  "GP-VOX": 483,
+  "Independent": 408,
+  "GP-CUP;GP-CUP": 359,
+  "Cs": 274,
+  "CSQP": 178,
+  "PDECAT": 89,
+  "CUP": 18,
+  "ECP": 2
+ },
+ "party_status": {
+  "-": 26912,
+  "Opposition": 14517,
+  "Coalition": 9395
+ },
+ "party_orientation": {
+  "-": 11763,
+  "Left to far-left": 2487,
+  "Left": 3669,
+  "Big tent": 10493,
+  "Centre-right": 4800,
+  "Centre-left": 937,
+  "Centre-right to right": 11666,
+  "Centre-left to left": 2483,
+  "Centre": 2043,
+  "Right to far-right": 483
+ }
+}

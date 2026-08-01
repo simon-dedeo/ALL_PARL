@@ -1,0 +1,59 @@
+{
+ "cc": "BG",
+ "n_speeches": 210018,
+ "n_speakers": 850,
+ "n_words": 26906244,
+ "date_min": "2014-10-27",
+ "date_max": "2022-07-29",
+ "speeches_per_year": {
+  "2014": 7650,
+  "2015": 33431,
+  "2016": 28399,
+  "2017": 18921,
+  "2018": 27353,
+  "2019": 19258,
+  "2020": 23523,
+  "2021": 19617,
+  "2022": 31866
+ },
+ "top_parties": {
+  "GERB": 81655,
+  "BSPFB": 25841,
+  "WCC": 15201,
+  "-": 14927,
+  "MRF": 13701,
+  "UP": 10255,
+  "BSPLB": 9527,
+  "RB": 7592,
+  "GERB-UDF": 7363,
+  "TISP": 7165,
+  "PF": 4000,
+  "ABV": 2993,
+  "BDC-NU": 2227,
+  "DB": 2222,
+  "AP": 1621,
+  "VOLYA": 1321,
+  "RP": 1073,
+  "RUTO": 725,
+  "RUBGWC": 550,
+  "DPS": 58,
+  "DB;WCC": 1
+ },
+ "party_status": {
+  "-": 32604,
+  "Coalition": 124294,
+  "Opposition": 53120
+ },
+ "party_orientation": {
+  "Centre-left": 39086,
+  "-": 17704,
+  "Centre-right": 96610,
+  "Centre": 28960,
+  "Right": 4000,
+  "Far-right": 2694,
+  "Right to far-right": 11576,
+  "Big tent": 7165,
+  "Centre to centre-right": 2222,
+  "Centre to centre-right;Centre": 1
+ }
+}

@@ -1,0 +1,90 @@
+houses: {'ZANA_': np.int64(87188), 'ZANCOP_': np.int64(34117)}
+group tables restricted to largest house: 'ZANA_'
+note: 6886 chair speeches (7.9%) excluded from group tables below
+=== ZA: 87116 speeches with NTR at w=36, 2002-06-24..2026-06-23
+corr(N,T)=0.765  global slope R~N (Gamma)=0.233
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2002     32.0  7.657  1.504    NaN
+2006    673.0  6.828  1.437  0.314
+2007    968.0  6.675  1.498  0.258
+2008   2148.0  6.517  1.369  0.236
+2009   2865.0  6.257  1.339  0.269
+2010   2783.0  6.231  1.365  0.274
+2011   2711.0  6.139  1.265  0.258
+2012   4472.0  5.827  1.273  0.275
+2013   3477.0  5.919  1.299  0.349
+2014   6909.0  4.899  1.554  0.204
+2015  11534.0  4.914  1.633  0.233
+2016   3275.0  5.334  1.844  0.178
+2017   1061.0  5.392  1.445  0.268
+2018   3098.0  5.329  1.569  0.230
+2019   5754.0  5.516  1.419  0.263
+2020   4553.0  5.283  1.454  0.208
+2021   5099.0  5.566  1.361  0.331
+2022   3836.0  5.540  1.515  0.251
+2023   6428.0  5.644  1.426  0.294
+2024   4572.0  5.510  1.493  0.282
+2025   7621.0  5.493  1.379  0.269
+2026   3247.0  5.703  1.243  0.320
+
+--- by Party_status:
+                  n    zN     zR
+Party_status                    
+-             80230  0.03 -0.001
+
+--- by Party_orientation:
+                       n    zN     zR
+Party_orientation                    
+-                  80230  0.03 -0.001
+
+--- by Speaker_gender:
+                    n    zN     zR
+Speaker_gender                    
+-               80230  0.03 -0.001
+
+--- by Speaker_role:
+                  n     zN     zR
+Speaker_role                     
+Regular       80230  0.030 -0.001
+Chairperson    6886 -0.345  0.008
+
+--- parties (n>1000) by zR:
+                   n   zN   zR
+Speaker_party                 
+-              87116 -0.0  0.0
+
+--- top 15 speakers by zR (n>=200):
+                                                                    n     zN     zR
+Speaker_name                                      Speaker_party                    
+Mr M N PAULSEN                                    -               405 -0.242  0.305
+The LEADER OF THE OPPOSITION                      -               442 -0.170  0.254
+Dr P J GROENEWALD                                 -               236  1.227  0.214
+Mr M Q NDLOZI                                     -               637 -0.571  0.193
+Mr W W WESSELS                                    -               311  0.119  0.185
+Mr N F SHIVAMBU                                   -              1246 -0.594  0.168
+Nk M S KHAWULA                                    -               221  0.647  0.155
+The DEPUTY PRESIDENT OF THE REPUBLIC              -               228  0.250  0.145
+Mr M J ELLIS                                      -               412 -0.369  0.126
+The DEPUTY PRESIDENT                              -              1141  0.232  0.115
+Ms Z MAJOZI                                       -               206  0.223  0.102
+The MINISTER OF HEALTH                            -               404  0.107  0.101
+The MINISTER OF JUSTICE AND CORRECTIONAL SERVICES -               344  0.292  0.099
+Ms E N NTLANGWINI                                 -               284 -0.577  0.099
+Ms L L VAN DER MERWE                              -               259  0.248  0.089
+
+--- bottom 10 speakers by zR:
+                                             n     zN     zR
+Speaker_name                Speaker_party                   
+Mr J H VAN DER MERWE        -              212 -0.313 -0.107
+Mr M WATERS                 -              500 -0.461 -0.115
+Mr A M SHAIK-EMAM           -              205  0.206 -0.130
+Mr M MANYI                  -              212 -0.653 -0.147
+Mrs C DUDLEY                -              333  0.150 -0.160
+The CHAIRPERSON OF THE NCOP -              326 -0.434 -0.162
+Mr M M DLAMINI              -              205 -0.849 -0.200
+Mr M G E HENDRICKS          -              428  0.130 -0.292
+Mr W M MADISHA              -              265 -0.307 -0.330
+Mr L M NTSHAYISA            -              200  0.098 -0.351
