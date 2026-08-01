@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""Publication figures for the speaker-identity paper."""
+
+from __future__ import annotations
+
+import argparse
+from pathlib import Path
+
+import matplotlib as mpl
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+
+
+COLORS = {"novelty_z": "#176B87", "innovation_reward_slope": "#B35C1E",
+          "cross_direction": "#665191"}
+LABELS = {
+    "novelty_z": "Novelty",
+    "innovation_reward_slope": "Innovation payoff",
+    "cross_direction": "Directed uptake\n(opp.→gov. − gov.→opp.)",
+    "novelty_z_gap": "Opposition novelty advantage",
+    "reward_gap": "Opposition payoff advantage",
+}
+
+
+def setup() -> None:
+    mpl.rcParams.update({
+        "font.family": "DejaVu Sans", "font.size": 8.5,
+        "axes.spines.top": False, "axes.spines.right": False,
+        "axes.titleweight": "bold", "figure.dpi": 180,
+        "pdf.fonttype": 42, "ps.fonttype": 42,
+    })
+
+
+def save(fig: plt.Figure, stem: Path) -> None:
+    stem.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(stem.with_suffix(".pdf"), bbox_inches="tight")
+    fig.savefig(stem.with_suffix(".png"), bbox_inches="tight", dpi=240)
+    plt.close(fig)
+
+
+def system_forest(derived: Path, figures: Path) -> None:
+    gaps = pd.read_csv(derived / "corpus_gaps.tsv", sep="\t")
+    gaps = gaps[gaps.cc != "HR"].copy()
+    order = gaps[gaps.metric == "novelty_z"].sort_values(
+        "sequence_excess").cc.tolist()
+    y = np.arange(len(order))
+    fig, axes = plt.subplots(1, 3, figsize=(7.15, 7.3), sharey=True)
+    metrics = ("novelty_z", "innovation_reward_slope", "cross_direction")
+    for axis, metric in zip(axes, metrics):
+        frame = gaps[gaps.metric == metric].set_index("cc").loc[order]
+        point = frame.sequence_excess.to_numpy()
+        lower = (frame.opposition_minus_coalition - frame.null_hi).to_numpy()
+        upper = (frame.opposition_minus_coalition - frame.null_lo).to_numpy()
+        axis.errorbar(point, y, xerr=np.vstack((point - lower, upper - point)),
+                      fmt="o", ms=3.4, lw=.8, capsize=1.4,
+                      color=COLORS[metric], ecolor="#888888")
+        axis.axvline(0, color="#222222", lw=.7)
+        axis.grid(axis="x", color="#dddddd", lw=.5)
+        axis.set_title(LABELS[metric], fontsize=9)
+        axis.set_xlabel("Observed − order-null")
+        axis.tick_params(axis="y", length=0)
+    axes[0].set_yticks(y)
+    axes[0].set_yticklabels([
+        code + ("†" if code in {"ES-CT", "ES-GA", "ES-PV"} else "")
+        for code in order])
+    fig.suptitle("Who explores, and whose novelty propagates?", fontsize=11, y=.995)
+    fig.text(.5, .002,
+             "Opposition minus governing coalition; bars are 95% matched-permutation intervals. † Subnational legislature.",
+             ha="center", fontsize=7.5)
+    fig.subplots_adjust(wspace=.12, bottom=.075, top=.93)
+    save(fig, figures / "figure1_system_forest")
+
+
+def switchers_and_time(derived: Path, figures: Path) -> None:
+    switch = pd.read_csv(derived / "switcher_estimates.tsv", sep="\t")
+    temporal = pd.read_csv(derived / "temporal_summary.tsv", sep="\t")
+    fig, (left, right) = plt.subplots(1, 2, figsize=(7.15, 3.25),
+                                     gridspec_kw={"width_ratios": [1, 1.5]})
+    selected = switch[switch.metric.isin(["novelty_z", "excess_resonance"])].copy()
+    selected["label"] = selected.level.str.title() + " — " + selected.metric.map(
+        {"novelty_z": "novelty", "excess_resonance": "excess resonance"})
+    selected = selected.sort_values(["metric", "level"])
+    y = np.arange(len(selected))
+    estimate = selected.twfe_estimate.to_numpy()
+    critical = np.array([1.96] * len(selected))
+    left.errorbar(estimate, y, xerr=critical * selected.twfe_se.to_numpy(),
+                  fmt="o", color="#176B87", ecolor="#777777", capsize=2)
+    left.axvline(0, color="#222222", lw=.7)
+    left.set_yticks(y)
+    left.set_yticklabels(selected.label)
+    left.set_xlabel("Opposition role effect")
+    left.set_title("A. Same actors switch roles", loc="left")
+    left.grid(axis="x", color="#dddddd", lw=.5)
+
+    for outcome, color in (("novelty_z_gap", COLORS["novelty_z"]),
+                           ("reward_gap", COLORS["innovation_reward_slope"])):
+        frame = temporal[(temporal.outcome == outcome) & temporal.year.between(2015, 2021)]
+        right.plot(frame.year, frame.equal_system_mean, marker="o", ms=3,
+                   color=color, label=LABELS[outcome])
+        right.fill_between(frame.year, frame.ci_lo, frame.ci_hi,
+                           color=color, alpha=.14, linewidth=0)
+    right.axhline(0, color="#222222", lw=.7)
+    right.set_xticks(range(2015, 2022))
+    right.set_xlabel("Year")
+    right.set_ylabel("Observed − order-null")
+    right.set_title("B. Comparative division persists", loc="left")
+    right.grid(axis="y", color="#dddddd", lw=.5)
+    right.legend(frameon=False, fontsize=7.5, loc="best")
+    fig.text(.5, -.01,
+             "Panel A: two-way fixed effects among actors observed ≥2 years in each role; 95% cluster intervals. Panel B: equal-system means and bootstrap intervals.",
+             ha="center", fontsize=7.2)
+    fig.subplots_adjust(wspace=.42, bottom=.2)
+    save(fig, figures / "figure2_switchers_time")
+
+    fig, (top, bottom) = plt.subplots(2, 1, figsize=(3.35, 5.0))
+    top.errorbar(estimate, y, xerr=critical * selected.twfe_se.to_numpy(),
+                 fmt="o", color="#176B87", ecolor="#777777", capsize=2)
+    top.axvline(0, color="#222222", lw=.7)
+    top.set_yticks(y)
+    top.set_yticklabels(selected.label, fontsize=7.2)
+    top.set_xlabel("Opposition role effect")
+    top.set_title("A. Same actors switch roles", loc="left", fontsize=9)
+    top.grid(axis="x", color="#dddddd", lw=.5)
+    for outcome, color in (("novelty_z_gap", COLORS["novelty_z"]),
+                           ("reward_gap", COLORS["innovation_reward_slope"])):
+        frame = temporal[(temporal.outcome == outcome) & temporal.year.between(2015, 2021)]
+        bottom.plot(frame.year, frame.equal_system_mean, marker="o", ms=2.8,
+                    color=color, label=LABELS[outcome])
+        bottom.fill_between(frame.year, frame.ci_lo, frame.ci_hi,
+                            color=color, alpha=.14, linewidth=0)
+    bottom.axhline(0, color="#222222", lw=.7)
+    bottom.set_xticks(range(2015, 2022, 2))
+    bottom.set_xlabel("Year")
+    bottom.set_ylabel("Observed − order-null")
+    bottom.set_title("B. Comparative division persists", loc="left", fontsize=9)
+    bottom.grid(axis="y", color="#dddddd", lw=.5)
+    bottom.legend(frameon=False, fontsize=6.7, loc="best")
+    fig.tight_layout(h_pad=1.2)
+    save(fig, figures / "figure2_switchers_time_column")
+
+
+def democracy_diagnostics(derived: Path, figures: Path) -> None:
+    frame = pd.read_csv(derived / "vdem_estimates.tsv", sep="\t")
+    outcomes = ["novelty_z_gap", "reward_gap", "opp_to_gov", "cross_direction"]
+    models = ["country_and_year_fe_level", "country_trends_and_year_fe_level",
+              "first_difference_with_year_fe"]
+    model_labels = ["Country + year FE", "+ country trends", "First difference"]
+    fig, axes = plt.subplots(1, 4, figsize=(7.15, 2.55), sharey=True)
+    for axis, outcome in zip(axes, outcomes):
+        use = frame[frame.outcome == outcome].set_index("model").loc[models]
+        y = np.arange(3)
+        axis.errorbar(use.estimate, y,
+                      xerr=np.vstack((use.estimate - use.ci_lo,
+                                      use.ci_hi - use.estimate)),
+                      fmt="o", color="#4D4D4D", ecolor="#888888", capsize=2)
+        axis.axvline(0, color="#222222", lw=.7)
+        axis.set_title(LABELS.get(outcome, outcome.replace("_", " ")), fontsize=8)
+        axis.set_xlabel("Coefficient")
+        axis.grid(axis="x", color="#dddddd", lw=.5)
+    axes[0].set_yticks(np.arange(3))
+    axes[0].set_yticklabels(model_labels)
+    fig.suptitle("No robust change-design link to legislative constraints", fontsize=10)
+    fig.text(.5, .01,
+             "Coefficient on V-Dem legislative constraints; country-clustered 95% intervals. Subnational legislatures and Croatia excluded.",
+             ha="center", fontsize=7.2)
+    fig.subplots_adjust(wspace=.18, bottom=.26, top=.8)
+    save(fig, figures / "appendix_democracy_diagnostics")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--root", default=".")
+    args = parser.parse_args()
+    root = Path(args.root).resolve()
+    setup()
+    derived = root / "data/derived/speaker_identity"
+    figures = root / "output/speaker_identity/figures"
+    system_forest(derived, figures)
+    switchers_and_time(derived, figures)
+    democracy_diagnostics(derived, figures)
+    print(figures)
+
+
+if __name__ == "__main__":
+    main()

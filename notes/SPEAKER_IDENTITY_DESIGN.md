@@ -118,10 +118,13 @@ compositional effects found in the prior analysis.
 
 The broad sample is the 25 ParlaMint systems used by the published power-
 position benchmark: AT, BA, BE, BG, CZ, DK, ES, ES-CT, ES-GA, ES-PV, FI, FR,
-GB, GR, HR, HU, IT, LV, NL, PL, PT, RS, SI, TR, and UA. Unknown power labels
-remain as context but are not silently recoded. Results will report explicit
-label coverage and restrict comparisons to group-years containing both actor
-types.
+GB, GR, HR, HU, IT, LV, NL, PL, PT, RS, SI, TR, and UA. The external audit
+subsequently found that Croatia's status field does not encode historical
+government membership; HR is therefore retained as a disclosed sensitivity
+case but excluded from confirmatory estimates, leaving 24 legislatures.
+Unknown power labels remain as context but are not silently recoded. Results
+report explicit label coverage and restrict comparisons to group-years
+containing both actor types.
 
 Inference proceeds from strongest to weakest:
 

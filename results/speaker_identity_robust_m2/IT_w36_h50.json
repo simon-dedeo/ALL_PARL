@@ -1,0 +1,95 @@
+{
+  "schema": "allparl-speaker-identity-v1",
+  "created_utc": "2026-08-01T20:01:10.891751+00:00",
+  "args": {
+    "code": "IT",
+    "base": ".",
+    "window": 36,
+    "minlen": 50,
+    "minimum_target": 2,
+    "minimum_cell": 100,
+    "minimum_type": 30,
+    "nperm": 100,
+    "seed": 20260802,
+    "chamber": null,
+    "outdir": "results/speaker_identity_robust_m2",
+    "hash_inputs": true
+  },
+  "population": {
+    "n_modeled": 105457,
+    "n_selected": 41090,
+    "target_group": null,
+    "metadata_source": "corpora/IT/speeches.tsv.gz",
+    "metadata_columns_available": [
+      "ID",
+      "Date",
+      "Term",
+      "Session",
+      "Meeting",
+      "Speaker_role",
+      "Speaker_MP",
+      "Speaker_minister",
+      "Speaker_party",
+      "Speaker_party_name",
+      "Party_status",
+      "Party_orientation",
+      "Speaker_ID",
+      "Speaker_name",
+      "Speaker_gender",
+      "Speaker_birth",
+      "text"
+    ],
+    "metadata_columns_missing_optional": [],
+    "first_date": "2013-03-15",
+    "last_date": "2022-09-20"
+  },
+  "power_counts": {
+    "-": 15891,
+    "Opposition": 12955,
+    "Coalition": 12244
+  },
+  "script_sha256": "66af9d044505c2a0290da984afb935ad6898ec60ca28f996e97ca3a6a1beb2c7",
+  "dependency_sha256": {
+    "code/ntr.py": "fcfaf58039452ed6de26c140f138c9ea95ba9d485d0ec163afaa6e723b0ad9c0"
+  },
+  "inputs": {
+    "corpora/IT/documents.txt": {
+      "size": 53010125,
+      "sha256": "6a0790faf15e650b22577d63a95f73901dab16aab21f977cd089a251567fd6d7"
+    },
+    "corpora/IT/speech_ids.txt": {
+      "size": 5176945,
+      "sha256": "69f205a53cffc096cd3fb9b17bb16218ea10e334d4b0cd20999e5e1562c23ef5"
+    },
+    "corpora/IT/speech_groups.txt": {
+      "size": 1370941,
+      "sha256": "d759cac0e5b67eb365676eac689712766d62e6c393dae5b309f5b8b2ff575304"
+    },
+    "results/IT/lda/theta.txt": {
+      "size": 251476930,
+      "sha256": "4c24d5720306de38bb5e2860a720a07cd641fa10baece2931cc48945edcd95f1"
+    },
+    "corpora/IT/speeches.tsv.gz": {
+      "size": 69458837,
+      "sha256": "0d3ed0cd977764d4cae73586d643e25e33c4c525f255bb2ddbe07012d140f743"
+    }
+  },
+  "outputs": {
+    "power": "results/speaker_identity_robust_m2/IT_w36_h50_power_annual.tsv.gz",
+    "party": "results/speaker_identity_robust_m2/IT_w36_h50_party_annual.tsv.gz",
+    "speaker": "results/speaker_identity_robust_m2/IT_w36_h50_speaker_annual.tsv.gz",
+    "minister": "results/speaker_identity_robust_m2/IT_w36_h50_minister_annual.tsv.gz",
+    "orientation": "results/speaker_identity_robust_m2/IT_w36_h50_orientation_annual.tsv.gz",
+    "mp": "results/speaker_identity_robust_m2/IT_w36_h50_mp_annual.tsv.gz",
+    "gender": "results/speaker_identity_robust_m2/IT_w36_h50_gender_annual.tsv.gz",
+    "reward": "results/speaker_identity_robust_m2/IT_w36_h50_reward_annual.tsv.gz"
+  },
+  "gap_output": "results/speaker_identity_robust_m2/IT_w36_h50_gaps.tsv",
+  "interpretation": {
+    "novelty": "within-group-year standardized departure from the preceding window",
+    "excess_resonance": "Barron-style z(R) residual after z(N), within group-year",
+    "directed": "past-minus-future KL to one labeled recipient type inside the position window",
+    "sequence_excess": "observed value minus within-group-day speech-order null mean",
+    "boundary": "published transcript dependence; not persuasion, listening, or policy influence"
+  }
+}

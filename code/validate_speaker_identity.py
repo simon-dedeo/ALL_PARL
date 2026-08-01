@@ -36,7 +36,10 @@ def require(condition: bool, message: str, errors: list[str]) -> None:
 
 
 def read_table(path: Path) -> pd.DataFrame:
-    return pd.read_csv(path, sep="\t")
+    try:
+        return pd.read_csv(path, sep="\t")
+    except pd.errors.EmptyDataError:
+        return pd.DataFrame()
 
 
 def main() -> None:
@@ -54,6 +57,7 @@ def main() -> None:
     frozen: list[Path] = []
     verified_inputs = 0
     remote_input_records = 0
+    empty_optional_outputs = 0
 
     for code in CODES:
         stem = outdir / f"{code}_w{args.window}_h{args.minlen}"
@@ -102,6 +106,10 @@ def main() -> None:
                 continue
             frozen.append(path)
             frame = read_table(path)
+            if frame.empty and level in {"minister", "orientation", "mp", "gender"}:
+                empty_optional_outputs += 1
+                continue
+            require(not frame.empty, f"{code}: unexpectedly empty {level}", errors)
             require(set(frame.get("cc", [])) <= {code},
                     f"{code}: foreign cc in {level}", errors)
             if level in {"power", "reward"} and not frame.empty:
@@ -162,6 +170,7 @@ def main() -> None:
         },
         "verified_local_input_files": verified_inputs,
         "remote_input_hash_records": remote_input_records,
+        "empty_optional_outputs": empty_optional_outputs,
         "frozen_files": len(records),
         "freeze_manifest": str(freeze_path.relative_to(root)),
         "freeze_manifest_sha256": sha256(freeze_path),

@@ -1,0 +1,16 @@
+{
+  "schema": "allparl-parlgov-power-audit-v1",
+  "source": {
+    "title": "Parliaments and Governments Database: Release 2024",
+    "doi": "10.7910/DVN/2VZ5ZC",
+    "version": "1.0",
+    "database_sha256": "b5f19c475198dc255d38468bbe8cb3febdc30688f4a349ee4d400beb48d60e46"
+  },
+  "scope": "National systems only; exact normalized aliases plus two documented affix removals; composites not forced.",
+  "speech_weighted_unique_match_share": 0.5355482609675927,
+  "speech_weighted_comparable_share": 0.46902478314010754,
+  "speech_weighted_agreement_among_comparable": 0.9303165861009515,
+  "output_sha256": "27f63f5d3ae7d51840569979f9ecbbe756f86f560f9aebc54de0f813ac07dd95",
+  "summary_sha256": "b035543f22afc291ec547c8686db2945cbd56e51f33b48f2ed7b37659ac76dc2",
+  "script_sha256": "85878cdf6d0b457cd8f2f031523376236902acfbcce489a8efde0876edb4eaf4"
+}

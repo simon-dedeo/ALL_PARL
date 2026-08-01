@@ -16,6 +16,12 @@ ntr*.tsv.gz
 /output/pdf/*.aux
 /output/pdf/*.log
 /output/pdf/*.out
+/output/speaker_identity/*.aux
+/output/speaker_identity/*.log
+/output/speaker_identity/*.out
+/output/speaker_identity/speaker_identity.pdf
+/output/speaker_identity/figures/figure2_switchers_time_column.pdf
+/output/speaker_identity/figures/figure2_switchers_time_column.png
 __pycache__/
 /tmp/
 
@@ -32,6 +38,18 @@ __pycache__/
 !/results/comparative_cognition/**
 !/results/speaker_identity/
 !/results/speaker_identity/**
+!/results/speaker_identity_robust/
+/results/speaker_identity_robust/*
+!/results/speaker_identity_robust/*.json
+!/results/speaker_identity_robust/*_gaps.tsv
+!/results/speaker_identity_robust_m2/
+/results/speaker_identity_robust_m2/*
+!/results/speaker_identity_robust_m2/*.json
+!/results/speaker_identity_robust_m2/*_gaps.tsv
+!/results/speaker_identity_robust_m5/
+/results/speaker_identity_robust_m5/*
+!/results/speaker_identity_robust_m5/*.json
+!/results/speaker_identity_robust_m5/*_gaps.tsv
 !/results/derived/
 !/results/derived/**
 !/results/production_v3/

@@ -1,108 +1,69 @@
-# Two Timescales of Parliamentary Cognition
+# ALL_PARL: Political Roles and Parliamentary Cognition
 
-This repository studies how the published order of parliamentary speech changes
-a topic-based relationship between novelty and what follows. It extends Barron
-et al. (PNAS 2018) across 5,149,971 speeches, 42 corpora, and 33 primary
-parliamentary systems.
+This public repository contains two comparative investigations extending the
+novelty--resonance framework of Barron et al. (PNAS 2018). The speaker-identity
+study is the current lead paper; the earlier two-timescale study remains a
+separate, complementary investigation.
 
-The authoritative report is
-[output/pdf/ALL_PARL_research_plan_results.pdf](output/pdf/ALL_PARL_research_plan_results.pdf).
+## 1. Who Gets to Innovate? (lead paper)
 
-## What is measured
+[Read the paper](output/pdf/speaker_identity.pdf) (abstract: 216 words; main
+text: six pages, excluding references and appendices).
 
-For each focal speech:
+Across 1,643,387 selected non-chair speeches in 24 European parliamentary
+systems, raw actor comparisons obscure a political division of exploration.
+After subtracting a matched within-day order null, opposition speech is more
+novel than governing-coalition speech in 19/24 systems (median .028 within-year
+SD; system-bootstrap 95% interval [.014, .049]). The same 67 parties and 631
+speakers also become more novel when observed in opposition, conditional on
+actor and parliament-year fixed effects. Propagation is less general: the
+novelty--resonance payoff tends to favor coalition speech, while directed
+opposition-to-government versus government-to-opposition uptake is balanced
+across systems.
 
-- Novelty is its average topic distance from the previous 36 speeches.
-- Transience is its average topic distance from the next 36 speeches.
-- Resonance is novelty minus transience.
-- Gamma is the regression slope of resonance on novelty across speeches.
+The result is an allocation of transcript-level exploration, not proof of
+creativity, persuasion, learning, or policy influence. COVID-19 comparisons and
+first-differenced V-Dem legislative constraints show no common shift, so these
+measures are not validated indicators of democratic backsliding. Croatia is
+excluded from confirmatory inference after an external ParlGov audit found its
+corpus power-status field historically invalid.
 
-Example: a finance proposal that differs from the prior debate has high
-novelty. If the next speeches discuss the proposal's finance topics, its
-transience is lower and its resonance is positive. If debate returns to
-unrelated business, its transience remains high and its resonance is near zero
-or negative.
+Reproduce and validate the study:
 
-Raw Gamma is partly mechanical because resonance contains novelty and speeches
-from the same day share topics. The analysis therefore uses two matched
-permutations:
+```bash
+PYTHONPATH=code python code/test_speaker_identity.py
+python code/validate_speaker_identity.py
+PYTHONPATH=code python code/synthesize_speaker_identity.py
+PYTHONPATH=code python code/synthesize_speaker_identity_robust.py
+python code/write_speaker_identity_tables.py
+python code/plot_speaker_identity.py
+```
 
-1. The within-day order premium compares Gamma in published order with Gamma
-   after the same day's speeches are shuffled.
-2. The day-order premium compares Gamma in published order with Gamma after
-   intact sitting days are shuffled within calendar year.
+Start with [notes/SPEAKER_IDENTITY_CLAIM_AUDIT.md](notes/SPEAKER_IDENTITY_CLAIM_AUDIT.md)
+for the claim-to-artifact map and
+[notes/SPEAKER_IDENTITY_DESIGN.md](notes/SPEAKER_IDENTITY_DESIGN.md) for the
+design and interpretive boundary. Frozen production outputs are under
+`results/speaker_identity*`; compact derived panels are under
+`data/derived/speaker_identity`.
 
-A positive within-day premium means only that published same-day adjacency
-raises the novelty--resonance slope. A negative day-order premium means only
-that observed placement of intact days lowers the slope relative to randomized
-day placement.
+## 2. Two Timescales of Parliamentary Cognition
 
-## Main result
+[Read the earlier paper](output/pdf/ALL_PARL_research_plan_results.pdf).
 
-The within-day order premium is positive and permutation-significant in all 42
-corpora. Its median across 33 de-duplicated systems is 0.191 (system-bootstrap
-95% interval 0.144--0.215). The day-order premium is negative in 40 of 42
-corpora and has an exact lower-tail p-value at or below .05 in 35; its system median is -0.017
-(-0.026 to -0.010).
+Across 5,149,971 speeches in 42 corpora, published within-day order raises the
+novelty--resonance slope relative to matched speech shuffles in every corpus,
+while shuffling intact sitting days within years produces the opposite-sign
+pattern in 40/42. This establishes that transcript sequencing operates at two
+distinct scales; it does not identify persuasion or deliberative quality.
 
-This is a general two-timescale sequence pattern, not proof that speakers learn
-from one another or that governments deliberately segment debate. Question and
-answer formats, procedural turn taking, party scripts, agenda-item clustering,
-calendar cycles, bill batching, and transcript conventions are all plausible
-explanations. Directed speaker, party, and agenda metadata are needed to
-separate them.
+Its claim audit, provenance, and production record are in
+[notes/CLAIM_AUDIT.md](notes/CLAIM_AUDIT.md), [PROVENANCE.md](PROVENANCE.md), and
+[notes/PRODUCTION_AUDIT.md](notes/PRODUCTION_AUDIT.md).
 
-A paired 2017--2019 versus 2020--2021 comparison across 32 systems leaves the
-within-day premium statistically unchanged but makes the day-order premium more
-negative. None of six annual first-difference associations with V-Dem survives
-Holm correction. These are descriptive political-stress diagnostics, not
-causal effects or democracy scores.
+## Data boundary
 
-## Reading order
-
-1. The PDF report: main paper, references, and technical appendices.
-2. notes/CLARITY_AUDIT.md: operational definitions and alternative explanations.
-3. notes/CLAIM_AUDIT.md: each main claim mapped to a generated artifact.
-4. PROVENANCE.md: source, license, retrieval, transformation, and storage record.
-5. notes/LITERATURE_SYNTHESIS.md: political- and cognitive-science foundations.
-6. notes/PRODUCTION_AUDIT.md: implementation and fail-closed validation record.
-
-Earlier notes remain as a transparent error history; they are not citable
-project findings.
-
-## Reproduction
-
-Validate and synthesize the frozen all-corpus outputs:
-
-    python code/test_comparative_cognition.py
-    python code/validate_comparative_cognition.py --root .
-    python code/synthesize_comparative_cognition.py --root .
-
-Validate the focal 12-corpus specification and bootstrap grid:
-
-    python code/test_research_robust.py
-    python code/validate_production.py --root .
-    Rscript code/synthesize_production.R . results/production_v3 results/composition_production --strict
-
-Build the paper:
-
-    cd output/pdf
-    latexmk -pdf -interaction=nonstopmode -halt-on-error ALL_PARL_research_plan_results.tex
-
-## Data and scientific boundary
-
-Raw archives, parsed corpora, fitted topic models, and large payloads are
-excluded from Git. Small frozen outputs, crosswalks, validation records, code,
-and the report are version-controlled. Third-party corpora retain their source
-licenses; this repository does not relicense them.
-
-The UK target is the House of Commons. Context windows and permutations never
-cross source group boundaries. Japan is held out: 3,179,360 Diet speeches from
-1947--1965 are parsed and validated, but no accepted topic model or sequence
-result is included.
-
-Forty-one of 42 topic models reached the 1,000-iteration cap before the requested
-convergence threshold. The matched permutations remain interpretable
-conditional on each fitted representation, but cross-language levels and
-country rankings are not treated as validated. See the report and provenance
-record for the full limitations.
+Raw archives, parsed corpora, and fitted topic matrices are intentionally not
+Git objects. Small frozen outputs record exact input, estimator, and result
+hashes; third-party data retain their original licenses. The UK corpus is the
+House of Commons. Corpus-specific topic representations support within-corpus
+contrasts, not unqualified cross-language level comparisons.

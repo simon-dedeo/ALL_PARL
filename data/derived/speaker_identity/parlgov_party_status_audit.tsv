@@ -1,0 +1,2653 @@
+cc	iso3	year	Speaker_party	Party_status	n_speeches	parlgov_party_id	match_method	parlgov_statuses	matched_unique_party	status_comparable	status_agrees	within_year_cabinet_transition
+AT	AUT	1996	FPÖ	Opposition	146	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	1996	Grüne	Opposition	223				False	False	False	False
+AT	AUT	1996	LIF	Opposition	62	955.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	1996	SPÖ	Coalition	418	973.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	1996	ÖVP	Coalition	287	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	1997	FPÖ	Opposition	195	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	1997	Grüne	Opposition	196				False	False	False	False
+AT	AUT	1997	LIF	Opposition	79	955.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	1997	SPÖ	Coalition	443	973.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	1997	ÖVP	Coalition	363	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	1998	FPÖ	Opposition	214	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	1998	Grüne	Opposition	198				False	False	False	False
+AT	AUT	1998	LIF	Opposition	83	955.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	1998	SPÖ	Coalition	466	973.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	1998	ÖVP	Coalition	366	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	1999	FPÖ	Opposition	128	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	1999	Grüne	Opposition	147				False	False	False	False
+AT	AUT	1999	LIF	Opposition	50	955.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	1999	SPÖ	Coalition	331	973.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	1999	ÖVP	Coalition	260	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2000	FPÖ	Coalition	242	50.0	exact_normalized	Coalition;Opposition	True	False	False	True
+AT	AUT	2000	Grüne	Opposition	315				False	False	False	False
+AT	AUT	2000	SPÖ	Coalition	24	973.0	exact_normalized	Coalition;Opposition	True	False	False	True
+AT	AUT	2000	SPÖ	Opposition	453	973.0	exact_normalized	Coalition;Opposition	True	False	False	True
+AT	AUT	2000	ÖVP	Coalition	483	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2001	FPÖ	Coalition	264	50.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2001	Grüne	Opposition	273				False	False	False	False
+AT	AUT	2001	SPÖ	Opposition	341	973.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2001	ÖVP	Coalition	398	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2002	FPÖ	Coalition	175	50.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2002	Grüne	Opposition	160				False	False	False	False
+AT	AUT	2002	SPÖ	Opposition	242	973.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2002	ÖVP	Coalition	281	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2003	FPÖ	Coalition	89	50.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2003	Grüne	Opposition	265				False	False	False	False
+AT	AUT	2003	SPÖ	Opposition	354	973.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2003	ÖVP	Coalition	481	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2004	FPÖ	Coalition	84	50.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2004	Grüne	Opposition	246				False	False	False	False
+AT	AUT	2004	SPÖ	Opposition	418	973.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2004	ÖVP	Coalition	611	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2005	FPÖ	Coalition	75	50.0	exact_normalized	Coalition;Opposition	True	False	False	True
+AT	AUT	2005	Grüne	Opposition	220				False	False	False	False
+AT	AUT	2005	SPÖ	Opposition	419	973.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2005	ÖVP	Coalition	603	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2006	BZÖ	Coalition	17	1536.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2006	FPÖ	Coalition	64	50.0	exact_normalized	Opposition	True	True	False	False
+AT	AUT	2006	Grüne	Opposition	195				False	False	False	False
+AT	AUT	2006	SPÖ	Opposition	281	973.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2006	ÖVP	Coalition	459	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2007	BZÖ	Opposition	37	1536.0	exact_normalized	Coalition;Opposition	True	False	False	True
+AT	AUT	2007	FPÖ	Opposition	197	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2007	Grüne	Opposition	146				False	False	False	False
+AT	AUT	2007	SPÖ	Coalition	416	973.0	exact_normalized	Coalition;Opposition	True	False	False	True
+AT	AUT	2007	ÖVP	Coalition	408	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2008	BZÖ	Opposition	65	1536.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2008	FPÖ	Opposition	203	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2008	Grüne	Opposition	153				False	False	False	False
+AT	AUT	2008	SPÖ	Coalition	260	973.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2008	ÖVP	Coalition	414	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2009	BZÖ	Opposition	170	1536.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2009	FPÖ	Opposition	365	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2009	Grüne	Opposition	257				False	False	False	False
+AT	AUT	2009	SPÖ	Coalition	434	973.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2009	ÖVP	Coalition	467	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2010	BZÖ	Opposition	137	1536.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2010	FPÖ	Opposition	260	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2010	Grüne	Opposition	188				False	False	False	False
+AT	AUT	2010	SPÖ	Coalition	341	973.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2010	ÖVP	Coalition	431	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2011	BZÖ	Opposition	161	1536.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2011	FPÖ	Opposition	275	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2011	Grüne	Opposition	194				False	False	False	False
+AT	AUT	2011	SPÖ	Coalition	388	973.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2011	ÖVP	Coalition	428	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2012	BZÖ	Opposition	62	1536.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2012	FPÖ	Opposition	263	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2012	Grüne	Opposition	182				False	False	False	False
+AT	AUT	2012	SPÖ	Coalition	318	973.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2012	STRONACH	Opposition	21				False	False	False	False
+AT	AUT	2012	ÖVP	Coalition	411	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2013	BZÖ	Opposition	51	1536.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2013	FPÖ	Opposition	210	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2013	Grüne	Opposition	149				False	False	False	False
+AT	AUT	2013	SPÖ	Coalition	348	973.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2013	STRONACH	Opposition	60				False	False	False	False
+AT	AUT	2013	ÖVP	Coalition	353	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2014	FPÖ	Opposition	259	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2014	Grüne	Opposition	127				False	False	False	False
+AT	AUT	2014	NEOS	Opposition	14	2255.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2014	SPÖ	Coalition	357	973.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2014	STRONACH	Coalition	37				False	False	False	False
+AT	AUT	2014	STRONACH	Opposition	34				False	False	False	False
+AT	AUT	2014	ÖVP	Coalition	409	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2015	FPÖ	Opposition	222	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2015	Grüne	Opposition	126				False	False	False	False
+AT	AUT	2015	NEOS	Opposition	14	2255.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2015	SPÖ	Coalition	346	973.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2015	STRONACH	Coalition	57				False	False	False	False
+AT	AUT	2015	STRONACH	Opposition	51				False	False	False	False
+AT	AUT	2015	ÖVP	Coalition	415	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2016	FPÖ	Opposition	183	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2016	Grüne	Opposition	130				False	False	False	False
+AT	AUT	2016	NEOS	Opposition	49	2255.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2016	SPÖ	Coalition	310	973.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2016	STRONACH	Coalition	71				False	False	False	False
+AT	AUT	2016	STRONACH	Opposition	56				False	False	False	False
+AT	AUT	2016	ÖVP	Coalition	358	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2017	FPÖ	Coalition	11	50.0	exact_normalized	Coalition;Opposition	True	False	False	True
+AT	AUT	2017	FPÖ	Opposition	126	50.0	exact_normalized	Coalition;Opposition	True	False	False	True
+AT	AUT	2017	Grüne	Opposition	86				False	False	False	False
+AT	AUT	2017	NEOS	Opposition	37	2255.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2017	SPÖ	Coalition	256	973.0	exact_normalized	Coalition;Opposition	True	False	False	True
+AT	AUT	2017	SPÖ	Opposition	14	973.0	exact_normalized	Coalition;Opposition	True	False	False	True
+AT	AUT	2017	STRONACH	Coalition	54				False	False	False	False
+AT	AUT	2017	STRONACH	Opposition	26				False	False	False	False
+AT	AUT	2017	ÖVP	Coalition	252	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2018	FPÖ	Coalition	286	50.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2018	NEOS	Opposition	47	2255.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2018	SPÖ	Opposition	345	973.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2018	ÖVP	Coalition	340	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2019	FPÖ	Coalition	114	50.0	exact_normalized	Coalition;Opposition	True	False	False	True
+AT	AUT	2019	FPÖ	Opposition	64	50.0	exact_normalized	Coalition;Opposition	True	False	False	True
+AT	AUT	2019	SPÖ	Opposition	282	973.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2019	ÖVP	Coalition	234	1013.0	exact_normalized	Coalition;Opposition	True	False	False	True
+AT	AUT	2020	FPÖ	Opposition	194	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2020	GRÜNE	Coalition	76				False	False	False	False
+AT	AUT	2020	Grüne	Coalition	167				False	False	False	False
+AT	AUT	2020	SPÖ	Opposition	277	973.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2020	ÖVP	Coalition	298	1013.0	exact_normalized	Coalition;Opposition	True	False	False	True
+AT	AUT	2021	FPÖ	Opposition	164	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2021	GRÜNE	Coalition	59				False	False	False	False
+AT	AUT	2021	Grüne	Coalition	137				False	False	False	False
+AT	AUT	2021	SPÖ	Opposition	219	973.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2021	ÖVP	Coalition	331	1013.0	exact_normalized	Coalition	True	True	True	False
+AT	AUT	2022	FPÖ	Opposition	108	50.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2022	GRÜNE	Coalition	34				False	False	False	False
+AT	AUT	2022	Grüne	Coalition	93				False	False	False	False
+AT	AUT	2022	SPÖ	Opposition	128	973.0	exact_normalized	Opposition	True	True	True	False
+AT	AUT	2022	ÖVP	Coalition	182	1013.0	exact_normalized	Coalition	True	True	True	False
+BA	BIH	1998	KCD_BiH	Coalition	24				False	False	False	False
+BA	BIH	1998	SDP_BiH	Opposition	14				False	False	False	False
+BA	BIH	1998	SDS	Opposition	20				False	False	False	False
+BA	BIH	1998	SD_BiH	Opposition	10				False	False	False	False
+BA	BIH	1999	HDZ_BiH	Opposition	50				False	False	False	False
+BA	BIH	1999	KCD_BiH	Coalition	334				False	False	False	False
+BA	BIH	1999	RSRS	Opposition	66				False	False	False	False
+BA	BIH	1999	SDP_BiH	Opposition	136				False	False	False	False
+BA	BIH	1999	SDS	Opposition	233				False	False	False	False
+BA	BIH	1999	SD_BiH	Opposition	166				False	False	False	False
+BA	BIH	1999	SRSRS	Opposition	19				False	False	False	False
+BA	BIH	1999	Sloga	Coalition	123				False	False	False	False
+BA	BIH	2000	HDZ_BiH	Opposition	56				False	False	False	False
+BA	BIH	2000	KCD_BiH	Coalition	335				False	False	False	False
+BA	BIH	2000	RSRS	Opposition	45				False	False	False	False
+BA	BIH	2000	SDP_BiH	Opposition	62				False	False	False	False
+BA	BIH	2000	SDS	Opposition	230				False	False	False	False
+BA	BIH	2000	SD_BiH	Opposition	105				False	False	False	False
+BA	BIH	2000	SRSRS	Opposition	30				False	False	False	False
+BA	BIH	2000	Sloga	Coalition	99				False	False	False	False
+BA	BIH	2001	DNZ_BiH	Opposition	11				False	False	False	False
+BA	BIH	2001	HDZ_BiH	Opposition	126				False	False	False	False
+BA	BIH	2001	K-SNSD	Coalition	18				False	False	False	False
+BA	BIH	2001	NHI	Opposition	10				False	False	False	False
+BA	BIH	2001	PDP	Opposition	143				False	False	False	False
+BA	BIH	2001	SBiH	Opposition	100				False	False	False	False
+BA	BIH	2001	SDA	Opposition	233				False	False	False	False
+BA	BIH	2001	SDP_BiH	Opposition	130				False	False	False	False
+BA	BIH	2001	SDS	Opposition	211				False	False	False	False
+BA	BIH	2001	SNS	Opposition	12				False	False	False	False
+BA	BIH	2001	SPRS	Opposition	45				False	False	False	False
+BA	BIH	2002	DNZ_BiH	Opposition	10				False	False	False	False
+BA	BIH	2002	DSP_BiH	Opposition	13				False	False	False	False
+BA	BIH	2002	HDZ_BiH	Opposition	108				False	False	False	False
+BA	BIH	2002	K-SNSD	Coalition	19				False	False	False	False
+BA	BIH	2002	PDP	Opposition	85				False	False	False	False
+BA	BIH	2002	SBiH	Opposition	87				False	False	False	False
+BA	BIH	2002	SDA	Opposition	260				False	False	False	False
+BA	BIH	2002	SDP_BiH	Opposition	178				False	False	False	False
+BA	BIH	2002	SDS	Opposition	165				False	False	False	False
+BA	BIH	2002	SNS	Opposition	10				False	False	False	False
+BA	BIH	2002	SNSD	Opposition	32				False	False	False	False
+BA	BIH	2002	SPRS	Opposition	35				False	False	False	False
+BA	BIH	2003	BOSS	Opposition	48				False	False	False	False
+BA	BIH	2003	DNZ_BiH	Opposition	10				False	False	False	False
+BA	BIH	2003	HDZ_BiH	Opposition	168				False	False	False	False
+BA	BIH	2003	PDP	Opposition	56				False	False	False	False
+BA	BIH	2003	SBiH	Opposition	146				False	False	False	False
+BA	BIH	2003	SDA	Opposition	358				False	False	False	False
+BA	BIH	2003	SDP_BiH	Opposition	199				False	False	False	False
+BA	BIH	2003	SDS	Opposition	167				False	False	False	False
+BA	BIH	2003	SDUBiH	Opposition	66				False	False	False	False
+BA	BIH	2003	SNSD	Opposition	136				False	False	False	False
+BA	BIH	2003	SPRS	Opposition	80				False	False	False	False
+BA	BIH	2004	BOSS	Opposition	53				False	False	False	False
+BA	BIH	2004	EB	Opposition	26				False	False	False	False
+BA	BIH	2004	HDZ_BiH	Opposition	261				False	False	False	False
+BA	BIH	2004	PDP	Opposition	97				False	False	False	False
+BA	BIH	2004	SBiH	Opposition	148				False	False	False	False
+BA	BIH	2004	SDA	Opposition	447				False	False	False	False
+BA	BIH	2004	SDP_BiH	Opposition	257				False	False	False	False
+BA	BIH	2004	SDS	Opposition	228				False	False	False	False
+BA	BIH	2004	SDUBiH	Opposition	55				False	False	False	False
+BA	BIH	2004	SNSD	Opposition	147				False	False	False	False
+BA	BIH	2004	SPRS	Opposition	82				False	False	False	False
+BA	BIH	2005	BOSS	Opposition	46				False	False	False	False
+BA	BIH	2005	EB	Opposition	18				False	False	False	False
+BA	BIH	2005	HDZ_BiH	Opposition	192				False	False	False	False
+BA	BIH	2005	PDP	Opposition	64				False	False	False	False
+BA	BIH	2005	SBiH	Opposition	165				False	False	False	False
+BA	BIH	2005	SDA	Opposition	247				False	False	False	False
+BA	BIH	2005	SDP_BiH	Opposition	252				False	False	False	False
+BA	BIH	2005	SDS	Opposition	272				False	False	False	False
+BA	BIH	2005	SDUBiH	Opposition	64				False	False	False	False
+BA	BIH	2005	SNSD	Opposition	189				False	False	False	False
+BA	BIH	2005	SPRS	Opposition	80				False	False	False	False
+BA	BIH	2006	BOSS	Opposition	22				False	False	False	False
+BA	BIH	2006	DNZ_BiH	Opposition	12				False	False	False	False
+BA	BIH	2006	EB	Opposition	14				False	False	False	False
+BA	BIH	2006	HDZ_BiH	Opposition	142				False	False	False	False
+BA	BIH	2006	PDP	Opposition	64				False	False	False	False
+BA	BIH	2006	SBiH	Opposition	106				False	False	False	False
+BA	BIH	2006	SDA	Opposition	322				False	False	False	False
+BA	BIH	2006	SDP_BiH	Opposition	164				False	False	False	False
+BA	BIH	2006	SDS	Opposition	218				False	False	False	False
+BA	BIH	2006	SDUBiH	Opposition	53				False	False	False	False
+BA	BIH	2006	SNSD	Opposition	122				False	False	False	False
+BA	BIH	2006	SPRS	Opposition	108				False	False	False	False
+BA	BIH	2007	BPS	Opposition	33				False	False	False	False
+BA	BIH	2007	DNZ_BiH	Opposition	41				False	False	False	False
+BA	BIH	2007	HDZ-HK-HNZ	Coalition	61				False	False	False	False
+BA	BIH	2007	NS_RB	Opposition	41				False	False	False	False
+BA	BIH	2007	PDP	Opposition	57				False	False	False	False
+BA	BIH	2007	SBiH	Opposition	190				False	False	False	False
+BA	BIH	2007	SDA	Opposition	238				False	False	False	False
+BA	BIH	2007	SDP_BiH	Opposition	229				False	False	False	False
+BA	BIH	2007	SDS	Opposition	48				False	False	False	False
+BA	BIH	2007	SNSD	Opposition	314				False	False	False	False
+BA	BIH	2008	BPS	Opposition	35				False	False	False	False
+BA	BIH	2008	DNZ_BiH	Opposition	64				False	False	False	False
+BA	BIH	2008	HDZ-HK-HNZ	Coalition	86				False	False	False	False
+BA	BIH	2008	NS_RB	Opposition	67				False	False	False	False
+BA	BIH	2008	PDP	Opposition	98				False	False	False	False
+BA	BIH	2008	SBiH	Opposition	410				False	False	False	False
+BA	BIH	2008	SDA	Opposition	479				False	False	False	False
+BA	BIH	2008	SDP_BiH	Opposition	317				False	False	False	False
+BA	BIH	2008	SDS	Opposition	106				False	False	False	False
+BA	BIH	2008	SNSD	Opposition	528				False	False	False	False
+BA	BIH	2009	BPS	Opposition	27				False	False	False	False
+BA	BIH	2009	DNZ_BiH	Opposition	57				False	False	False	False
+BA	BIH	2009	HDZ-HK-HNZ	Coalition	131				False	False	False	False
+BA	BIH	2009	NS_RB	Opposition	26				False	False	False	False
+BA	BIH	2009	PDP	Opposition	95				False	False	False	False
+BA	BIH	2009	SBiH	Opposition	398				False	False	False	False
+BA	BIH	2009	SDA	Opposition	531				False	False	False	False
+BA	BIH	2009	SDP_BiH	Opposition	283				False	False	False	False
+BA	BIH	2009	SDS	Opposition	148				False	False	False	False
+BA	BIH	2009	SNSD	Opposition	658				False	False	False	False
+BA	BIH	2010	BPS	Opposition	21				False	False	False	False
+BA	BIH	2010	DNZ_BiH	Opposition	22				False	False	False	False
+BA	BIH	2010	HDZ-HK-HNZ	Coalition	87				False	False	False	False
+BA	BIH	2010	PDP	Opposition	55				False	False	False	False
+BA	BIH	2010	SBiH	Opposition	288				False	False	False	False
+BA	BIH	2010	SDA	Opposition	327				False	False	False	False
+BA	BIH	2010	SDP_BiH	Opposition	195				False	False	False	False
+BA	BIH	2010	SDS	Opposition	98				False	False	False	False
+BA	BIH	2010	SNSD	Opposition	341				False	False	False	False
+BA	BIH	2011	DNS	Opposition	37				False	False	False	False
+BA	BIH	2011	DNZ_BiH	Opposition	18				False	False	False	False
+BA	BIH	2011	HDZ_BiH	Opposition	87				False	False	False	False
+BA	BIH	2011	NS_RB	Opposition	20				False	False	False	False
+BA	BIH	2011	PDP	Opposition	26				False	False	False	False
+BA	BIH	2011	SBB	Opposition	59				False	False	False	False
+BA	BIH	2011	SBiH	Opposition	92				False	False	False	False
+BA	BIH	2011	SDA	Opposition	186				False	False	False	False
+BA	BIH	2011	SDP_BiH	Coalition	117				False	False	False	False
+BA	BIH	2011	SDS	Opposition	78				False	False	False	False
+BA	BIH	2011	SNSD	Opposition	308				False	False	False	False
+BA	BIH	2012	DNS	Opposition	49				False	False	False	False
+BA	BIH	2012	DNZ_BiH	Opposition	22				False	False	False	False
+BA	BIH	2012	HDZ_BiH	Opposition	152				False	False	False	False
+BA	BIH	2012	NS_RB	Opposition	31				False	False	False	False
+BA	BIH	2012	PDP	Opposition	43				False	False	False	False
+BA	BIH	2012	SBB	Opposition	101				False	False	False	False
+BA	BIH	2012	SBiH	Opposition	170				False	False	False	False
+BA	BIH	2012	SDA	Opposition	390				False	False	False	False
+BA	BIH	2012	SDP_BiH	Coalition	206				False	False	False	False
+BA	BIH	2012	SDS	Opposition	127				False	False	False	False
+BA	BIH	2012	SNSD	Opposition	426				False	False	False	False
+BA	BIH	2013	DNS	Opposition	61				False	False	False	False
+BA	BIH	2013	DNZ_BiH	Opposition	11				False	False	False	False
+BA	BIH	2013	HDZ_BiH	Opposition	179				False	False	False	False
+BA	BIH	2013	NS_RB	Opposition	42				False	False	False	False
+BA	BIH	2013	PDP	Opposition	38				False	False	False	False
+BA	BIH	2013	SBB	Opposition	104				False	False	False	False
+BA	BIH	2013	SBiH	Opposition	179				False	False	False	False
+BA	BIH	2013	SDA	Opposition	432				False	False	False	False
+BA	BIH	2013	SDP_BiH	Coalition	215				False	False	False	False
+BA	BIH	2013	SDS	Opposition	188				False	False	False	False
+BA	BIH	2013	SNSD	Opposition	687				False	False	False	False
+BA	BIH	2014	DNS	Opposition	33				False	False	False	False
+BA	BIH	2014	HDZ_BiH	Opposition	142				False	False	False	False
+BA	BIH	2014	NS_RB	Opposition	23				False	False	False	False
+BA	BIH	2014	PDP	Opposition	27				False	False	False	False
+BA	BIH	2014	SBB	Opposition	106				False	False	False	False
+BA	BIH	2014	SBiH	Opposition	72				False	False	False	False
+BA	BIH	2014	SDA	Opposition	202				False	False	False	False
+BA	BIH	2014	SDP_BiH	Coalition	149				False	False	False	False
+BA	BIH	2014	SDS	Opposition	128				False	False	False	False
+BA	BIH	2014	SNSD	Opposition	302				False	False	False	False
+BA	BIH	2015	A-SDA	Opposition	53				False	False	False	False
+BA	BIH	2015	BPS	Opposition	127				False	False	False	False
+BA	BIH	2015	DF	Opposition	117				False	False	False	False
+BA	BIH	2015	DNS	Opposition	19				False	False	False	False
+BA	BIH	2015	HDZ_1990	Opposition	41				False	False	False	False
+BA	BIH	2015	Koalicija	Coalition	175				False	False	False	False
+BA	BIH	2015	PDP-NDP	Coalition	56				False	False	False	False
+BA	BIH	2015	SBB	Opposition	250				False	False	False	False
+BA	BIH	2015	SDA	Opposition	195				False	False	False	False
+BA	BIH	2015	SDP_BiH	Opposition	162				False	False	False	False
+BA	BIH	2015	SDS	Opposition	180				False	False	False	False
+BA	BIH	2015	SNSD	Opposition	204				False	False	False	False
+BA	BIH	2016	A-SDA	Opposition	25				False	False	False	False
+BA	BIH	2016	BPS	Opposition	117				False	False	False	False
+BA	BIH	2016	DF	Opposition	195				False	False	False	False
+BA	BIH	2016	DNS	Opposition	18				False	False	False	False
+BA	BIH	2016	HDZ_1990	Opposition	57				False	False	False	False
+BA	BIH	2016	Koalicija	Coalition	220				False	False	False	False
+BA	BIH	2016	PDP-NDP	Coalition	65				False	False	False	False
+BA	BIH	2016	SBB	Opposition	221				False	False	False	False
+BA	BIH	2016	SDA	Opposition	228				False	False	False	False
+BA	BIH	2016	SDP_BiH	Opposition	144				False	False	False	False
+BA	BIH	2016	SDS	Opposition	133				False	False	False	False
+BA	BIH	2016	SNSD	Opposition	290				False	False	False	False
+BA	BIH	2017	A-SDA	Opposition	40				False	False	False	False
+BA	BIH	2017	BPS	Opposition	92				False	False	False	False
+BA	BIH	2017	DF	Opposition	164				False	False	False	False
+BA	BIH	2017	DNS	Opposition	20				False	False	False	False
+BA	BIH	2017	HDZ_1990	Opposition	39				False	False	False	False
+BA	BIH	2017	Koalicija	Coalition	199				False	False	False	False
+BA	BIH	2017	PDP-NDP	Coalition	74				False	False	False	False
+BA	BIH	2017	SBB	Opposition	279				False	False	False	False
+BA	BIH	2017	SDA	Opposition	188				False	False	False	False
+BA	BIH	2017	SDP_BiH	Opposition	141				False	False	False	False
+BA	BIH	2017	SDS	Opposition	164				False	False	False	False
+BA	BIH	2017	SNSD	Opposition	124				False	False	False	False
+BA	BIH	2018	A-SDA	Opposition	37				False	False	False	False
+BA	BIH	2018	BPS	Opposition	66				False	False	False	False
+BA	BIH	2018	DF	Opposition	116				False	False	False	False
+BA	BIH	2018	DNS	Opposition	11				False	False	False	False
+BA	BIH	2018	HDZ_1990	Opposition	22				False	False	False	False
+BA	BIH	2018	Koalicija	Coalition	134				False	False	False	False
+BA	BIH	2018	PDP-NDP	Coalition	54				False	False	False	False
+BA	BIH	2018	SBB	Opposition	166				False	False	False	False
+BA	BIH	2018	SDA	Opposition	94				False	False	False	False
+BA	BIH	2018	SDP_BiH	Opposition	62				False	False	False	False
+BA	BIH	2018	SDS	Opposition	76				False	False	False	False
+BA	BIH	2018	SNSD	Opposition	194				False	False	False	False
+BA	BIH	2019	A-SDA	Opposition	11				False	False	False	False
+BA	BIH	2019	DF	Coalition	12				False	False	False	False
+BA	BIH	2019	Koalicija	Coalition	19				False	False	False	False
+BA	BIH	2019	PDP	Opposition	15				False	False	False	False
+BA	BIH	2019	SDA	Opposition	24				False	False	False	False
+BA	BIH	2019	SDP_BiH	Opposition	38				False	False	False	False
+BA	BIH	2019	SDS	Coalition	24				False	False	False	False
+BA	BIH	2020	A-SDA	Opposition	45				False	False	False	False
+BA	BIH	2020	DF	Coalition	42				False	False	False	False
+BA	BIH	2020	Koalicija	Coalition	150				False	False	False	False
+BA	BIH	2020	NB	Opposition	16				False	False	False	False
+BA	BIH	2020	NS	Opposition	74				False	False	False	False
+BA	BIH	2020	PDP	Opposition	49				False	False	False	False
+BA	BIH	2020	SBB	Opposition	14				False	False	False	False
+BA	BIH	2020	SDA	Opposition	119				False	False	False	False
+BA	BIH	2020	SDP_BiH	Opposition	197				False	False	False	False
+BA	BIH	2020	SDS	Coalition	93				False	False	False	False
+BA	BIH	2020	SNSD	Opposition	212				False	False	False	False
+BA	BIH	2021	A-SDA	Opposition	39				False	False	False	False
+BA	BIH	2021	DF	Coalition	27				False	False	False	False
+BA	BIH	2021	DNS	Opposition	10				False	False	False	False
+BA	BIH	2021	Koalicija	Coalition	77				False	False	False	False
+BA	BIH	2021	NS	Opposition	53				False	False	False	False
+BA	BIH	2021	PDP	Opposition	50				False	False	False	False
+BA	BIH	2021	SBB	Opposition	15				False	False	False	False
+BA	BIH	2021	SDA	Opposition	83				False	False	False	False
+BA	BIH	2021	SDP_BiH	Opposition	161				False	False	False	False
+BA	BIH	2021	SDS	Coalition	50				False	False	False	False
+BA	BIH	2021	SNSD	Opposition	134				False	False	False	False
+BA	BIH	2022	A-SDA	Opposition	15				False	False	False	False
+BA	BIH	2022	DF	Coalition	13				False	False	False	False
+BA	BIH	2022	Koalicija	Coalition	77				False	False	False	False
+BA	BIH	2022	NS	Opposition	49				False	False	False	False
+BA	BIH	2022	PDP	Opposition	14				False	False	False	False
+BA	BIH	2022	SDA	Opposition	50				False	False	False	False
+BA	BIH	2022	SDP_BiH	Opposition	111				False	False	False	False
+BA	BIH	2022	SDS	Coalition	25				False	False	False	False
+BA	BIH	2022	SNSD	Opposition	49				False	False	False	False
+BE	BEL	2014	CD&V	Coalition	151				False	False	False	False
+BE	BEL	2014	Ecolo	Opposition	126	161.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2014	FDF	Opposition	33	969.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2014	Groen	Opposition	134				False	False	False	False
+BE	BEL	2014	MR	Coalition	159	915.0	exact_normalized	Coalition	True	True	True	False
+BE	BEL	2014	N-VA	Coalition	147	501.0	exact_normalized	Coalition;Opposition	True	False	False	True
+BE	BEL	2014	N-VA	Opposition	31	501.0	exact_normalized	Coalition;Opposition	True	False	False	True
+BE	BEL	2014	Open Vld	Coalition	82				False	False	False	False
+BE	BEL	2014	PS	Coalition	14	1378.0	exact_normalized	Coalition;Opposition	True	False	False	True
+BE	BEL	2014	PS	Opposition	229	1378.0	exact_normalized	Coalition;Opposition	True	False	False	True
+BE	BEL	2014	VB	Opposition	31	993.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2014	cdH	Coalition	13				False	False	False	False
+BE	BEL	2014	cdH	Opposition	104				False	False	False	False
+BE	BEL	2014	sp.a	Coalition	22				False	False	False	False
+BE	BEL	2014	sp.a	Opposition	188				False	False	False	False
+BE	BEL	2015	CD&V	Coalition	773				False	False	False	False
+BE	BEL	2015	DéFi	Opposition	15				False	False	False	False
+BE	BEL	2015	Ecolo	Opposition	915	161.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2015	FDF	Opposition	150	969.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2015	Groen	Opposition	491				False	False	False	False
+BE	BEL	2015	MR	Coalition	807	915.0	exact_normalized	Coalition	True	True	True	False
+BE	BEL	2015	N-VA	Coalition	1130	501.0	exact_normalized	Coalition	True	True	True	False
+BE	BEL	2015	Open Vld	Coalition	439				False	False	False	False
+BE	BEL	2015	PP	Opposition	24	438.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2015	PS	Opposition	1379	1378.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2015	VB	Opposition	199	993.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2015	cdH	Opposition	703				False	False	False	False
+BE	BEL	2015	sp.a	Opposition	956				False	False	False	False
+BE	BEL	2016	CD&V	Coalition	711				False	False	False	False
+BE	BEL	2016	DéFi	Opposition	92				False	False	False	False
+BE	BEL	2016	Ecolo	Opposition	1133	161.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2016	FDF	Opposition	61	969.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2016	Groen	Opposition	484				False	False	False	False
+BE	BEL	2016	MR	Coalition	1104	915.0	exact_normalized	Coalition	True	True	True	False
+BE	BEL	2016	N-VA	Coalition	918	501.0	exact_normalized	Coalition	True	True	True	False
+BE	BEL	2016	Open Vld	Coalition	429				False	False	False	False
+BE	BEL	2016	PP	Opposition	23	438.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2016	PS	Opposition	1393	1378.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2016	VB	Opposition	186	993.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2016	Vuye_Wouters	Opposition	28				False	False	False	False
+BE	BEL	2016	cdH	Opposition	756				False	False	False	False
+BE	BEL	2016	sp.a	Opposition	881				False	False	False	False
+BE	BEL	2017	CD&V	Coalition	608				False	False	False	False
+BE	BEL	2017	DéFi	Opposition	112				False	False	False	False
+BE	BEL	2017	Ecolo	Opposition	902	161.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2017	FDF	Opposition	67	969.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2017	Groen	Opposition	422				False	False	False	False
+BE	BEL	2017	MR	Coalition	1087	915.0	exact_normalized	Coalition	True	True	True	False
+BE	BEL	2017	N-VA	Coalition	816	501.0	exact_normalized	Coalition	True	True	True	False
+BE	BEL	2017	Open Vld	Coalition	382				False	False	False	False
+BE	BEL	2017	PP	Opposition	18	438.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2017	PS	Opposition	1272	1378.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2017	VB	Opposition	151	993.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2017	Vuye_Wouters	Opposition	96				False	False	False	False
+BE	BEL	2017	cdH	Opposition	624				False	False	False	False
+BE	BEL	2017	sp.a	Opposition	770				False	False	False	False
+BE	BEL	2018	CD&V	Coalition	639				False	False	False	False
+BE	BEL	2018	DéFi	Opposition	89				False	False	False	False
+BE	BEL	2018	Ecolo	Opposition	865	161.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2018	FDF	Opposition	36	969.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2018	Groen	Opposition	389				False	False	False	False
+BE	BEL	2018	MR	Coalition	734	915.0	exact_normalized	Coalition	True	True	True	False
+BE	BEL	2018	N-VA	Coalition	759	501.0	exact_normalized	Coalition;Opposition	True	False	False	True
+BE	BEL	2018	N-VA	Opposition	14	501.0	exact_normalized	Coalition;Opposition	True	False	False	True
+BE	BEL	2018	Open Vld	Coalition	373				False	False	False	False
+BE	BEL	2018	PP	Opposition	17	438.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2018	PS	Opposition	928	1378.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2018	VB	Opposition	122	993.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2018	Vuye_Wouters	Opposition	117				False	False	False	False
+BE	BEL	2018	cdH	Opposition	615				False	False	False	False
+BE	BEL	2018	sp.a	Opposition	719				False	False	False	False
+BE	BEL	2019	CD&V	Coalition	298				False	False	False	False
+BE	BEL	2019	DéFi	Opposition	118				False	False	False	False
+BE	BEL	2019	Ecolo	Opposition	363	161.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2019	Groen	Opposition	269				False	False	False	False
+BE	BEL	2019	MR	Coalition	381	915.0	exact_normalized	Coalition	True	True	True	False
+BE	BEL	2019	N-VA	Opposition	551	501.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2019	Open Vld	Coalition	204				False	False	False	False
+BE	BEL	2019	PS	Opposition	611	1378.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2019	PVDA-PTB	Opposition	103				False	False	False	False
+BE	BEL	2019	VB	Opposition	285	993.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2019	Vuye_Wouters	Opposition	42				False	False	False	False
+BE	BEL	2019	cdH	Opposition	295				False	False	False	False
+BE	BEL	2019	sp.a	Opposition	394				False	False	False	False
+BE	BEL	2020	CD&V	Coalition	454				False	False	False	False
+BE	BEL	2020	DéFi	Opposition	327				False	False	False	False
+BE	BEL	2020	Ecolo	Coalition	130	161.0	exact_normalized	Coalition;Opposition	True	False	False	True
+BE	BEL	2020	Ecolo	Opposition	635	161.0	exact_normalized	Coalition;Opposition	True	False	False	True
+BE	BEL	2020	Groen	Coalition	100				False	False	False	False
+BE	BEL	2020	Groen	Opposition	374				False	False	False	False
+BE	BEL	2020	MR	Coalition	517	915.0	exact_normalized	Coalition	True	True	True	False
+BE	BEL	2020	N-VA	Opposition	1506	501.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2020	Open Vld	Coalition	383				False	False	False	False
+BE	BEL	2020	PS	Coalition	237	1378.0	exact_normalized	Coalition;Opposition	True	False	False	True
+BE	BEL	2020	PS	Opposition	874	1378.0	exact_normalized	Coalition;Opposition	True	False	False	True
+BE	BEL	2020	PVDA-PTB	Opposition	307				False	False	False	False
+BE	BEL	2020	VB	Opposition	923	993.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2020	cdH	Opposition	409				False	False	False	False
+BE	BEL	2020	sp.a	Coalition	132				False	False	False	False
+BE	BEL	2020	sp.a	Opposition	550				False	False	False	False
+BE	BEL	2021	CD&V	Coalition	662				False	False	False	False
+BE	BEL	2021	DéFi	Opposition	429				False	False	False	False
+BE	BEL	2021	Ecolo	Coalition	880	161.0	exact_normalized	Coalition	True	True	True	False
+BE	BEL	2021	Groen	Coalition	579				False	False	False	False
+BE	BEL	2021	MR	Coalition	713	915.0	exact_normalized	Coalition	True	True	True	False
+BE	BEL	2021	N-VA	Opposition	2421	501.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2021	Open Vld	Coalition	465				False	False	False	False
+BE	BEL	2021	PS	Coalition	1152	1378.0	exact_normalized	Coalition	True	True	True	False
+BE	BEL	2021	PVDA-PTB	Opposition	646				False	False	False	False
+BE	BEL	2021	VB	Opposition	1463	993.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2021	cdH	Opposition	548				False	False	False	False
+BE	BEL	2021	sp.a	Coalition	807				False	False	False	False
+BE	BEL	2022	CD&V	Coalition	334				False	False	False	False
+BE	BEL	2022	DéFi	Opposition	300				False	False	False	False
+BE	BEL	2022	Ecolo	Coalition	491	161.0	exact_normalized	Coalition	True	True	True	False
+BE	BEL	2022	Groen	Coalition	331				False	False	False	False
+BE	BEL	2022	Les Engagés	Opposition	205				False	False	False	False
+BE	BEL	2022	MR	Coalition	306	915.0	exact_normalized	Coalition	True	True	True	False
+BE	BEL	2022	N-VA	Opposition	1361	501.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2022	Open Vld	Coalition	290				False	False	False	False
+BE	BEL	2022	PS	Coalition	653	1378.0	exact_normalized	Coalition	True	True	True	False
+BE	BEL	2022	PVDA-PTB	Opposition	336				False	False	False	False
+BE	BEL	2022	VB	Opposition	943	993.0	exact_normalized	Opposition	True	True	True	False
+BE	BEL	2022	cdH	Opposition	99				False	False	False	False
+BE	BEL	2022	sp.a	Coalition	448				False	False	False	False
+BG	BGR	2014	ABV	Coalition	46	2364.0	exact_normalized	Coalition	True	True	True	False
+BG	BGR	2014	BSPLB	Opposition	346				False	False	False	False
+BG	BGR	2014	GERB	Coalition	401	1541.0	exact_normalized	Coalition;Opposition	True	False	False	True
+BG	BGR	2014	MRF	Opposition	122				False	False	False	False
+BG	BGR	2014	PF	Opposition	99				False	False	False	False
+BG	BGR	2014	RB	Coalition	129	2363.0	exact_normalized	Coalition	True	True	True	False
+BG	BGR	2015	ABV	Coalition	253	2364.0	exact_normalized	Coalition	True	True	True	False
+BG	BGR	2015	BSPLB	Opposition	2100				False	False	False	False
+BG	BGR	2015	GERB	Coalition	2130	1541.0	exact_normalized	Coalition	True	True	True	False
+BG	BGR	2015	MRF	Opposition	592				False	False	False	False
+BG	BGR	2015	PF	Opposition	816				False	False	False	False
+BG	BGR	2015	RB	Coalition	967	2363.0	exact_normalized	Coalition	True	True	True	False
+BG	BGR	2016	ABV	Coalition	257	2364.0	exact_normalized	Coalition	True	True	True	False
+BG	BGR	2016	BSPLB	Opposition	1462				False	False	False	False
+BG	BGR	2016	GERB	Coalition	1993	1541.0	exact_normalized	Coalition	True	True	True	False
+BG	BGR	2016	MRF	Opposition	493				False	False	False	False
+BG	BGR	2016	PF	Opposition	656				False	False	False	False
+BG	BGR	2016	RB	Coalition	1044	2363.0	exact_normalized	Coalition	True	True	True	False
+BG	BGR	2017	BSPFB	Opposition	1777				False	False	False	False
+BG	BGR	2017	BSPLB	Opposition	25				False	False	False	False
+BG	BGR	2017	GERB	Coalition	1387	1541.0	exact_normalized	Coalition	True	True	True	False
+BG	BGR	2017	MRF	Opposition	360				False	False	False	False
+BG	BGR	2017	PF	Opposition	20				False	False	False	False
+BG	BGR	2017	RB	Coalition	59	2363.0	exact_normalized	Coalition;Opposition	True	False	False	True
+BG	BGR	2017	UP	Coalition	317				False	False	False	False
+BG	BGR	2017	VOLYA	Opposition	114	2637.0	exact_normalized	Opposition	True	True	True	False
+BG	BGR	2018	BSPFB	Opposition	2724				False	False	False	False
+BG	BGR	2018	GERB	Coalition	2249	1541.0	exact_normalized	Coalition	True	True	True	False
+BG	BGR	2018	MRF	Opposition	571				False	False	False	False
+BG	BGR	2018	UP	Coalition	657				False	False	False	False
+BG	BGR	2018	VOLYA	Opposition	130	2637.0	exact_normalized	Opposition	True	True	True	False
+BG	BGR	2019	BSPFB	Opposition	1620				False	False	False	False
+BG	BGR	2019	GERB	Coalition	1787	1541.0	exact_normalized	Coalition	True	True	True	False
+BG	BGR	2019	MRF	Opposition	429				False	False	False	False
+BG	BGR	2019	UP	Coalition	539				False	False	False	False
+BG	BGR	2019	VOLYA	Opposition	100	2637.0	exact_normalized	Opposition	True	True	True	False
+BG	BGR	2020	BSPFB	Opposition	2311				False	False	False	False
+BG	BGR	2020	GERB	Coalition	1725	1541.0	exact_normalized	Coalition	True	True	True	False
+BG	BGR	2020	MRF	Opposition	370				False	False	False	False
+BG	BGR	2020	UP	Coalition	485				False	False	False	False
+BG	BGR	2020	VOLYA	Opposition	126	2637.0	exact_normalized	Opposition	True	True	True	False
+BG	BGR	2021	BSPFB	Coalition	42				False	False	False	False
+BG	BGR	2021	BSPFB	Opposition	470				False	False	False	False
+BG	BGR	2021	DB	Coalition	30				False	False	False	False
+BG	BGR	2021	GERB	Coalition	278	1541.0	exact_normalized	Coalition;Opposition	True	False	False	True
+BG	BGR	2021	GERB-UDF	Opposition	147				False	False	False	False
+BG	BGR	2021	MRF	Opposition	187				False	False	False	False
+BG	BGR	2021	RP	Opposition	42				False	False	False	False
+BG	BGR	2021	TISP	Coalition	36				False	False	False	False
+BG	BGR	2021	UP	Coalition	90				False	False	False	False
+BG	BGR	2021	WCC	Coalition	73				False	False	False	False
+BG	BGR	2022	BSPFB	Coalition	644				False	False	False	False
+BG	BGR	2022	DB	Coalition	376				False	False	False	False
+BG	BGR	2022	GERB-UDF	Opposition	1941				False	False	False	False
+BG	BGR	2022	MRF	Opposition	852				False	False	False	False
+BG	BGR	2022	RP	Opposition	480				False	False	False	False
+BG	BGR	2022	TISP	Coalition	469				False	False	False	False
+BG	BGR	2022	WCC	Coalition	758				False	False	False	False
+CZ	CZE	2014	ANO	Coalition	927	2263.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2014	KDU-ČSL	Coalition	323	1245.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2014	KSČM	Opposition	514	1173.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2014	ODS	Opposition	1073	829.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2014	TOP09-S	Opposition	956				False	False	False	False
+CZ	CZE	2014	Úsvit	Opposition	428				False	False	False	False
+CZ	CZE	2014	ČSSD	Coalition	1011	789.0	exact_normalized	Coalition;Opposition	True	False	False	True
+CZ	CZE	2015	ANO	Coalition	929	2263.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2015	KDU-ČSL	Coalition	384	1245.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2015	KSČM	Opposition	483	1173.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2015	ODS	Opposition	1276	829.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2015	TOP09-S	Opposition	1129				False	False	False	False
+CZ	CZE	2015	Úsvit	Opposition	341				False	False	False	False
+CZ	CZE	2015	ČSSD	Coalition	972	789.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2016	ANO	Coalition	927	2263.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2016	KDU-ČSL	Coalition	470	1245.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2016	KSČM	Opposition	596	1173.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2016	ODS	Opposition	1151	829.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2016	TOP09-S	Opposition	969				False	False	False	False
+CZ	CZE	2016	Úsvit	Opposition	294				False	False	False	False
+CZ	CZE	2016	ČSSD	Coalition	1082	789.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2017	ANO	Coalition	797	2263.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2017	KDU-ČSL	Coalition	343	1245.0	exact_normalized	Coalition;Opposition	True	False	False	True
+CZ	CZE	2017	KDU-ČSL	Opposition	11	1245.0	exact_normalized	Coalition;Opposition	True	False	False	True
+CZ	CZE	2017	KSČM	Opposition	513	1173.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2017	ODS	Opposition	787	829.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2017	Piráti	Opposition	15				False	False	False	False
+CZ	CZE	2017	TOP09	Opposition	14	2.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2017	TOP09-S	Opposition	581				False	False	False	False
+CZ	CZE	2017	Úsvit	Opposition	138				False	False	False	False
+CZ	CZE	2017	ČSSD	Coalition	644	789.0	exact_normalized	Coalition;Opposition	True	False	False	True
+CZ	CZE	2018	ANO	Coalition	1257	2263.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2018	KDU-ČSL	Opposition	535	1245.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2018	ODS	Opposition	1203	829.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2018	Piráti	Opposition	681				False	False	False	False
+CZ	CZE	2018	SPD	Opposition	233	2654.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2018	STAN	Opposition	289	2024.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2018	TOP09	Opposition	474	2.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2018	ČSSD	Coalition	372	789.0	exact_normalized	Coalition;Opposition	True	False	False	True
+CZ	CZE	2019	ANO	Coalition	1292	2263.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2019	KDU-ČSL	Opposition	574	1245.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2019	ODS	Opposition	1123	829.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2019	Piráti	Opposition	784				False	False	False	False
+CZ	CZE	2019	SPD	Opposition	280	2654.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2019	STAN	Opposition	279	2024.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2019	TOP09	Opposition	445	2.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2019	ČSSD	Coalition	479	789.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2020	ANO	Coalition	977	2263.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2020	KDU-ČSL	Opposition	533	1245.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2020	ODS	Opposition	915	829.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2020	Piráti	Opposition	890				False	False	False	False
+CZ	CZE	2020	SPD	Opposition	319	2654.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2020	STAN	Opposition	270	2024.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2020	TOP09	Opposition	377	2.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2020	ČSSD	Coalition	502	789.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2021	ANO	Coalition	941	2263.0	exact_normalized	Coalition;Opposition	True	False	False	True
+CZ	CZE	2021	KDU-ČSL	Opposition	468	1245.0	exact_normalized	Coalition;Opposition	True	False	False	True
+CZ	CZE	2021	ODS	Opposition	474	829.0	exact_normalized	Coalition;Opposition	True	False	False	True
+CZ	CZE	2021	Piráti	Opposition	626				False	False	False	False
+CZ	CZE	2021	SPD	Opposition	225	2654.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2021	STAN	Opposition	135	2024.0	exact_normalized	Coalition;Opposition	True	False	False	True
+CZ	CZE	2021	TOP09	Opposition	257	2.0	exact_normalized	Coalition;Opposition	True	False	False	True
+CZ	CZE	2021	ČSSD	Coalition	369	789.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2022	ANO	Opposition	2374	2263.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2022	KDU-ČSL	Coalition	350	1245.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2022	ODS	Coalition	896	829.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2022	Piráti	Coalition	164				False	False	False	False
+CZ	CZE	2022	SPD	Opposition	772	2654.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2022	STAN	Coalition	326	2024.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2022	TOP09	Coalition	180	2.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2023	ANO	Opposition	2152	2263.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2023	KDU-ČSL	Coalition	332	1245.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2023	ODS	Coalition	470	829.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2023	Piráti	Coalition	86				False	False	False	False
+CZ	CZE	2023	SPD	Opposition	494	2654.0	exact_normalized	Opposition	True	True	True	False
+CZ	CZE	2023	STAN	Coalition	301	2024.0	exact_normalized	Coalition	True	True	True	False
+CZ	CZE	2023	TOP09	Coalition	161	2.0	exact_normalized	Coalition	True	True	True	False
+DK	DNK	2014	DF	Opposition	438	1418.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2014	KF	Opposition	186	590.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2014	LA	Opposition	247				False	False	False	False
+DK	DNK	2014	RV	Coalition	293	211.0	exact_normalized	Coalition	True	True	True	False
+DK	DNK	2014	S	Coalition	945				False	False	False	False
+DK	DNK	2014	V	Opposition	591	1605.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2015	ALT	Opposition	210				False	False	False	False
+DK	DNK	2015	DF	Opposition	782	1418.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2015	EL	Opposition	757				False	False	False	False
+DK	DNK	2015	KF	Opposition	392	590.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2015	LA	Opposition	408				False	False	False	False
+DK	DNK	2015	RV	Coalition	592	211.0	exact_normalized	Coalition;Opposition	True	False	False	True
+DK	DNK	2015	RV	Opposition	204	211.0	exact_normalized	Coalition;Opposition	True	False	False	True
+DK	DNK	2015	S	Coalition	1640				False	False	False	False
+DK	DNK	2015	S	Opposition	589				False	False	False	False
+DK	DNK	2015	SF	Opposition	286	1644.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2015	V	Coalition	980	1605.0	exact_normalized	Coalition;Opposition	True	False	False	True
+DK	DNK	2015	V	Opposition	927	1605.0	exact_normalized	Coalition;Opposition	True	False	False	True
+DK	DNK	2016	ALT	Opposition	739				False	False	False	False
+DK	DNK	2016	EL	Opposition	2041				False	False	False	False
+DK	DNK	2016	KF	Coalition	72	590.0	exact_normalized	Coalition;Opposition	True	False	False	True
+DK	DNK	2016	LA	Coalition	119				False	False	False	False
+DK	DNK	2016	RV	Opposition	771	211.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2016	S	Opposition	1730				False	False	False	False
+DK	DNK	2016	SF	Opposition	882	1644.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2016	V	Coalition	2999	1605.0	exact_normalized	Coalition	True	True	True	False
+DK	DNK	2017	ALT	Opposition	736				False	False	False	False
+DK	DNK	2017	EL	Opposition	1625				False	False	False	False
+DK	DNK	2017	KF	Coalition	725	590.0	exact_normalized	Coalition	True	True	True	False
+DK	DNK	2017	LA	Coalition	1194				False	False	False	False
+DK	DNK	2017	RV	Opposition	649	211.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2017	S	Opposition	1824				False	False	False	False
+DK	DNK	2017	SF	Opposition	855	1644.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2017	V	Coalition	2227	1605.0	exact_normalized	Coalition	True	True	True	False
+DK	DNK	2018	ALT	Opposition	780				False	False	False	False
+DK	DNK	2018	EL	Opposition	1494				False	False	False	False
+DK	DNK	2018	KF	Coalition	709	590.0	exact_normalized	Coalition	True	True	True	False
+DK	DNK	2018	LA	Coalition	931				False	False	False	False
+DK	DNK	2018	RV	Opposition	599	211.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2018	S	Opposition	1511				False	False	False	False
+DK	DNK	2018	SF	Opposition	695	1644.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2018	V	Coalition	1999	1605.0	exact_normalized	Coalition	True	True	True	False
+DK	DNK	2019	ALT	Opposition	402				False	False	False	False
+DK	DNK	2019	DF	Opposition	635	1418.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2019	EL	Opposition	734				False	False	False	False
+DK	DNK	2019	KF	Coalition	329	590.0	exact_normalized	Coalition;Opposition	True	False	False	True
+DK	DNK	2019	KF	Opposition	231	590.0	exact_normalized	Coalition;Opposition	True	False	False	True
+DK	DNK	2019	LA	Coalition	402				False	False	False	False
+DK	DNK	2019	LA	Opposition	182				False	False	False	False
+DK	DNK	2019	NB	Opposition	219	2781.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2019	RV	Opposition	208	211.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2019	S	Coalition	1155				False	False	False	False
+DK	DNK	2019	S	Opposition	725				False	False	False	False
+DK	DNK	2019	SF	Opposition	372	1644.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2019	V	Coalition	1115	1605.0	exact_normalized	Coalition;Opposition	True	False	False	True
+DK	DNK	2019	V	Opposition	476	1605.0	exact_normalized	Coalition;Opposition	True	False	False	True
+DK	DNK	2020	DF	Opposition	1769	1418.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2020	KF	Opposition	681	590.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2020	LA	Opposition	528				False	False	False	False
+DK	DNK	2020	NB	Opposition	809	2781.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2020	S	Coalition	3663				False	False	False	False
+DK	DNK	2020	V	Opposition	1499	1605.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2021	DF	Opposition	1671	1418.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2021	KF	Opposition	755	590.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2021	LA	Opposition	337				False	False	False	False
+DK	DNK	2021	NB	Opposition	672	2781.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2021	S	Coalition	3353				False	False	False	False
+DK	DNK	2021	V	Opposition	1501	1605.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2022	DF	Opposition	639	1418.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2022	KF	Opposition	370	590.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2022	LA	Opposition	142				False	False	False	False
+DK	DNK	2022	NB	Opposition	325	2781.0	exact_normalized	Opposition	True	True	True	False
+DK	DNK	2022	S	Coalition	1724				False	False	False	False
+DK	DNK	2022	V	Opposition	724	1605.0	exact_normalized	Coalition;Opposition	True	False	False	True
+ES	ESP	2015	Amaiur	Opposition	84				False	False	False	False
+ES	ESP	2015	BNG	Opposition	87	520.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2015	CC-NC-PNC	Opposition	40				False	False	False	False
+ES	ESP	2015	CiU	Opposition	327	894.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2015	Compromís-Q	Opposition	63				False	False	False	False
+ES	ESP	2015	EAJ-PNV	Opposition	206				False	False	False	False
+ES	ESP	2015	ERC-RI.cat	Opposition	91				False	False	False	False
+ES	ESP	2015	EUPV	Opposition	32				False	False	False	False
+ES	ESP	2015	EUiA	Opposition	31				False	False	False	False
+ES	ESP	2015	GB	Opposition	26				False	False	False	False
+ES	ESP	2015	ICV	Opposition	79	2330.0	exact_normalized		True	False	False	False
+ES	ESP	2015	IZQ-PLU	Opposition	151				False	False	False	False
+ES	ESP	2015	PP	Coalition	815				False	False	False	False
+ES	ESP	2015	PP-EU	Coalition	34				False	False	False	False
+ES	ESP	2015	PSC-PSOE	Opposition	56				False	False	False	False
+ES	ESP	2015	PSOE	Opposition	441	902.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2015	UPN	Opposition	29				False	False	False	False
+ES	ESP	2015	UPyD	Opposition	218	551.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2016	C-P-EUPV	Opposition	34				False	False	False	False
+ES	ESP	2016	CCa-PNC-NC	Opposition	31				False	False	False	False
+ES	ESP	2016	CDC	Opposition	62				False	False	False	False
+ES	ESP	2016	Cs	Opposition	126	2375.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2016	EAJ-PNV	Opposition	95				False	False	False	False
+ES	ESP	2016	ECP	Opposition	23	2606.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2016	EH Bildu	Opposition	44				False	False	False	False
+ES	ESP	2016	ERC-CATSÍ	Opposition	68				False	False	False	False
+ES	ESP	2016	ERC-S	Opposition	38				False	False	False	False
+ES	ESP	2016	JxCat-Junts	Opposition	28				False	False	False	False
+ES	ESP	2016	Més Compromís	Opposition	23				False	False	False	False
+ES	ESP	2016	NC-CCa-PNC	Opposition	21				False	False	False	False
+ES	ESP	2016	PP	Coalition	311				False	False	False	False
+ES	ESP	2016	PP-Foro	Coalition	45				False	False	False	False
+ES	ESP	2016	PSC-PSOE	Opposition	13				False	False	False	False
+ES	ESP	2016	PSOE	Opposition	129	902.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2016	UP	Opposition	118	2724.0	exact_normalized		True	False	False	False
+ES	ESP	2016	UPN-PP	Coalition	32				False	False	False	False
+ES	ESP	2017	C-P-EUPV	Opposition	75				False	False	False	False
+ES	ESP	2017	CCa-PNC-NC	Opposition	24				False	False	False	False
+ES	ESP	2017	CDC	Opposition	106				False	False	False	False
+ES	ESP	2017	Cs	Opposition	326	2375.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2017	EAJ-PNV	Opposition	218				False	False	False	False
+ES	ESP	2017	EC-UP	Opposition	21				False	False	False	False
+ES	ESP	2017	ECP	Opposition	69	2606.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2017	ECP-GeC	Opposition	26				False	False	False	False
+ES	ESP	2017	EH Bildu	Opposition	51				False	False	False	False
+ES	ESP	2017	ERC-CATSÍ	Opposition	121				False	False	False	False
+ES	ESP	2017	ERC-S	Opposition	59				False	False	False	False
+ES	ESP	2017	JxCat-Junts	Opposition	66				False	False	False	False
+ES	ESP	2017	Més Compromís	Opposition	42				False	False	False	False
+ES	ESP	2017	NC-CCa-PNC	Opposition	19				False	False	False	False
+ES	ESP	2017	PP	Coalition	924				False	False	False	False
+ES	ESP	2017	PP-Foro	Coalition	91				False	False	False	False
+ES	ESP	2017	PP-PAR	Coalition	11				False	False	False	False
+ES	ESP	2017	PSC-PSOE	Opposition	45				False	False	False	False
+ES	ESP	2017	PSE-EE-PSOE	Opposition	14				False	False	False	False
+ES	ESP	2017	PSOE	Opposition	354	902.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2017	PSdG-PSOE	Opposition	14				False	False	False	False
+ES	ESP	2017	PsdeG-PSOE	Opposition	10				False	False	False	False
+ES	ESP	2017	UP	Opposition	274	2724.0	exact_normalized		True	False	False	False
+ES	ESP	2017	UPN-PP	Coalition	55				False	False	False	False
+ES	ESP	2018	C-P-EUPV	Opposition	111				False	False	False	False
+ES	ESP	2018	CCa-PNC-NC	Opposition	34				False	False	False	False
+ES	ESP	2018	CDC	Opposition	128				False	False	False	False
+ES	ESP	2018	Cs	Opposition	374	2375.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2018	EAJ-PNV	Opposition	248				False	False	False	False
+ES	ESP	2018	EC-UP	Opposition	34				False	False	False	False
+ES	ESP	2018	ECP	Opposition	75	2606.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2018	ECP-GeC	Opposition	32				False	False	False	False
+ES	ESP	2018	EH Bildu	Opposition	75				False	False	False	False
+ES	ESP	2018	ERC-CATSÍ	Opposition	124				False	False	False	False
+ES	ESP	2018	ERC-S	Opposition	151				False	False	False	False
+ES	ESP	2018	JxCat-Junts	Opposition	108				False	False	False	False
+ES	ESP	2018	Més Compromís	Opposition	43				False	False	False	False
+ES	ESP	2018	NC-CCa-PNC	Opposition	19				False	False	False	False
+ES	ESP	2018	PP	Coalition	721				False	False	False	False
+ES	ESP	2018	PP-Foro	Coalition	110				False	False	False	False
+ES	ESP	2018	PP-PAR	Coalition	18				False	False	False	False
+ES	ESP	2018	PSC-PSOE	Opposition	58				False	False	False	False
+ES	ESP	2018	PSE-EE-PSOE	Opposition	17				False	False	False	False
+ES	ESP	2018	PSOE	Opposition	735	902.0	exact_normalized	Coalition;Opposition	True	False	False	True
+ES	ESP	2018	PSdG-PSOE	Opposition	13				False	False	False	False
+ES	ESP	2018	PsdeG-PSOE	Opposition	10				False	False	False	False
+ES	ESP	2018	UP	Opposition	289	2724.0	exact_normalized		True	False	False	False
+ES	ESP	2018	UPN-PP	Coalition	71				False	False	False	False
+ES	ESP	2019	C-P-EUPV	Opposition	12				False	False	False	False
+ES	ESP	2019	CCa-PNC-NC	Opposition	22				False	False	False	False
+ES	ESP	2019	CDC	Opposition	15				False	False	False	False
+ES	ESP	2019	Cs	Opposition	93	2375.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2019	EAJ-PNV	Opposition	55				False	False	False	False
+ES	ESP	2019	ECP	Opposition	11	2606.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2019	ECP-GeC	Opposition	11				False	False	False	False
+ES	ESP	2019	EH Bildu	Opposition	21				False	False	False	False
+ES	ESP	2019	ERC-CATSÍ	Opposition	15				False	False	False	False
+ES	ESP	2019	ERC-S	Opposition	42				False	False	False	False
+ES	ESP	2019	JxCat-Junts	Opposition	23				False	False	False	False
+ES	ESP	2019	Més Compromís	Opposition	18				False	False	False	False
+ES	ESP	2019	PP	Coalition	82				False	False	False	False
+ES	ESP	2019	PP	Opposition	37				False	False	False	False
+ES	ESP	2019	PP-Foro	Coalition	11				False	False	False	False
+ES	ESP	2019	PSC-PSOE	Opposition	11				False	False	False	False
+ES	ESP	2019	PSOE	Coalition	113	902.0	exact_normalized	Coalition	True	True	True	False
+ES	ESP	2019	PSOE	Opposition	176	902.0	exact_normalized	Coalition	True	True	False	False
+ES	ESP	2019	UP	Opposition	65	2724.0	exact_normalized		True	False	False	False
+ES	ESP	2019	Vox	Opposition	29	2380.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2020	BNG	Opposition	126	520.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2020	CCa-PNC-NC	Opposition	42				False	False	False	False
+ES	ESP	2020	CUP-PR	Opposition	87				False	False	False	False
+ES	ESP	2020	Cs	Opposition	251	2375.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2020	EAJ-PNV	Opposition	180				False	False	False	False
+ES	ESP	2020	EC-UP	Coalition	24				False	False	False	False
+ES	ESP	2020	ECP-GeC	Coalition	58				False	False	False	False
+ES	ESP	2020	EH Bildu	Opposition	140				False	False	False	False
+ES	ESP	2020	ERC-S	Opposition	195				False	False	False	False
+ES	ESP	2020	JxCat-Junts	Opposition	178				False	False	False	False
+ES	ESP	2020	Más País-Equo	Opposition	80				False	False	False	False
+ES	ESP	2020	Més Compromís	Opposition	67				False	False	False	False
+ES	ESP	2020	NC-CCa-PNC	Opposition	33				False	False	False	False
+ES	ESP	2020	PP	Opposition	452				False	False	False	False
+ES	ESP	2020	PP-Foro	Opposition	89				False	False	False	False
+ES	ESP	2020	PRC	Opposition	49				False	False	False	False
+ES	ESP	2020	PSOE	Coalition	839	902.0	exact_normalized	Coalition	True	True	True	False
+ES	ESP	2020	TE	Opposition	38				False	False	False	False
+ES	ESP	2020	UP	Coalition	260	2724.0	exact_normalized	Coalition	True	True	True	False
+ES	ESP	2020	Vox	Opposition	340	2380.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2021	BNG	Opposition	117	520.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2021	CCa-PNC-NC	Opposition	36				False	False	False	False
+ES	ESP	2021	CUP-PR	Opposition	81				False	False	False	False
+ES	ESP	2021	Cs	Opposition	323	2375.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2021	EAJ-PNV	Opposition	228				False	False	False	False
+ES	ESP	2021	EC-UP	Coalition	45				False	False	False	False
+ES	ESP	2021	ECP-GeC	Coalition	67				False	False	False	False
+ES	ESP	2021	EH Bildu	Opposition	157				False	False	False	False
+ES	ESP	2021	ERC-S	Opposition	204				False	False	False	False
+ES	ESP	2021	JxCat-Junts	Opposition	215				False	False	False	False
+ES	ESP	2021	Más País-Equo	Opposition	51				False	False	False	False
+ES	ESP	2021	Més Compromís	Opposition	70				False	False	False	False
+ES	ESP	2021	NC-CCa-PNC	Opposition	22				False	False	False	False
+ES	ESP	2021	PP	Opposition	551				False	False	False	False
+ES	ESP	2021	PP-Foro	Opposition	131				False	False	False	False
+ES	ESP	2021	PRC	Opposition	54				False	False	False	False
+ES	ESP	2021	PSOE	Coalition	750	902.0	exact_normalized	Coalition	True	True	True	False
+ES	ESP	2021	TE	Opposition	26				False	False	False	False
+ES	ESP	2021	UP	Coalition	261	2724.0	exact_normalized	Coalition	True	True	True	False
+ES	ESP	2021	Vox	Opposition	425	2380.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2022	BNG	Opposition	96	520.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2022	CCa-PNC-NC	Opposition	32				False	False	False	False
+ES	ESP	2022	CUP-PR	Opposition	59				False	False	False	False
+ES	ESP	2022	Cs	Opposition	301	2375.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2022	EAJ-PNV	Opposition	204				False	False	False	False
+ES	ESP	2022	EC-UP	Coalition	43				False	False	False	False
+ES	ESP	2022	ECP-GeC	Coalition	68				False	False	False	False
+ES	ESP	2022	EH Bildu	Opposition	136				False	False	False	False
+ES	ESP	2022	ERC-S	Opposition	181				False	False	False	False
+ES	ESP	2022	JxCat-Junts	Opposition	207				False	False	False	False
+ES	ESP	2022	Más País-Equo	Opposition	35				False	False	False	False
+ES	ESP	2022	Més Compromís	Opposition	55				False	False	False	False
+ES	ESP	2022	PP	Opposition	480				False	False	False	False
+ES	ESP	2022	PP-Foro	Opposition	100				False	False	False	False
+ES	ESP	2022	PRC	Opposition	46				False	False	False	False
+ES	ESP	2022	PSOE	Coalition	628	902.0	exact_normalized	Coalition	True	True	True	False
+ES	ESP	2022	TE	Opposition	46				False	False	False	False
+ES	ESP	2022	UP	Coalition	248	2724.0	exact_normalized	Coalition	True	True	True	False
+ES	ESP	2022	Vox	Opposition	359	2380.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2023	BNG	Opposition	15	520.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2023	CUP-PR	Opposition	10				False	False	False	False
+ES	ESP	2023	Cs	Opposition	36	2375.0	exact_normalized	Opposition	True	True	True	False
+ES	ESP	2023	EAJ-PNV	Opposition	33				False	False	False	False
+ES	ESP	2023	EC-UP	Coalition	11				False	False	False	False
+ES	ESP	2023	ECP-GeC	Coalition	15				False	False	False	False
+ES	ESP	2023	EH Bildu	Opposition	20				False	False	False	False
+ES	ESP	2023	ERC-S	Opposition	39				False	False	False	False
+ES	ESP	2023	JxCat-Junts	Opposition	30				False	False	False	False
+ES	ESP	2023	PP	Opposition	77				False	False	False	False
+ES	ESP	2023	PP-Foro	Opposition	14				False	False	False	False
+ES	ESP	2023	PSOE	Coalition	81	902.0	exact_normalized	Coalition	True	True	True	False
+ES	ESP	2023	UP	Coalition	31	2724.0	exact_normalized	Coalition	True	True	True	False
+ES	ESP	2023	Vox	Opposition	48	2380.0	exact_normalized	Opposition	True	True	True	False
+FI	FIN	2015	KD	Opposition	178	1463.0	exact_normalized	Coalition;Opposition	True	False	False	True
+FI	FIN	2015	KESK	Coalition	818	94.0	exact_normalized	Coalition;Opposition	True	False	False	True
+FI	FIN	2015	KOK	Coalition	563	1118.0	exact_normalized	Coalition	True	True	True	False
+FI	FIN	2015	PS	Coalition	652				False	False	False	False
+FI	FIN	2015	PS	Opposition	35				False	False	False	False
+FI	FIN	2015	RKP	Opposition	60				False	False	False	False
+FI	FIN	2015	SDP	Coalition	12				False	False	False	False
+FI	FIN	2015	SDP	Opposition	1067				False	False	False	False
+FI	FIN	2015	VAS	Opposition	310				False	False	False	False
+FI	FIN	2015	VIHR	Opposition	331	1062.0	exact_normalized	Opposition	True	True	True	False
+FI	FIN	2016	KD	Opposition	355	1463.0	exact_normalized	Opposition	True	True	True	False
+FI	FIN	2016	KESK	Coalition	1395	94.0	exact_normalized	Coalition	True	True	True	False
+FI	FIN	2016	KOK	Coalition	934	1118.0	exact_normalized	Coalition	True	True	True	False
+FI	FIN	2016	PS	Coalition	1346				False	False	False	False
+FI	FIN	2016	RKP	Opposition	83				False	False	False	False
+FI	FIN	2016	SDP	Opposition	1543				False	False	False	False
+FI	FIN	2016	VAS	Opposition	468				False	False	False	False
+FI	FIN	2016	VIHR	Opposition	596	1062.0	exact_normalized	Opposition	True	True	True	False
+FI	FIN	2017	KD	Opposition	317	1463.0	exact_normalized	Opposition	True	True	True	False
+FI	FIN	2017	KESK	Coalition	1707	94.0	exact_normalized	Coalition	True	True	True	False
+FI	FIN	2017	KOK	Coalition	1061	1118.0	exact_normalized	Coalition	True	True	True	False
+FI	FIN	2017	PS	Coalition	375				False	False	False	False
+FI	FIN	2017	PS	Opposition	484				False	False	False	False
+FI	FIN	2017	RKP	Opposition	106				False	False	False	False
+FI	FIN	2017	SDP	Opposition	1499				False	False	False	False
+FI	FIN	2017	SIN	Coalition	260				False	False	False	False
+FI	FIN	2017	VAS	Opposition	473				False	False	False	False
+FI	FIN	2017	VIHR	Opposition	477	1062.0	exact_normalized	Opposition	True	True	True	False
+FI	FIN	2018	KD	Opposition	306	1463.0	exact_normalized	Opposition	True	True	True	False
+FI	FIN	2018	KESK	Coalition	1625	94.0	exact_normalized	Coalition	True	True	True	False
+FI	FIN	2018	KOK	Coalition	1045	1118.0	exact_normalized	Coalition	True	True	True	False
+FI	FIN	2018	PS	Opposition	688				False	False	False	False
+FI	FIN	2018	RKP	Opposition	71				False	False	False	False
+FI	FIN	2018	SDP	Opposition	1385				False	False	False	False
+FI	FIN	2018	SIN	Coalition	542				False	False	False	False
+FI	FIN	2018	VAS	Opposition	529				False	False	False	False
+FI	FIN	2018	VIHR	Opposition	527	1062.0	exact_normalized	Opposition	True	True	True	False
+FI	FIN	2019	KD	Opposition	255	1463.0	exact_normalized	Opposition	True	True	True	False
+FI	FIN	2019	KESK	Coalition	1189	94.0	exact_normalized	Coalition	True	True	True	False
+FI	FIN	2019	KOK	Coalition	332	1118.0	exact_normalized	Coalition;Opposition	True	False	False	True
+FI	FIN	2019	KOK	Opposition	887	1118.0	exact_normalized	Coalition;Opposition	True	False	False	True
+FI	FIN	2019	LIIK	Opposition	23				False	False	False	False
+FI	FIN	2019	PS	Opposition	1056				False	False	False	False
+FI	FIN	2019	RKP	Coalition	55				False	False	False	False
+FI	FIN	2019	RKP	Opposition	24				False	False	False	False
+FI	FIN	2019	SDP	Coalition	776				False	False	False	False
+FI	FIN	2019	SDP	Opposition	438				False	False	False	False
+FI	FIN	2019	SIN	Coalition	139				False	False	False	False
+FI	FIN	2019	VAS	Coalition	279				False	False	False	False
+FI	FIN	2019	VAS	Opposition	138				False	False	False	False
+FI	FIN	2019	VIHR	Coalition	404	1062.0	exact_normalized	Coalition;Opposition	True	False	False	True
+FI	FIN	2019	VIHR	Opposition	171	1062.0	exact_normalized	Coalition;Opposition	True	False	False	True
+FI	FIN	2020	KD	Opposition	447	1463.0	exact_normalized	Opposition	True	True	True	False
+FI	FIN	2020	KESK	Coalition	1406	94.0	exact_normalized	Coalition	True	True	True	False
+FI	FIN	2020	KOK	Opposition	1814	1118.0	exact_normalized	Opposition	True	True	True	False
+FI	FIN	2020	LIIK	Opposition	22				False	False	False	False
+FI	FIN	2020	PS	Opposition	1317				False	False	False	False
+FI	FIN	2020	RKP	Coalition	118				False	False	False	False
+FI	FIN	2020	SDP	Coalition	1621				False	False	False	False
+FI	FIN	2020	VAS	Coalition	569				False	False	False	False
+FI	FIN	2020	VIHR	Coalition	660	1062.0	exact_normalized	Coalition	True	True	True	False
+FI	FIN	2021	KD	Opposition	295	1463.0	exact_normalized	Opposition	True	True	True	False
+FI	FIN	2021	KESK	Coalition	1422	94.0	exact_normalized	Coalition	True	True	True	False
+FI	FIN	2021	KOK	Opposition	1625	1118.0	exact_normalized	Opposition	True	True	True	False
+FI	FIN	2021	LIIK	Opposition	31				False	False	False	False
+FI	FIN	2021	PS	Opposition	1685				False	False	False	False
+FI	FIN	2021	RKP	Coalition	114				False	False	False	False
+FI	FIN	2021	SDP	Coalition	1419				False	False	False	False
+FI	FIN	2021	VAS	Coalition	381				False	False	False	False
+FI	FIN	2021	VIHR	Coalition	573	1062.0	exact_normalized	Coalition	True	True	True	False
+FI	FIN	2022	KESK	Coalition	19	94.0	exact_normalized	Coalition	True	True	True	False
+FI	FIN	2022	KOK	Opposition	43	1118.0	exact_normalized	Opposition	True	True	True	False
+FI	FIN	2022	PS	Opposition	17				False	False	False	False
+FI	FIN	2022	VAS	Coalition	12				False	False	False	False
+FR	FRA	2017	FI	Opposition	1538	2644.0	exact_normalized	Opposition	True	True	True	False
+FR	FRA	2017	GDR	Opposition	987	2272.0	exact_normalized	Opposition	True	True	True	False
+FR	FRA	2017	LAREM	Coalition	2237				False	False	False	False
+FR	FRA	2017	LC	Opposition	578				False	False	False	False
+FR	FRA	2017	LR	Opposition	2033				False	False	False	False
+FR	FRA	2017	MODEM	Coalition	549				False	False	False	False
+FR	FRA	2017	NG	Opposition	1024				False	False	False	False
+FR	FRA	2017	UDI-AGIR	Opposition	196				False	False	False	False
+FR	FRA	2018	FI	Opposition	3036	2644.0	exact_normalized	Opposition	True	True	True	False
+FR	FRA	2018	GDR	Opposition	2051	2272.0	exact_normalized		True	False	False	False
+FR	FRA	2018	LAREM	Coalition	5357				False	False	False	False
+FR	FRA	2018	LR	Opposition	4689				False	False	False	False
+FR	FRA	2018	MODEM	Coalition	1349				False	False	False	False
+FR	FRA	2018	NG	Opposition	1126				False	False	False	False
+FR	FRA	2018	UDI-AGIR	Opposition	1637				False	False	False	False
+FR	FRA	2019	FI	Opposition	1971	2644.0	exact_normalized	Opposition	True	True	True	False
+FR	FRA	2019	GDR	Opposition	1438	2272.0	exact_normalized		True	False	False	False
+FR	FRA	2019	LAREM	Coalition	4720				False	False	False	False
+FR	FRA	2019	LR	Opposition	3981				False	False	False	False
+FR	FRA	2019	MODEM	Coalition	1172				False	False	False	False
+FR	FRA	2019	UDI-AGIR	Opposition	566				False	False	False	False
+FR	FRA	2019	UDI-I	Opposition	243				False	False	False	False
+FR	FRA	2020	AGIR-E	Coalition	504				False	False	False	False
+FR	FRA	2020	FI	Opposition	2374	2644.0	exact_normalized	Opposition	True	True	True	False
+FR	FRA	2020	GDR	Opposition	1610	2272.0	exact_normalized		True	False	False	False
+FR	FRA	2020	LAREM	Coalition	3698				False	False	False	False
+FR	FRA	2020	LR	Opposition	3338				False	False	False	False
+FR	FRA	2020	MODEM	Coalition	751				False	False	False	False
+FR	FRA	2021	AGIR-E	Coalition	818				False	False	False	False
+FR	FRA	2021	FI	Opposition	2143	2644.0	exact_normalized	Opposition	True	True	True	False
+FR	FRA	2021	GDR	Opposition	1323	2272.0	exact_normalized		True	False	False	False
+FR	FRA	2021	LAREM	Coalition	4439				False	False	False	False
+FR	FRA	2021	LR	Opposition	3115				False	False	False	False
+FR	FRA	2021	UDI_I	Opposition	1056				False	False	False	False
+FR	FRA	2022	AGIR-E	Coalition	154				False	False	False	False
+FR	FRA	2022	FI	Opposition	449	2644.0	exact_normalized	Opposition	True	True	True	False
+FR	FRA	2022	GDR	Opposition	239	2272.0	exact_normalized		True	False	False	False
+FR	FRA	2022	LAREM	Coalition	539				False	False	False	False
+FR	FRA	2022	LR	Opposition	461				False	False	False	False
+FR	FRA	2022	UDI_I	Opposition	202				False	False	False	False
+GB	GBR	2015	CON	Coalition	1906	773.0	exact_normalized	Coalition	True	True	True	False
+GB	GBR	2015	LAB	Opposition	3754	1556.0	exact_normalized	Opposition	True	True	True	False
+GB	GBR	2015	LD	Coalition	336				False	False	False	False
+GB	GBR	2016	LAB	Opposition	3867	1556.0	exact_normalized	Opposition	True	True	True	False
+GB	GBR	2017	LAB	Opposition	3594	1556.0	exact_normalized	Opposition	True	True	True	False
+GB	GBR	2018	LAB	Opposition	4168	1556.0	exact_normalized	Opposition	True	True	True	False
+GB	GBR	2019	LAB	Opposition	3624	1556.0	exact_normalized	Opposition	True	True	True	False
+GB	GBR	2020	LAB	Opposition	3509	1556.0	exact_normalized	Opposition	True	True	True	False
+GB	GBR	2021	LAB	Opposition	3379	1556.0	exact_normalized	Opposition	True	True	True	False
+GB	GBR	2021	LAB;I	Opposition	21				False	False	False	False
+GB	GBR	2022	LAB	Opposition	2407	1556.0	exact_normalized	Opposition	True	True	True	False
+GB	GBR	2022	LAB;I	Opposition	14				False	False	False	False
+GR	GRC	2015	AN.EL.	Coalition	398	2091.0	exact_normalized	Coalition;Opposition	True	False	False	True
+GR	GRC	2015	Ch.A.	Opposition	391				False	False	False	False
+GR	GRC	2015	DĪ.SY.	Opposition	383	2094.0	exact_normalized		True	False	False	False
+GR	GRC	2015	E.K.	Opposition	143	2165.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2015	K.K.E.	Opposition	507	614.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2015	N.D.	Opposition	1289	47.0	exact_normalized	Coalition;Opposition	True	False	False	True
+GR	GRC	2015	PA.SO.K.	Opposition	406	1338.0	exact_normalized	Coalition;Opposition	True	False	False	True
+GR	GRC	2015	PA.SO.K.;DĪ.SY.	Opposition	11				False	False	False	False
+GR	GRC	2015	SY.RIZ.A.	Coalition	2618	1592.0	exact_normalized	Coalition;Opposition	True	False	False	True
+GR	GRC	2015	T.P.	Opposition	533	2346.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2016	AN.EL.	Coalition	515	2091.0	exact_normalized	Coalition	True	True	True	False
+GR	GRC	2016	Ch.A.	Opposition	562				False	False	False	False
+GR	GRC	2016	DĪ.SY.	Opposition	1314	2094.0	exact_normalized		True	False	False	False
+GR	GRC	2016	E.K.	Opposition	532	2165.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2016	K.K.E.	Opposition	720	614.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2016	N.D.	Opposition	1967	47.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2016	PA.SO.K.;DĪ.SY.	Opposition	32				False	False	False	False
+GR	GRC	2016	SY.RIZ.A.	Coalition	3700	1592.0	exact_normalized	Coalition	True	True	True	False
+GR	GRC	2016	T.P.	Opposition	506	2346.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2017	AN.EL.	Coalition	376	2091.0	exact_normalized	Coalition	True	True	True	False
+GR	GRC	2017	Ch.A.	Opposition	397				False	False	False	False
+GR	GRC	2017	DĪ.SY.	Opposition	983	2094.0	exact_normalized		True	False	False	False
+GR	GRC	2017	E.K.	Opposition	368	2165.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2017	K.K.E.	Opposition	513	614.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2017	N.D.	Opposition	1783	47.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2017	PA.SO.K.;DĪ.SY.	Opposition	35				False	False	False	False
+GR	GRC	2017	SY.RIZ.A.	Coalition	3045	1592.0	exact_normalized	Coalition	True	True	True	False
+GR	GRC	2017	T.P.	Opposition	303	2346.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2018	AN.EL.	Coalition	285	2091.0	exact_normalized	Coalition	True	True	True	False
+GR	GRC	2018	Ch.A.	Opposition	325				False	False	False	False
+GR	GRC	2018	DĪ.SY.	Opposition	866	2094.0	exact_normalized		True	False	False	False
+GR	GRC	2018	E.K.	Opposition	230	2165.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2018	K.K.E.	Opposition	480	614.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2018	N.D.	Opposition	1550	47.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2018	PA.SO.K.;DĪ.SY.;KIN.AL.	Opposition	14				False	False	False	False
+GR	GRC	2018	SY.RIZ.A.	Coalition	2701	1592.0	exact_normalized	Coalition	True	True	True	False
+GR	GRC	2018	T.P.	Opposition	267	2346.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2019	AN.EL.	Coalition	57	2091.0	exact_normalized	Coalition;Opposition	True	False	False	True
+GR	GRC	2019	Ch.A.	Opposition	180				False	False	False	False
+GR	GRC	2019	DĪ.SY.	Opposition	418	2094.0	exact_normalized		True	False	False	False
+GR	GRC	2019	E.K.	Opposition	121	2165.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2019	E.L.	Opposition	310	2780.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2019	K.K.E.	Opposition	569	614.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2019	KIN.AL.	Opposition	522				False	False	False	False
+GR	GRC	2019	MéRA25	Opposition	287	2742.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2019	N.D.	Opposition	881	47.0	exact_normalized	Coalition;Opposition	True	False	False	True
+GR	GRC	2019	PA.SO.K.;DĪ.SY.;KIN.AL.	Opposition	18				False	False	False	False
+GR	GRC	2019	PA.SO.K.;KIN.AL.	Opposition	18				False	False	False	False
+GR	GRC	2019	SY.RIZ.A.	Coalition	1453	1592.0	exact_normalized	Coalition;Opposition	True	False	False	True
+GR	GRC	2019	SY.RIZ.A.	Opposition	1254	1592.0	exact_normalized	Coalition;Opposition	True	False	False	True
+GR	GRC	2019	T.P.	Opposition	47	2346.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2020	E.L.	Opposition	814	2780.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2020	K.K.E.	Opposition	762	614.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2020	KIN.AL.	Opposition	1344				False	False	False	False
+GR	GRC	2020	MéRA25	Opposition	751	2742.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2020	PA.SO.K.;KIN.AL.	Opposition	39				False	False	False	False
+GR	GRC	2020	SY.RIZ.A.	Opposition	2724	1592.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2021	E.L.	Opposition	667	2780.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2021	K.K.E.	Opposition	827	614.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2021	KIN.AL.	Opposition	1233				False	False	False	False
+GR	GRC	2021	MéRA25	Opposition	738	2742.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2021	PA.SO.K.;KIN.AL.	Opposition	31				False	False	False	False
+GR	GRC	2021	SY.RIZ.A.	Opposition	2825	1592.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2022	E.L.	Opposition	25	2780.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2022	K.K.E.	Opposition	50	614.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2022	KIN.AL.	Opposition	79				False	False	False	False
+GR	GRC	2022	MéRA25	Opposition	45	2742.0	exact_normalized	Opposition	True	True	True	False
+GR	GRC	2022	SY.RIZ.A.	Opposition	182	1592.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2003	HDZ	Opposition	20	276.0	exact_normalized	Coalition;Opposition	True	False	False	True
+HR	HRV	2004	DC	Coalition	86	1081.0	exact_normalized	Coalition	True	True	True	False
+HR	HRV	2004	HDSSB	Opposition	74	2135.0	exact_normalized		True	False	False	False
+HR	HRV	2004	HDZ	Opposition	2207	276.0	exact_normalized	Coalition	True	True	False	False
+HR	HRV	2004	HNS	Coalition	368				False	False	False	False
+HR	HRV	2004	HSLS	Coalition	83	1102.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2004	HSP	Coalition	319	1044.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2004	HSS	Opposition	497	1465.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2004	HSU	Opposition	48	2134.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2004	IDS	Coalition	202	1627.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2004	MDS	Coalition	42				False	False	False	False
+HR	HRV	2004	PGS	Coalition	11	2196.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2004	SBHS	Coalition	47				False	False	False	False
+HR	HRV	2004	SDP	Coalition	1641				False	False	False	False
+HR	HRV	2004	SDSS	Opposition	33	2133.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2005	DC	Coalition	110	1081.0	exact_normalized	Coalition	True	True	True	False
+HR	HRV	2005	HDSSB	Opposition	30	2135.0	exact_normalized		True	False	False	False
+HR	HRV	2005	HDZ	Opposition	1825	276.0	exact_normalized	Coalition	True	True	False	False
+HR	HRV	2005	HNS	Coalition	322				False	False	False	False
+HR	HRV	2005	HSLS	Coalition	83	1102.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2005	HSP	Coalition	367	1044.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2005	HSS	Opposition	403	1465.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2005	HSU	Opposition	65	2134.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2005	IDS	Coalition	239	1627.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2005	MDS	Coalition	53				False	False	False	False
+HR	HRV	2005	PGS	Coalition	13	2196.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2005	SBHS	Coalition	13				False	False	False	False
+HR	HRV	2005	SDP	Coalition	1413				False	False	False	False
+HR	HRV	2005	SDSS	Opposition	40	2133.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2006	DC	Coalition	31	1081.0	exact_normalized	Coalition	True	True	True	False
+HR	HRV	2006	HDSSB	Opposition	95	2135.0	exact_normalized		True	False	False	False
+HR	HRV	2006	HDZ	Opposition	2157	276.0	exact_normalized	Coalition	True	True	False	False
+HR	HRV	2006	HNS	Coalition	434				False	False	False	False
+HR	HRV	2006	HSLS	Coalition	119	1102.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2006	HSP	Coalition	450	1044.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2006	HSS	Opposition	527	1465.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2006	HSU	Opposition	75	2134.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2006	IDS	Coalition	309	1627.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2006	MDS	Coalition	54				False	False	False	False
+HR	HRV	2006	PGS	Coalition	22	2196.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2006	SDP	Coalition	1701				False	False	False	False
+HR	HRV	2006	SDSS	Opposition	37	2133.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2007	DC	Coalition	28	1081.0	exact_normalized		True	False	False	False
+HR	HRV	2007	HDSSB	Opposition	13	2135.0	exact_normalized		True	False	False	False
+HR	HRV	2007	HDZ	Opposition	1438	276.0	exact_normalized	Coalition	True	True	False	False
+HR	HRV	2007	HNS	Coalition	309				False	False	False	False
+HR	HRV	2007	HSLS	Coalition	91	1102.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2007	HSP	Coalition	238	1044.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2007	HSS	Opposition	312	1465.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2007	HSU	Opposition	58	2134.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2007	IDS	Coalition	184	1627.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2007	MDS	Coalition	50				False	False	False	False
+HR	HRV	2007	PGS	Coalition	19	2196.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2007	SDP	Coalition	807				False	False	False	False
+HR	HRV	2007	SDSS	Opposition	19	2133.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2008	HDSSB	Opposition	219	2135.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2008	HDZ	Opposition	2606	276.0	exact_normalized	Coalition	True	True	False	False
+HR	HRV	2008	HNS	Coalition	329				False	False	False	False
+HR	HRV	2008	HSD	Opposition	34				False	False	False	False
+HR	HRV	2008	HSS	Coalition	231	1465.0	exact_normalized	Coalition;Opposition	True	False	False	True
+HR	HRV	2008	HSU	Opposition	28	2134.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2008	IDS	Opposition	235	1627.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2008	SDP	Opposition	2382				False	False	False	False
+HR	HRV	2008	SDSS	Opposition	42	2133.0	exact_normalized	Coalition;Opposition	True	False	False	True
+HR	HRV	2009	HDSSB	Opposition	192	2135.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2009	HDZ	Opposition	2663	276.0	exact_normalized	Coalition	True	True	False	False
+HR	HRV	2009	HNS	Coalition	408				False	False	False	False
+HR	HRV	2009	HSD	Opposition	35				False	False	False	False
+HR	HRV	2009	HSP	Opposition	26	1044.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2009	HSS	Coalition	153	1465.0	exact_normalized	Coalition	True	True	True	False
+HR	HRV	2009	HSU	Opposition	24	2134.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2009	IDS	Opposition	165	1627.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2009	SDP	Opposition	2263				False	False	False	False
+HR	HRV	2009	SDSS	Opposition	53	2133.0	exact_normalized	Coalition	True	True	False	False
+HR	HRV	2010	HDSSB	Opposition	220	2135.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2010	HDZ	Opposition	2785	276.0	exact_normalized	Coalition	True	True	False	False
+HR	HRV	2010	HNS	Coalition	368				False	False	False	False
+HR	HRV	2010	HSD	Opposition	24				False	False	False	False
+HR	HRV	2010	HSP	Opposition	63	1044.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2010	HSS	Coalition	214	1465.0	exact_normalized	Coalition	True	True	True	False
+HR	HRV	2010	HSU	Opposition	54	2134.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2010	IDS	Opposition	147	1627.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2010	SDP	Opposition	2060				False	False	False	False
+HR	HRV	2010	SDSS	Opposition	64	2133.0	exact_normalized	Coalition	True	True	False	False
+HR	HRV	2011	HDSSB	Opposition	372	2135.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2011	HDZ	Coalition	49	276.0	exact_normalized	Coalition;Opposition	True	False	False	True
+HR	HRV	2011	HDZ	Opposition	2542	276.0	exact_normalized	Coalition;Opposition	True	False	False	True
+HR	HRV	2011	HNS	Coalition	227				False	False	False	False
+HR	HRV	2011	HSP	Opposition	39	1044.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2011	HSS	Coalition	155	1465.0	exact_normalized	Coalition;Opposition	True	False	False	True
+HR	HRV	2011	HSU	Opposition	77	2134.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2011	IDS	Opposition	83	1627.0	exact_normalized	Coalition;Opposition	True	False	False	True
+HR	HRV	2011	SDP	Coalition	19				False	False	False	False
+HR	HRV	2011	SDP	Opposition	1037				False	False	False	False
+HR	HRV	2011	SDSS	Opposition	26	2133.0	exact_normalized	Coalition;Opposition	True	False	False	True
+HR	HRV	2012	BDSH	Opposition	34				False	False	False	False
+HR	HRV	2012	HDSSB	Opposition	1223	2135.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2012	HDZ	Coalition	2405	276.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2012	HNS	Coalition	456				False	False	False	False
+HR	HRV	2012	HSP AS	Coalition	48	2181.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2012	HSS	Coalition	33	1465.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2012	HSU	Coalition	102	2134.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2012	Hrvatski laburisti	Opposition	186				False	False	False	False
+HR	HRV	2012	ID	Opposition	97				False	False	False	False
+HR	HRV	2012	IDS	Coalition	31	1627.0	exact_normalized	Coalition	True	True	True	False
+HR	HRV	2012	Naprijed Hrvatska!	Opposition	30				False	False	False	False
+HR	HRV	2012	ORaH	Opposition	184	2382.0	exact_normalized		True	False	False	False
+HR	HRV	2012	Reformisti	Opposition	118				False	False	False	False
+HR	HRV	2012	SDP	Coalition	1954				False	False	False	False
+HR	HRV	2012	SDSS	Opposition	91	2133.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2013	BDSH	Opposition	17				False	False	False	False
+HR	HRV	2013	HDSSB	Opposition	1532	2135.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2013	HDZ	Coalition	4371	276.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2013	HNS	Coalition	769				False	False	False	False
+HR	HRV	2013	HSP AS	Coalition	14	2181.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2013	HSS	Coalition	195	1465.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2013	HSU	Coalition	163	2134.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2013	Hrvatski laburisti	Opposition	241				False	False	False	False
+HR	HRV	2013	ID	Opposition	221				False	False	False	False
+HR	HRV	2013	IDS	Coalition	75	1627.0	exact_normalized	Coalition	True	True	True	False
+HR	HRV	2013	Naprijed Hrvatska!	Opposition	46				False	False	False	False
+HR	HRV	2013	ORaH	Opposition	424	2382.0	exact_normalized		True	False	False	False
+HR	HRV	2013	Reformisti	Opposition	213				False	False	False	False
+HR	HRV	2013	SDP	Coalition	2367				False	False	False	False
+HR	HRV	2013	SDSS	Opposition	175	2133.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2014	BDSH	Opposition	28				False	False	False	False
+HR	HRV	2014	DC	Coalition	126	1081.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2014	HDSSB	Opposition	1188	2135.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2014	HDZ	Coalition	3540	276.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2014	HNS	Coalition	699				False	False	False	False
+HR	HRV	2014	HSP AS	Coalition	21	2181.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2014	HSS	Coalition	162	1465.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2014	HSU	Coalition	134	2134.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2014	Hrvatski laburisti	Opposition	292				False	False	False	False
+HR	HRV	2014	ID	Opposition	228				False	False	False	False
+HR	HRV	2014	IDS	Coalition	46	1627.0	exact_normalized	Coalition	True	True	True	False
+HR	HRV	2014	Naprijed Hrvatska!	Opposition	29				False	False	False	False
+HR	HRV	2014	ORaH	Opposition	319	2382.0	exact_normalized		True	False	False	False
+HR	HRV	2014	Reformisti	Opposition	130				False	False	False	False
+HR	HRV	2014	SDP	Coalition	2344				False	False	False	False
+HR	HRV	2014	SDSS	Opposition	288	2133.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2015	DC	Coalition	80	1081.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2015	HDSSB	Opposition	791	2135.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2015	HDZ	Coalition	2378	276.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2015	HGS	Coalition	28	2193.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2015	HNS	Coalition	450				False	False	False	False
+HR	HRV	2015	HSS	Coalition	101	1465.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2015	HSU	Coalition	109	2134.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2015	Hrvatski laburisti	Opposition	248				False	False	False	False
+HR	HRV	2015	ID	Opposition	212				False	False	False	False
+HR	HRV	2015	IDS	Coalition	12	1627.0	exact_normalized	Coalition	True	True	True	False
+HR	HRV	2015	Naprijed Hrvatska!	Opposition	30				False	False	False	False
+HR	HRV	2015	Novi val	Opposition	14				False	False	False	False
+HR	HRV	2015	ORaH	Opposition	339	2382.0	exact_normalized		True	False	False	False
+HR	HRV	2015	Reformisti	Opposition	150				False	False	False	False
+HR	HRV	2015	SDP	Coalition	1597				False	False	False	False
+HR	HRV	2015	SDSS	Opposition	183	2133.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2016	BM365	Coalition	10				False	False	False	False
+HR	HRV	2016	BUZ	Coalition	49				False	False	False	False
+HR	HRV	2016	GLAS	Opposition	112				False	False	False	False
+HR	HRV	2016	HDS	Coalition	120				False	False	False	False
+HR	HRV	2016	HDSSB	Coalition	23	2135.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2016	HDSSB	Opposition	48	2135.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2016	HDZ	Coalition	2146	276.0	exact_normalized	Coalition;Opposition	True	False	False	True
+HR	HRV	2016	HNS	Coalition	377				False	False	False	False
+HR	HRV	2016	HRAST	Coalition	85	2185.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2016	HRID	Opposition	71				False	False	False	False
+HR	HRV	2016	HSLS	Coalition	56	1102.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2016	HSP AS	Coalition	26	2181.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2016	HSS	Coalition	160	1465.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2016	HSU	Coalition	109	2134.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2016	Hrvatski laburisti	Coalition	133				False	False	False	False
+HR	HRV	2016	IDS	Coalition	106	1627.0	exact_normalized	Coalition;Opposition	True	False	False	True
+HR	HRV	2016	MOST	Opposition	843	2615.0	exact_normalized	Coalition	True	True	False	False
+HR	HRV	2016	NLSP	Opposition	30				False	False	False	False
+HR	HRV	2016	PH	Coalition	106				False	False	False	False
+HR	HRV	2016	PH	Opposition	97				False	False	False	False
+HR	HRV	2016	Reformisti	Coalition	40				False	False	False	False
+HR	HRV	2016	SDP	Coalition	2000				False	False	False	False
+HR	HRV	2016	SDSS	Opposition	183	2133.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2016	SMSH	Opposition	11				False	False	False	False
+HR	HRV	2016	SNAGA	Coalition	46				False	False	False	False
+HR	HRV	2016	Živi zid	Coalition	463	2612.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2017	GLAS	Opposition	433				False	False	False	False
+HR	HRV	2017	HDS	Coalition	208				False	False	False	False
+HR	HRV	2017	HDSSB	Coalition	41	2135.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2017	HDZ	Coalition	3580	276.0	exact_normalized	Coalition	True	True	True	False
+HR	HRV	2017	HNS	Coalition	343				False	False	False	False
+HR	HRV	2017	HRAST	Coalition	120	2185.0	exact_normalized		True	False	False	False
+HR	HRV	2017	HSS	Coalition	342	1465.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2017	HSU	Coalition	152	2134.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2017	IDS	Coalition	133	1627.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2017	MOST	Opposition	2100	2615.0	exact_normalized	Coalition;Opposition	True	False	False	True
+HR	HRV	2017	PH	Coalition	318				False	False	False	False
+HR	HRV	2017	SDP	Coalition	2782				False	False	False	False
+HR	HRV	2017	SDSS	Opposition	191	2133.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2017	SMSH	Opposition	40				False	False	False	False
+HR	HRV	2017	SNAGA	Coalition	121				False	False	False	False
+HR	HRV	2017	Živi zid	Coalition	1163	2612.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2018	GLAS	Opposition	527				False	False	False	False
+HR	HRV	2018	HDS	Coalition	99				False	False	False	False
+HR	HRV	2018	HDSSB	Coalition	30	2135.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2018	HDZ	Coalition	3562	276.0	exact_normalized	Coalition	True	True	True	False
+HR	HRV	2018	HNS	Coalition	466				False	False	False	False
+HR	HRV	2018	HRAST	Coalition	141	2185.0	exact_normalized		True	False	False	False
+HR	HRV	2018	HSS	Coalition	447	1465.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2018	HSU	Coalition	193	2134.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2018	IDS	Coalition	144	1627.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2018	MOST	Opposition	1858	2615.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2018	PH	Coalition	347				False	False	False	False
+HR	HRV	2018	SDP	Coalition	2552				False	False	False	False
+HR	HRV	2018	SDSS	Opposition	153	2133.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2018	SMSH	Opposition	40				False	False	False	False
+HR	HRV	2018	SNAGA	Coalition	175				False	False	False	False
+HR	HRV	2018	Živi zid	Coalition	764	2612.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2019	GLAS	Opposition	362				False	False	False	False
+HR	HRV	2019	HDS	Coalition	53				False	False	False	False
+HR	HRV	2019	HDSSB	Coalition	24	2135.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2019	HDZ	Coalition	3023	276.0	exact_normalized	Coalition	True	True	True	False
+HR	HRV	2019	HNS	Coalition	368				False	False	False	False
+HR	HRV	2019	HRAST	Coalition	148	2185.0	exact_normalized		True	False	False	False
+HR	HRV	2019	HSS	Coalition	375	1465.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2019	HSU	Coalition	42	2134.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2019	IDS	Coalition	64	1627.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2019	MOST	Opposition	2183	2615.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2019	PH	Coalition	288				False	False	False	False
+HR	HRV	2019	SDP	Coalition	2463				False	False	False	False
+HR	HRV	2019	SDSS	Opposition	109	2133.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2019	SMSH	Opposition	34				False	False	False	False
+HR	HRV	2019	SNAGA	Coalition	116				False	False	False	False
+HR	HRV	2019	Živi zid	Coalition	391	2612.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2020	DP	Coalition	240	2809.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2020	Fokus	Coalition	30				False	False	False	False
+HR	HRV	2020	GLAS	Coalition	193				False	False	False	False
+HR	HRV	2020	GLAS	Opposition	355				False	False	False	False
+HR	HRV	2020	HDS	Coalition	29				False	False	False	False
+HR	HRV	2020	HDSSB	Coalition	92	2135.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2020	HDZ	Coalition	3625	276.0	exact_normalized	Coalition	True	True	True	False
+HR	HRV	2020	HNS	Coalition	262				False	False	False	False
+HR	HRV	2020	HNS	Opposition	23				False	False	False	False
+HR	HRV	2020	HRAST	Coalition	172	2185.0	exact_normalized		True	False	False	False
+HR	HRV	2020	HSLS	Coalition	40	1102.0	exact_normalized		True	False	False	False
+HR	HRV	2020	HSS	Coalition	411	1465.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2020	HSU	Coalition	155	2134.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2020	IDS	Coalition	83	1627.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2020	MOST	Opposition	1937	2615.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2020	PH	Coalition	235				False	False	False	False
+HR	HRV	2020	Pametno	Coalition	50	2772.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2020	Reformisti	Opposition	37				False	False	False	False
+HR	HRV	2020	SDP	Coalition	2490				False	False	False	False
+HR	HRV	2020	SDSS	Opposition	87	2133.0	exact_normalized	Coalition;Opposition	True	False	False	True
+HR	HRV	2020	SIP	Coalition	158				False	False	False	False
+HR	HRV	2020	SMSH	Opposition	18				False	False	False	False
+HR	HRV	2020	SNAGA	Coalition	76				False	False	False	False
+HR	HRV	2020	ZK	Coalition	403				False	False	False	False
+HR	HRV	2020	Živi zid	Coalition	81	2612.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2021	DP	Coalition	547	2809.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2021	Fokus	Coalition	31				False	False	False	False
+HR	HRV	2021	GLAS	Coalition	685				False	False	False	False
+HR	HRV	2021	HDSSB	Coalition	47	2135.0	exact_normalized		True	False	False	False
+HR	HRV	2021	HDZ	Coalition	5076	276.0	exact_normalized	Coalition	True	True	True	False
+HR	HRV	2021	HNS	Opposition	29				False	False	False	False
+HR	HRV	2021	HSLS	Coalition	51	1102.0	exact_normalized		True	False	False	False
+HR	HRV	2021	HSS	Coalition	500	1465.0	exact_normalized		True	False	False	False
+HR	HRV	2021	HSU	Coalition	130	2134.0	exact_normalized		True	False	False	False
+HR	HRV	2021	IDS	Coalition	131	1627.0	exact_normalized		True	False	False	False
+HR	HRV	2021	MOST	Opposition	1072	2615.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2021	Pametno	Coalition	213	2772.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2021	Reformisti	Opposition	13				False	False	False	False
+HR	HRV	2021	SDP	Coalition	1483				False	False	False	False
+HR	HRV	2021	SDSS	Opposition	87	2133.0	exact_normalized	Coalition	True	True	False	False
+HR	HRV	2021	SIP	Coalition	504				False	False	False	False
+HR	HRV	2021	ZK	Coalition	637				False	False	False	False
+HR	HRV	2022	DP	Coalition	675	2809.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2022	Fokus	Coalition	25				False	False	False	False
+HR	HRV	2022	GLAS	Coalition	442				False	False	False	False
+HR	HRV	2022	HDSSB	Coalition	138	2135.0	exact_normalized		True	False	False	False
+HR	HRV	2022	HDZ	Coalition	3783	276.0	exact_normalized	Coalition	True	True	True	False
+HR	HRV	2022	HNS	Opposition	15				False	False	False	False
+HR	HRV	2022	HSLS	Coalition	52	1102.0	exact_normalized		True	False	False	False
+HR	HRV	2022	HSS	Coalition	416	1465.0	exact_normalized		True	False	False	False
+HR	HRV	2022	HSU	Coalition	49	2134.0	exact_normalized		True	False	False	False
+HR	HRV	2022	IDS	Coalition	165	1627.0	exact_normalized		True	False	False	False
+HR	HRV	2022	MOST	Opposition	779	2615.0	exact_normalized	Opposition	True	True	True	False
+HR	HRV	2022	Pametno	Coalition	131	2772.0	exact_normalized	Opposition	True	True	False	False
+HR	HRV	2022	Reformisti	Opposition	24				False	False	False	False
+HR	HRV	2022	SDP	Coalition	1413				False	False	False	False
+HR	HRV	2022	SDSS	Opposition	67	2133.0	exact_normalized	Coalition	True	True	False	False
+HR	HRV	2022	SIP	Coalition	398				False	False	False	False
+HR	HRV	2022	ZK	Coalition	557				False	False	False	False
+HU	HUN	2014	Fidesz-frakció	Coalition	1000				False	False	False	False
+HU	HUN	2014	JOBBIK-frakció	Opposition	716	600.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2014	KNDP-frakció	Coalition	266				False	False	False	False
+HU	HUN	2014	LMP-frakció	Opposition	448	403.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2014	MSZP-frakció	Opposition	766	1591.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2015	Fidesz-frakció	Coalition	2257				False	False	False	False
+HU	HUN	2015	JOBBIK-frakció	Opposition	1517	600.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2015	KNDP-frakció	Coalition	814				False	False	False	False
+HU	HUN	2015	LMP-frakció	Opposition	865	403.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2015	MSZP-frakció	Opposition	1634	1591.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2016	Fidesz-frakció	Coalition	1774				False	False	False	False
+HU	HUN	2016	JOBBIK-frakció	Opposition	1231	600.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2016	KNDP-frakció	Coalition	713				False	False	False	False
+HU	HUN	2016	LMP-frakció	Opposition	659	403.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2016	MSZP-frakció	Opposition	1129	1591.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2017	Fidesz-frakció	Coalition	1705				False	False	False	False
+HU	HUN	2017	JOBBIK-frakció	Opposition	1016	600.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2017	KNDP-frakció	Coalition	664				False	False	False	False
+HU	HUN	2017	LMP-frakció	Opposition	490	403.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2017	MSZP-frakció	Opposition	1064	1591.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2018	DK-frakció	Opposition	339	1970.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2018	Fidesz-frakció	Coalition	1255				False	False	False	False
+HU	HUN	2018	JOBBIK-frakció	Opposition	754	600.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2018	KNDP-frakció	Coalition	456				False	False	False	False
+HU	HUN	2018	LMP-frakció	Opposition	316	403.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2018	MSZP-frakció	Opposition	478	1591.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2018	Párbeszéd-frakció	Opposition	183				False	False	False	False
+HU	HUN	2019	DK-frakció	Opposition	368	1970.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2019	Fidesz-frakció	Coalition	1200				False	False	False	False
+HU	HUN	2019	JOBBIK-frakció	Opposition	697	600.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2019	KNDP-frakció	Coalition	530				False	False	False	False
+HU	HUN	2019	LMP-frakció	Opposition	350	403.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2019	MSZP-frakció	Opposition	398	1591.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2019	Párbeszéd-frakció	Opposition	203				False	False	False	False
+HU	HUN	2020	DK-frakció	Opposition	493	1970.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2020	Fidesz-frakció	Coalition	1579				False	False	False	False
+HU	HUN	2020	JOBBIK-frakció	Opposition	872	600.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2020	KNDP-frakció	Coalition	829				False	False	False	False
+HU	HUN	2020	LMP-frakció	Opposition	523	403.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2020	MSZP-frakció	Opposition	603	1591.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2020	Párbeszéd-frakció	Opposition	251				False	False	False	False
+HU	HUN	2021	DK-frakció	Opposition	330	1970.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2021	Fidesz-frakció	Coalition	1094				False	False	False	False
+HU	HUN	2021	JOBBIK-frakció	Opposition	632	600.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2021	KNDP-frakció	Coalition	606				False	False	False	False
+HU	HUN	2021	LMP-frakció	Opposition	295	403.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2021	MSZP-frakció	Opposition	356	1591.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2021	Párbeszéd-frakció	Opposition	147				False	False	False	False
+HU	HUN	2022	DK-frakció	Opposition	288	1970.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2022	Fidesz-frakció	Coalition	805				False	False	False	False
+HU	HUN	2022	JOBBIK-frakció	Opposition	218	600.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2022	KNDP-frakció	Coalition	414				False	False	False	False
+HU	HUN	2022	LMP-frakció	Opposition	177	403.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2022	MSZP-frakció	Opposition	196	1591.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2022	Mi Hazánk-frakció	Opposition	186				False	False	False	False
+HU	HUN	2022	Momentum-frakció	Opposition	142				False	False	False	False
+HU	HUN	2022	Párbeszéd-frakció	Opposition	150				False	False	False	False
+HU	HUN	2023	DK-frakció	Opposition	293	1970.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2023	Fidesz-frakció	Coalition	712				False	False	False	False
+HU	HUN	2023	JOBBIK-frakció	Opposition	189	600.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2023	KNDP-frakció	Coalition	344				False	False	False	False
+HU	HUN	2023	LMP-frakció	Opposition	131	403.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2023	MSZP-frakció	Opposition	162	1591.0	strip_HU_group_suffix	Opposition	True	True	True	False
+HU	HUN	2023	Mi Hazánk-frakció	Opposition	172				False	False	False	False
+HU	HUN	2023	Momentum-frakció	Opposition	76				False	False	False	False
+HU	HUN	2023	Párbeszéd-frakció	Opposition	118				False	False	False	False
+IT	ITA	2013	Aut (SVP, UV, PATT, UPT) - PSI	Coalition	58				False	False	False	False
+IT	ITA	2013	LN-Aut	Opposition	371				False	False	False	False
+IT	ITA	2013	M5S.1	Opposition	788				False	False	False	False
+IT	ITA	2013	NCD	Coalition	55	2268.0	exact_normalized	Coalition	True	True	True	False
+IT	ITA	2013	PD	Coalition	767	382.0	exact_normalized	Coalition;Opposition	True	False	False	True
+IT	ITA	2013	PdL	Coalition	562				False	False	False	False
+IT	ITA	2013	SCpI	Coalition	252				False	False	False	False
+IT	ITA	2014	Aut (SVP, UV, PATT, UPT)-PSI-MAIE	Coalition	63				False	False	False	False
+IT	ITA	2014	FI-PdL XVII	Opposition	127				False	False	False	False
+IT	ITA	2014	LN-Aut	Opposition	759				False	False	False	False
+IT	ITA	2014	M5S.1	Opposition	1388				False	False	False	False
+IT	ITA	2014	NCD	Coalition	433	2268.0	exact_normalized	Coalition	True	True	True	False
+IT	ITA	2014	PD	Coalition	1157	382.0	exact_normalized	Coalition	True	True	True	False
+IT	ITA	2014	PI	Coalition	111				False	False	False	False
+IT	ITA	2015	AP (NCD-UDC)	Coalition	101				False	False	False	False
+IT	ITA	2015	Aut (SVP, UV, PATT, UPT)-PSI-MAIE	Coalition	122				False	False	False	False
+IT	ITA	2015	FI-PdL XVII	Opposition	268				False	False	False	False
+IT	ITA	2015	LN-Aut	Opposition	670				False	False	False	False
+IT	ITA	2015	M5S.1	Opposition	1424				False	False	False	False
+IT	ITA	2015	PD	Coalition	1105	382.0	exact_normalized	Coalition	True	True	True	False
+IT	ITA	2016	AP (NCD-UDC)	Coalition	113				False	False	False	False
+IT	ITA	2016	Aut (SVP, UV, PATT, UPT)-PSI-MAIE	Coalition	134				False	False	False	False
+IT	ITA	2016	FI-PdL XVII	Opposition	210				False	False	False	False
+IT	ITA	2016	LN-Aut	Opposition	478				False	False	False	False
+IT	ITA	2016	M5S.1	Opposition	818				False	False	False	False
+IT	ITA	2016	PD	Coalition	892	382.0	exact_normalized	Coalition	True	True	True	False
+IT	ITA	2017	Art.1-MDP	Opposition	236				False	False	False	False
+IT	ITA	2017	Aut (SVP, UV, PATT, UPT)-PSI-MAIE	Coalition	148				False	False	False	False
+IT	ITA	2017	FI-PdL XVII	Opposition	169				False	False	False	False
+IT	ITA	2017	LN-Aut	Opposition	379				False	False	False	False
+IT	ITA	2017	M5S.1	Opposition	681				False	False	False	False
+IT	ITA	2017	PD	Coalition	760	382.0	exact_normalized	Coalition	True	True	True	False
+IT	ITA	2018	Aut (SVP-PATT, UV)	Opposition	87				False	False	False	False
+IT	ITA	2018	FI-BP	Opposition	491				False	False	False	False
+IT	ITA	2018	FdI	Opposition	262	2154.0	exact_normalized	Opposition	True	True	True	False
+IT	ITA	2018	L-SP	Coalition	79				False	False	False	False
+IT	ITA	2018	M5S.2	Coalition	426				False	False	False	False
+IT	ITA	2018	M5S.2	Opposition	18				False	False	False	False
+IT	ITA	2018	PD	Coalition	11	382.0	exact_normalized	Coalition;Opposition	True	False	False	True
+IT	ITA	2018	PD	Opposition	536	382.0	exact_normalized	Coalition;Opposition	True	False	False	True
+IT	ITA	2019	Aut (SVP-PATT, UV)	Coalition	29				False	False	False	False
+IT	ITA	2019	Aut (SVP-PATT, UV)	Opposition	65				False	False	False	False
+IT	ITA	2019	FI-BP	Opposition	675				False	False	False	False
+IT	ITA	2019	FdI	Opposition	295	2154.0	exact_normalized	Opposition	True	True	True	False
+IT	ITA	2019	IV-PSI	Coalition	91				False	False	False	False
+IT	ITA	2019	L-SP-PSd'Az	Coalition	29				False	False	False	False
+IT	ITA	2019	L-SP-PSd'Az	Opposition	23				False	False	False	False
+IT	ITA	2019	M5S.2	Coalition	654				False	False	False	False
+IT	ITA	2019	PD	Coalition	159	382.0	exact_normalized	Coalition;Opposition	True	False	False	True
+IT	ITA	2019	PD	Opposition	638	382.0	exact_normalized	Coalition;Opposition	True	False	False	True
+IT	ITA	2020	Aut (SVP-PATT, UV)	Coalition	102				False	False	False	False
+IT	ITA	2020	FdI	Opposition	308	2154.0	exact_normalized	Opposition	True	True	True	False
+IT	ITA	2020	IV-PSI	Coalition	298				False	False	False	False
+IT	ITA	2020	L-SP-PSd'Az	Opposition	138				False	False	False	False
+IT	ITA	2020	M5S.2	Coalition	624				False	False	False	False
+IT	ITA	2020	PD	Coalition	411	382.0	exact_normalized	Coalition	True	True	True	False
+IT	ITA	2021	Aut (SVP-PATT, UV)	Coalition	87				False	False	False	False
+IT	ITA	2021	FI-BP	Coalition	430				False	False	False	False
+IT	ITA	2021	FdI	Opposition	396	2154.0	exact_normalized	Opposition	True	True	True	False
+IT	ITA	2021	IV-PSI	Coalition	15				False	False	False	False
+IT	ITA	2021	L-SP-PSd'Az	Coalition	134				False	False	False	False
+IT	ITA	2021	L-SP-PSd'Az	Opposition	11				False	False	False	False
+IT	ITA	2021	M5S.2	Coalition	590				False	False	False	False
+IT	ITA	2021	PD	Coalition	347	382.0	exact_normalized	Coalition	True	True	True	False
+IT	ITA	2022	Aut (SVP-PATT, UV)	Coalition	50				False	False	False	False
+IT	ITA	2022	FI-BP	Coalition	234				False	False	False	False
+IT	ITA	2022	FdI	Opposition	228	2154.0	exact_normalized	Coalition;Opposition	True	False	False	True
+IT	ITA	2022	L-SP-PSd'Az	Coalition	74				False	False	False	False
+IT	ITA	2022	M5S.2	Coalition	309				False	False	False	False
+IT	ITA	2022	PD	Coalition	214	382.0	exact_normalized	Coalition;Opposition	True	False	False	True
+LV	LVA	2014	"""Nacionālā apvienība """"Visu Latvijai!""""–""""Tēvzemei un Brīvībai/LNNK"""""""	Coalition	45				False	False	False	False
+LV	LVA	2014	LRA	Opposition	34	2366.0	exact_normalized	Opposition	True	True	True	False
+LV	LVA	2014	SASKAŅA	Opposition	94				False	False	False	False
+LV	LVA	2014	VIENOTĪBA	Coalition	89	1666.0	exact_normalized	Coalition	True	True	True	False
+LV	LVA	2014	ZZS	Coalition	31	466.0	exact_normalized	Coalition;Opposition	True	False	False	True
+LV	LVA	2015	"""Nacionālā apvienība """"Visu Latvijai!""""–""""Tēvzemei un Brīvībai/LNNK"""""""	Coalition	183				False	False	False	False
+LV	LVA	2015	LRA	Opposition	141	2366.0	exact_normalized	Opposition	True	True	True	False
+LV	LVA	2015	SASKAŅA	Opposition	307				False	False	False	False
+LV	LVA	2015	VIENOTĪBA	Coalition	374	1666.0	exact_normalized	Coalition	True	True	True	False
+LV	LVA	2015	ZZS	Coalition	157	466.0	exact_normalized	Coalition	True	True	True	False
+LV	LVA	2016	"""Nacionālā apvienība """"Visu Latvijai!""""–""""Tēvzemei un Brīvībai/LNNK"""""""	Coalition	219				False	False	False	False
+LV	LVA	2016	LRA	Opposition	206	2366.0	exact_normalized	Opposition	True	True	True	False
+LV	LVA	2016	SASKAŅA	Opposition	307				False	False	False	False
+LV	LVA	2016	VIENOTĪBA	Coalition	298	1666.0	exact_normalized	Coalition	True	True	True	False
+LV	LVA	2016	ZZS	Coalition	205	466.0	exact_normalized	Coalition	True	True	True	False
+LV	LVA	2017	"""Nacionālā apvienība """"Visu Latvijai!""""–""""Tēvzemei un Brīvībai/LNNK"""""""	Coalition	187				False	False	False	False
+LV	LVA	2017	LRA	Opposition	171	2366.0	exact_normalized	Opposition	True	True	True	False
+LV	LVA	2017	SASKAŅA	Opposition	394				False	False	False	False
+LV	LVA	2017	VIENOTĪBA	Coalition	305	1666.0	exact_normalized	Coalition	True	True	True	False
+LV	LVA	2017	ZZS	Coalition	305	466.0	exact_normalized	Coalition	True	True	True	False
+LV	LVA	2018	"""Nacionālā apvienība """"Visu Latvijai!""""–""""Tēvzemei un Brīvībai/LNNK"""""""	Coalition	279				False	False	False	False
+LV	LVA	2018	LRA	Opposition	122	2366.0	exact_normalized	Opposition	True	True	True	False
+LV	LVA	2018	SASKAŅA	Opposition	352				False	False	False	False
+LV	LVA	2018	VIENOTĪBA	Coalition	280	1666.0	exact_normalized	Coalition	True	True	True	False
+LV	LVA	2018	ZZS	Coalition	297	466.0	exact_normalized	Coalition	True	True	True	False
+LV	LVA	2019	"""Nacionālā apvienība """"Visu Latvijai!""""–""""Tēvzemei un Brīvībai/LNNK"""""""	Coalition	199				False	False	False	False
+LV	LVA	2019	AP	Coalition	297	2878.0	exact_normalized	Opposition	True	True	False	False
+LV	LVA	2019	JK	Coalition	307				False	False	False	False
+LV	LVA	2019	JV	Coalition	111				False	False	False	False
+LV	LVA	2019	KPV-LV	Coalition	507	2715.0	exact_normalized	Coalition;Opposition	True	False	False	True
+LV	LVA	2019	SASKAŅA	Opposition	618				False	False	False	False
+LV	LVA	2019	ZZS	Opposition	463	466.0	exact_normalized	Coalition;Opposition	True	False	False	True
+LV	LVA	2020	"""Nacionālā apvienība """"Visu Latvijai!""""–""""Tēvzemei un Brīvībai/LNNK"""""""	Coalition	349				False	False	False	False
+LV	LVA	2020	AP	Coalition	502	2878.0	exact_normalized	Opposition	True	True	False	False
+LV	LVA	2020	JK	Coalition	665				False	False	False	False
+LV	LVA	2020	JV	Coalition	122				False	False	False	False
+LV	LVA	2020	KPV-LV	Coalition	689	2715.0	exact_normalized	Coalition	True	True	True	False
+LV	LVA	2020	SASKAŅA	Opposition	1279				False	False	False	False
+LV	LVA	2020	ZZS	Opposition	1291	466.0	exact_normalized	Opposition	True	True	True	False
+LV	LVA	2021	"""Nacionālā apvienība """"Visu Latvijai!""""–""""Tēvzemei un Brīvībai/LNNK"""""""	Coalition	250				False	False	False	False
+LV	LVA	2021	AP	Coalition	297	2878.0	exact_normalized	Opposition	True	True	False	False
+LV	LVA	2021	JK	Coalition	561				False	False	False	False
+LV	LVA	2021	JV	Coalition	117				False	False	False	False
+LV	LVA	2021	KPV-LV	Coalition	439	2715.0	exact_normalized	Coalition	True	True	True	False
+LV	LVA	2021	SASKAŅA	Opposition	735				False	False	False	False
+LV	LVA	2021	ZZS	Opposition	733	466.0	exact_normalized	Opposition	True	True	True	False
+LV	LVA	2022	"""Nacionālā apvienība """"Visu Latvijai!""""–""""Tēvzemei un Brīvībai/LNNK"""""""	Coalition	278				False	False	False	False
+LV	LVA	2022	AP	Coalition	224	2878.0	exact_normalized	Opposition	True	True	False	False
+LV	LVA	2022	JK	Coalition	287				False	False	False	False
+LV	LVA	2022	JV	Coalition	88				False	False	False	False
+LV	LVA	2022	KPV-LV	Coalition	335	2715.0	exact_normalized	Coalition	True	True	True	False
+LV	LVA	2022	SASKAŅA	Opposition	295				False	False	False	False
+LV	LVA	2022	ZZS	Opposition	362	466.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2014	50PLUS	Opposition	11	2109.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2014	CU	Opposition	31	1206.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2014	D66	Opposition	86	345.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2014	GL	Opposition	34	756.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2014	PVV	Opposition	57	1501.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2014	PvdA	Coalition	288	742.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2014	PvdD	Opposition	43	990.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2014	SGP	Opposition	18	1251.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2014	SP	Opposition	95	357.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2014	VVD	Coalition	302	1409.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2015	50PLUS	Opposition	165	2109.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2015	Bontes/Van Klaveren	Opposition	116				False	False	False	False
+NL	NLD	2015	CU	Opposition	647	1206.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2015	D66	Opposition	1537	345.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2015	DENK;GKÖ	Opposition	120				False	False	False	False
+NL	NLD	2015	GL	Opposition	695	756.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2015	Houwers	Opposition	18				False	False	False	False
+NL	NLD	2015	Klein	Opposition	79				False	False	False	False
+NL	NLD	2015	OSF	Opposition	14				False	False	False	False
+NL	NLD	2015	PVV	Opposition	840	1501.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2015	PvdA	Coalition	4107	742.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2015	PvdD	Opposition	251	990.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2015	SGP	Opposition	296	1251.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2015	SP	Opposition	1447	357.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2015	VVD	Coalition	4597	1409.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2016	50PLUS	Opposition	140	2109.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2016	Bontes/Van Klaveren	Opposition	103				False	False	False	False
+NL	NLD	2016	CU	Opposition	663	1206.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2016	D66	Opposition	1675	345.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2016	DENK;GKÖ	Opposition	148				False	False	False	False
+NL	NLD	2016	GL	Opposition	804	756.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2016	Houwers	Opposition	28				False	False	False	False
+NL	NLD	2016	Klein	Opposition	54				False	False	False	False
+NL	NLD	2016	OSF	Opposition	28				False	False	False	False
+NL	NLD	2016	PVV	Opposition	917	1501.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2016	PvdA	Coalition	3824	742.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2016	PvdD	Opposition	204	990.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2016	SGP	Opposition	361	1251.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2016	SP	Opposition	1445	357.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2016	VVD	Coalition	4692	1409.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2017	50PLUS	Opposition	213	2109.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2017	Bontes/Van Klaveren	Opposition	10				False	False	False	False
+NL	NLD	2017	CDA	Coalition	1256	235.0	exact_normalized	Coalition;Opposition	True	False	False	True
+NL	NLD	2017	CU	Coalition	413	1206.0	exact_normalized	Coalition;Opposition	True	False	False	True
+NL	NLD	2017	CU	Opposition	122	1206.0	exact_normalized	Coalition;Opposition	True	False	False	True
+NL	NLD	2017	D66	Coalition	1165	345.0	exact_normalized	Coalition;Opposition	True	False	False	True
+NL	NLD	2017	D66	Opposition	279	345.0	exact_normalized	Coalition;Opposition	True	False	False	True
+NL	NLD	2017	DENK	Opposition	186	2641.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2017	DENK;GKÖ	Opposition	15				False	False	False	False
+NL	NLD	2017	FvD	Opposition	94	2642.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2017	GL	Opposition	832	756.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2017	Klein	Opposition	20				False	False	False	False
+NL	NLD	2017	Monasch;Nieuwe Wegen	Opposition	20				False	False	False	False
+NL	NLD	2017	OSF	Opposition	21				False	False	False	False
+NL	NLD	2017	PVV	Opposition	760	1501.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2017	PvdA	Coalition	625	742.0	exact_normalized	Coalition;Opposition	True	False	False	True
+NL	NLD	2017	PvdD	Opposition	339	990.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2017	SGP	Opposition	251	1251.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2017	SP	Opposition	1099	357.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2017	VVD	Coalition	3267	1409.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2018	50PLUS	Opposition	318	2109.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2018	CDA	Coalition	2899	235.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2018	CU	Coalition	953	1206.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2018	D66	Coalition	3235	345.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2018	DENK	Opposition	266	2641.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2018	FvD	Opposition	164	2642.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2018	GL	Opposition	1248	756.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2018	OSF	Opposition	29				False	False	False	False
+NL	NLD	2018	PVV	Opposition	994	1501.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2018	PvdD	Opposition	419	990.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2018	SGP	Opposition	353	1251.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2018	SP	Opposition	1387	357.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2018	VVD	Coalition	3467	1409.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2019	50PLUS	Opposition	298	2109.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2019	CDA	Coalition	2990	235.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2019	CU	Coalition	1387	1206.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2019	D66	Coalition	3046	345.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2019	DENK	Opposition	244	2641.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2019	FvD	Opposition	235	2642.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2019	GL	Opposition	1285	756.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2019	OSF	Opposition	14				False	False	False	False
+NL	NLD	2019	PVV	Opposition	928	1501.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2019	PvdD	Opposition	491	990.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2019	SGP	Opposition	363	1251.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2019	SP	Opposition	1478	357.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2019	VVD	Coalition	3727	1409.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2019	vKA	Opposition	43				False	False	False	False
+NL	NLD	2020	50PLUS	Opposition	239	2109.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2020	CDA	Coalition	3117	235.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2020	CU	Coalition	1095	1206.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2020	D66	Coalition	2419	345.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2020	DENK	Opposition	279	2641.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2020	FvD	Opposition	387	2642.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2020	GKVK	Opposition	25				False	False	False	False
+NL	NLD	2020	GL	Opposition	1113	756.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2020	Krol	Opposition	36				False	False	False	False
+NL	NLD	2020	PVV	Opposition	1176	1501.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2020	PvdD	Opposition	433	990.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2020	SGP	Opposition	390	1251.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2020	SP	Opposition	1297	357.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2020	VVD	Coalition	3372	1409.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2020	vKA	Opposition	27				False	False	False	False
+NL	NLD	2021	50PLUS	Opposition	75	2109.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2021	CDA	Coalition	669	235.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2021	CU	Coalition	210	1206.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2021	D66	Coalition	512	345.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2021	DENK	Opposition	92	2641.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2021	FvD	Opposition	93	2642.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2021	GL	Opposition	217	756.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2021	Krol	Opposition	17				False	False	False	False
+NL	NLD	2021	OSF	Opposition	22				False	False	False	False
+NL	NLD	2021	PVV	Opposition	323	1501.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2021	PvdD	Opposition	56	990.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2021	SGP	Opposition	119	1251.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2021	SP	Opposition	308	357.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2021	VVD	Coalition	713	1409.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2021	vanPareren	Opposition	14				False	False	False	False
+NL	NLD	2022	50PLUS;Den Haan	Opposition	33				False	False	False	False
+NL	NLD	2022	BBB	Opposition	232	2824.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2022	BIJ1	Opposition	76				False	False	False	False
+NL	NLD	2022	CDA	Coalition	1229	235.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2022	CU	Coalition	771	1206.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2022	D66	Coalition	1610	345.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2022	DENK	Opposition	216	2641.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2022	FvD	Opposition	281	2642.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2022	GL	Opposition	623	756.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2022	JA21	Opposition	109	2823.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2022	Omtzigt	Opposition	229				False	False	False	False
+NL	NLD	2022	PVV	Opposition	712	1501.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2022	PvdA	Opposition	468	742.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2022	PvdD	Opposition	250	990.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2022	SGP	Opposition	229	1251.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2022	SP	Opposition	806	357.0	exact_normalized	Opposition	True	True	True	False
+NL	NLD	2022	VOLT	Opposition	61				False	False	False	False
+NL	NLD	2022	VVD	Coalition	1720	1409.0	exact_normalized	Coalition	True	True	True	False
+NL	NLD	2022	Van Haga	Opposition	141				False	False	False	False
+PL	POL	2015	KO	Opposition	995				False	False	False	False
+PL	POL	2015	KP-PSL	Opposition	141				False	False	False	False
+PL	POL	2015	Konfederacja	Opposition	19				False	False	False	False
+PL	POL	2015	Kukiz15	Opposition	42	2600.0	exact_normalized	Opposition	True	True	True	False
+PL	POL	2015	PiS	Coalition	791	528.0	exact_normalized	Coalition;Opposition	True	False	False	True
+PL	POL	2015	Teraz	Opposition	37				False	False	False	False
+PL	POL	2015	UPR	Opposition	13				False	False	False	False
+PL	POL	2016	KO	Opposition	5345				False	False	False	False
+PL	POL	2016	KP-PSL	Opposition	855				False	False	False	False
+PL	POL	2016	Konfederacja	Opposition	131				False	False	False	False
+PL	POL	2016	Kukiz15	Opposition	368	2600.0	exact_normalized	Opposition	True	True	True	False
+PL	POL	2016	PiS	Coalition	5456	528.0	exact_normalized	Coalition	True	True	True	False
+PL	POL	2016	PrzywrócićPrawo	Opposition	57				False	False	False	False
+PL	POL	2016	Teraz	Opposition	69				False	False	False	False
+PL	POL	2016	UPR	Opposition	120				False	False	False	False
+PL	POL	2017	KO	Opposition	5049				False	False	False	False
+PL	POL	2017	KP-PSL	Opposition	785				False	False	False	False
+PL	POL	2017	Konfederacja	Opposition	116				False	False	False	False
+PL	POL	2017	Kukiz15	Opposition	432	2600.0	exact_normalized	Opposition	True	True	True	False
+PL	POL	2017	PiS	Coalition	4386	528.0	exact_normalized	Coalition	True	True	True	False
+PL	POL	2017	PrzywrócićPrawo	Opposition	71				False	False	False	False
+PL	POL	2017	Teraz	Opposition	64				False	False	False	False
+PL	POL	2017	UPR	Opposition	126				False	False	False	False
+PL	POL	2018	KO	Opposition	4002				False	False	False	False
+PL	POL	2018	KP-PSL	Opposition	573				False	False	False	False
+PL	POL	2018	Konfederacja	Opposition	100				False	False	False	False
+PL	POL	2018	Kukiz15	Opposition	408	2600.0	exact_normalized	Opposition	True	True	True	False
+PL	POL	2018	PiS	Coalition	3582	528.0	exact_normalized	Coalition	True	True	True	False
+PL	POL	2018	PrzywrócićPrawo	Opposition	37				False	False	False	False
+PL	POL	2018	Teraz	Opposition	50				False	False	False	False
+PL	POL	2018	UPR	Opposition	86				False	False	False	False
+PL	POL	2019	KO	Opposition	361				False	False	False	False
+PL	POL	2019	KP-PSL	Opposition	77				False	False	False	False
+PL	POL	2019	Konfederacja	Opposition	47				False	False	False	False
+PL	POL	2019	Lewica	Opposition	147				False	False	False	False
+PL	POL	2019	PiS	Coalition	2433	528.0	exact_normalized	Coalition	True	True	True	False
+PL	POL	2020	KO	Opposition	3671				False	False	False	False
+PL	POL	2020	KP-PSL	Opposition	535				False	False	False	False
+PL	POL	2020	Konfederacja	Opposition	539				False	False	False	False
+PL	POL	2020	Lewica	Opposition	1232				False	False	False	False
+PL	POL	2020	PiS	Coalition	2262	528.0	exact_normalized	Coalition	True	True	True	False
+PL	POL	2021	KO	Opposition	3997				False	False	False	False
+PL	POL	2021	KP-PSL	Opposition	626				False	False	False	False
+PL	POL	2021	Konfederacja	Opposition	473				False	False	False	False
+PL	POL	2021	Lewica	Opposition	1430				False	False	False	False
+PL	POL	2021	PiS	Coalition	3057	528.0	exact_normalized	Coalition	True	True	True	False
+PL	POL	2022	KO	Opposition	2217				False	False	False	False
+PL	POL	2022	KP-PSL	Opposition	310				False	False	False	False
+PL	POL	2022	Konfederacja	Opposition	244				False	False	False	False
+PL	POL	2022	Lewica	Opposition	964				False	False	False	False
+PL	POL	2022	PiS	Coalition	1766	528.0	exact_normalized	Coalition	True	True	True	False
+PT	PRT	2015	CDS-PP	Coalition	48	251.0	exact_normalized	Coalition	True	True	True	False
+PT	PRT	2015	GP-BE	Opposition	650	557.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2015	GP-CDS-PP	Coalition	717	251.0	strip_PT_group_prefix	Coalition	True	True	True	False
+PT	PRT	2015	GP-CDS-PP	Opposition	87	251.0	strip_PT_group_prefix	Coalition	True	True	False	False
+PT	PRT	2015	GP-PAN	Opposition	16	1781.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2015	GP-PCP	Opposition	789	514.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2015	GP-PEV	Opposition	233	1535.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2015	GP-PS	Coalition	161	725.0	strip_PT_group_prefix	Coalition;Opposition	True	False	False	True
+PT	PRT	2015	GP-PS	Opposition	677	725.0	strip_PT_group_prefix	Coalition;Opposition	True	False	False	True
+PT	PRT	2015	GP-PSD	Coalition	1129	1273.0	strip_PT_group_prefix	Coalition;Opposition	True	False	False	True
+PT	PRT	2015	GP-PSD	Opposition	108	1273.0	strip_PT_group_prefix	Coalition;Opposition	True	False	False	True
+PT	PRT	2016	GP-BE	Opposition	704	557.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2016	GP-CDS-PP	Opposition	720	251.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2016	GP-PAN	Opposition	103	1781.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2016	GP-PCP	Opposition	736	514.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2016	GP-PEV	Opposition	306	1535.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2016	GP-PS	Coalition	1439	725.0	strip_PT_group_prefix	Coalition	True	True	True	False
+PT	PRT	2016	GP-PSD	Opposition	1051	1273.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2017	GP-BE	Opposition	737	557.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2017	GP-CDS-PP	Opposition	774	251.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2017	GP-PAN	Opposition	110	1781.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2017	GP-PCP	Opposition	751	514.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2017	GP-PEV	Opposition	283	1535.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2017	GP-PS	Coalition	1461	725.0	strip_PT_group_prefix	Coalition	True	True	True	False
+PT	PRT	2017	GP-PSD	Opposition	1016	1273.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2018	GP-BE	Opposition	786	557.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2018	GP-CDS-PP	Opposition	797	251.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2018	GP-PAN	Opposition	98	1781.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2018	GP-PCP	Opposition	779	514.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2018	GP-PEV	Opposition	257	1535.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2018	GP-PS	Coalition	1505	725.0	strip_PT_group_prefix	Coalition	True	True	True	False
+PT	PRT	2018	GP-PSD	Opposition	1067	1273.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2019	GP-BE	Opposition	683	557.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2019	GP-CDS-PP	Opposition	637	251.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2019	GP-CH	Opposition	22	2789.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2019	GP-IL	Opposition	18	2788.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2019	GP-PAN	Opposition	145	1781.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2019	GP-PCP	Opposition	711	514.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2019	GP-PEV	Opposition	242	1535.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2019	GP-PS	Coalition	1443	725.0	strip_PT_group_prefix	Coalition	True	True	True	False
+PT	PRT	2019	GP-PSD	Opposition	940	1273.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2020	GP-BE	Opposition	735	557.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2020	GP-CDS-PP	Opposition	516	251.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2020	GP-CH	Opposition	231	2789.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2020	GP-IL	Opposition	211	2788.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2020	GP-PAN	Opposition	455	1781.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2020	GP-PCP	Opposition	676	514.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2020	GP-PEV	Opposition	314	1535.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2020	GP-PS	Coalition	1502	725.0	strip_PT_group_prefix	Coalition	True	True	True	False
+PT	PRT	2020	GP-PSD	Opposition	894	1273.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2021	GP-BE	Opposition	544	557.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2021	GP-CDS-PP	Opposition	442	251.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2021	GP-CH	Opposition	180	2789.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2021	GP-IL	Opposition	161	2788.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2021	GP-PAN	Opposition	380	1781.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2021	GP-PCP	Opposition	551	514.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2021	GP-PEV	Opposition	274	1535.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2021	GP-PS	Coalition	1399	725.0	strip_PT_group_prefix	Coalition	True	True	True	False
+PT	PRT	2021	GP-PSD	Opposition	765	1273.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2022	GP-BE	Opposition	460	557.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2022	GP-CDS-PP	Opposition	10	251.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2022	GP-CH	Opposition	586	2789.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2022	GP-IL	Opposition	431	2788.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2022	GP-L	Opposition	209	2374.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2022	GP-PAN	Opposition	234	1781.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2022	GP-PCP	Opposition	466	514.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2022	GP-PEV	Opposition	10	1535.0	strip_PT_group_prefix		True	False	False	False
+PT	PRT	2022	GP-PS	Coalition	1531	725.0	strip_PT_group_prefix	Coalition	True	True	True	False
+PT	PRT	2022	GP-PSD	Opposition	813	1273.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2023	GP-BE	Opposition	686	557.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2023	GP-CH	Opposition	808	2789.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2023	GP-IL	Opposition	719	2788.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2023	GP-L	Opposition	317	2374.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2023	GP-PAN	Opposition	346	1781.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2023	GP-PCP	Opposition	758	514.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2023	GP-PS	Coalition	1982	725.0	strip_PT_group_prefix	Coalition	True	True	True	False
+PT	PRT	2023	GP-PSD	Opposition	1299	1273.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2024	GP-BE	Opposition	30	557.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2024	GP-CH	Opposition	48	2789.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2024	GP-IL	Opposition	40	2788.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2024	GP-L	Opposition	18	2374.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2024	GP-PAN	Opposition	25	1781.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2024	GP-PCP	Opposition	45	514.0	strip_PT_group_prefix	Opposition	True	True	True	False
+PT	PRT	2024	GP-PS	Coalition	138	725.0	strip_PT_group_prefix	Coalition	True	True	True	False
+PT	PRT	2024	GP-PSD	Opposition	84	1273.0	strip_PT_group_prefix	Opposition	True	True	True	False
+RS	SRB	1997	SRS	Opposition	28				False	False	False	False
+RS	SRB	1998	SPO	Opposition	182				False	False	False	False
+RS	SRB	1998	SRS	Opposition	72				False	False	False	False
+RS	SRB	1998	SVM	Opposition	10				False	False	False	False
+RS	SRB	1999	SRS	Opposition	32				False	False	False	False
+RS	SRB	2000	SPO	Opposition	22				False	False	False	False
+RS	SRB	2000	SRS	Opposition	95				False	False	False	False
+RS	SRB	2001	DHSS	Coalition	54				False	False	False	False
+RS	SRB	2001	DOS	Coalition	1296				False	False	False	False
+RS	SRB	2001	SPS	Opposition	1269				False	False	False	False
+RS	SRB	2001	SRS	Opposition	2712				False	False	False	False
+RS	SRB	2001	SSJ	Coalition	194				False	False	False	False
+RS	SRB	2002	DHSS	Coalition	52				False	False	False	False
+RS	SRB	2002	DOS	Coalition	984				False	False	False	False
+RS	SRB	2002	SPS	Opposition	862				False	False	False	False
+RS	SRB	2002	SRS	Opposition	1126				False	False	False	False
+RS	SRB	2002	SSJ	Coalition	212				False	False	False	False
+RS	SRB	2003	DHSS	Coalition	26				False	False	False	False
+RS	SRB	2003	DOS	Coalition	1009				False	False	False	False
+RS	SRB	2003	SPS	Opposition	911				False	False	False	False
+RS	SRB	2003	SRS	Opposition	1470				False	False	False	False
+RS	SRB	2003	SSJ	Coalition	161				False	False	False	False
+RS	SRB	2004	DS	Coalition	774				False	False	False	False
+RS	SRB	2004	DSS	Opposition	296				False	False	False	False
+RS	SRB	2004	G17	Coalition	223				False	False	False	False
+RS	SRB	2004	GSS	Coalition	22				False	False	False	False
+RS	SRB	2004	NS	Coalition	73				False	False	False	False
+RS	SRB	2004	SDPS	Coalition	63				False	False	False	False
+RS	SRB	2004	SLPS	Coalition	22				False	False	False	False
+RS	SRB	2004	SPO	Coalition	83				False	False	False	False
+RS	SRB	2004	SPS	Opposition	443				False	False	False	False
+RS	SRB	2004	SRS	Opposition	2016				False	False	False	False
+RS	SRB	2005	DS	Coalition	540				False	False	False	False
+RS	SRB	2005	DSS	Opposition	285				False	False	False	False
+RS	SRB	2005	G17	Coalition	378				False	False	False	False
+RS	SRB	2005	NS	Coalition	62				False	False	False	False
+RS	SRB	2005	SDPS	Coalition	117				False	False	False	False
+RS	SRB	2005	SPO	Coalition	43				False	False	False	False
+RS	SRB	2005	SPS	Opposition	472				False	False	False	False
+RS	SRB	2005	SRS	Opposition	3471				False	False	False	False
+RS	SRB	2006	DS	Coalition	20				False	False	False	False
+RS	SRB	2006	DSS	Opposition	188				False	False	False	False
+RS	SRB	2006	G17	Coalition	214				False	False	False	False
+RS	SRB	2006	NS	Coalition	18				False	False	False	False
+RS	SRB	2006	SDPS	Coalition	62				False	False	False	False
+RS	SRB	2006	SPO	Coalition	14				False	False	False	False
+RS	SRB	2006	SPS	Opposition	211				False	False	False	False
+RS	SRB	2006	SRS	Opposition	1365				False	False	False	False
+RS	SRB	2007	BDSS	Opposition	27				False	False	False	False
+RS	SRB	2007	DHSS	Opposition	312				False	False	False	False
+RS	SRB	2007	DS	Coalition	495				False	False	False	False
+RS	SRB	2007	DSS	Coalition	275				False	False	False	False
+RS	SRB	2007	G17	Opposition	106				False	False	False	False
+RS	SRB	2007	GSS	Coalition	113				False	False	False	False
+RS	SRB	2007	LDP	Coalition	389				False	False	False	False
+RS	SRB	2007	LSV	Coalition	159				False	False	False	False
+RS	SRB	2007	NS	Coalition	111				False	False	False	False
+RS	SRB	2007	PDD	Opposition	66				False	False	False	False
+RS	SRB	2007	RP	Opposition	92				False	False	False	False
+RS	SRB	2007	SDPS	Coalition	19				False	False	False	False
+RS	SRB	2007	SDU	Coalition	15				False	False	False	False
+RS	SRB	2007	SPS	Opposition	814				False	False	False	False
+RS	SRB	2007	SRS	Opposition	3179				False	False	False	False
+RS	SRB	2007	SVM	Opposition	123				False	False	False	False
+RS	SRB	2007	URS	Opposition	46				False	False	False	False
+RS	SRB	2008	DHSS	Coalition	98				False	False	False	False
+RS	SRB	2008	DS	Coalition	241				False	False	False	False
+RS	SRB	2008	DSS	Coalition	799				False	False	False	False
+RS	SRB	2008	G17	Coalition	54				False	False	False	False
+RS	SRB	2008	LDP	Coalition	545				False	False	False	False
+RS	SRB	2008	LSV	Coalition	20				False	False	False	False
+RS	SRB	2008	NS	Coalition	234				False	False	False	False
+RS	SRB	2008	PUPS	Coalition	34				False	False	False	False
+RS	SRB	2008	SPO	Coalition	34				False	False	False	False
+RS	SRB	2008	SPS	Coalition	108				False	False	False	False
+RS	SRB	2008	SRS	Opposition	2916				False	False	False	False
+RS	SRB	2008	SVM	Coalition	17				False	False	False	False
+RS	SRB	2009	DHSS	Coalition	126				False	False	False	False
+RS	SRB	2009	DS	Coalition	487				False	False	False	False
+RS	SRB	2009	DSS	Coalition	1508				False	False	False	False
+RS	SRB	2009	G17	Coalition	146				False	False	False	False
+RS	SRB	2009	JS	Coalition	16				False	False	False	False
+RS	SRB	2009	LDP	Coalition	621				False	False	False	False
+RS	SRB	2009	LSV	Coalition	35				False	False	False	False
+RS	SRB	2009	NS	Coalition	639				False	False	False	False
+RS	SRB	2009	PUPS	Coalition	119				False	False	False	False
+RS	SRB	2009	SDPS	Coalition	30				False	False	False	False
+RS	SRB	2009	SDU	Coalition	18				False	False	False	False
+RS	SRB	2009	SPO	Coalition	60				False	False	False	False
+RS	SRB	2009	SPS	Coalition	203				False	False	False	False
+RS	SRB	2009	SRS	Opposition	5120				False	False	False	False
+RS	SRB	2009	SVM	Coalition	27				False	False	False	False
+RS	SRB	2010	DS	Coalition	620				False	False	False	False
+RS	SRB	2010	DSS	Coalition	942				False	False	False	False
+RS	SRB	2010	G17	Coalition	192				False	False	False	False
+RS	SRB	2010	JS	Coalition	15				False	False	False	False
+RS	SRB	2010	LDP	Coalition	401				False	False	False	False
+RS	SRB	2010	LSV	Coalition	21				False	False	False	False
+RS	SRB	2010	NS	Coalition	348				False	False	False	False
+RS	SRB	2010	PUPS	Coalition	88				False	False	False	False
+RS	SRB	2010	SDPS	Coalition	13				False	False	False	False
+RS	SRB	2010	SPO	Coalition	40				False	False	False	False
+RS	SRB	2010	SPS	Coalition	189				False	False	False	False
+RS	SRB	2010	SRS	Opposition	2731				False	False	False	False
+RS	SRB	2010	SVM	Coalition	13				False	False	False	False
+RS	SRB	2011	DS	Coalition	510				False	False	False	False
+RS	SRB	2011	DSS	Coalition	779				False	False	False	False
+RS	SRB	2011	G17	Coalition	96				False	False	False	False
+RS	SRB	2011	LDP	Coalition	417				False	False	False	False
+RS	SRB	2011	LSV	Coalition	27				False	False	False	False
+RS	SRB	2011	NS	Coalition	288				False	False	False	False
+RS	SRB	2011	PUPS	Coalition	89				False	False	False	False
+RS	SRB	2011	SDPS	Coalition	25				False	False	False	False
+RS	SRB	2011	SPO	Coalition	125				False	False	False	False
+RS	SRB	2011	SPS	Coalition	147				False	False	False	False
+RS	SRB	2011	SRS	Opposition	3066				False	False	False	False
+RS	SRB	2011	SVM	Coalition	50				False	False	False	False
+RS	SRB	2012	DHSS	Coalition	48				False	False	False	False
+RS	SRB	2012	DS	Coalition	948				False	False	False	False
+RS	SRB	2012	DSS	Coalition	12				False	False	False	False
+RS	SRB	2012	DSS	Opposition	588				False	False	False	False
+RS	SRB	2012	G17	Coalition	394				False	False	False	False
+RS	SRB	2012	JS	Coalition	12				False	False	False	False
+RS	SRB	2012	LDP	Coalition	400				False	False	False	False
+RS	SRB	2012	LSV	Coalition	105				False	False	False	False
+RS	SRB	2012	NS	Coalition	56				False	False	False	False
+RS	SRB	2012	NSS	Coalition	104				False	False	False	False
+RS	SRB	2012	PS	Coalition	11				False	False	False	False
+RS	SRB	2012	PUPS	Coalition	19				False	False	False	False
+RS	SRB	2012	RP	Coalition	39				False	False	False	False
+RS	SRB	2012	SDA	Opposition	11				False	False	False	False
+RS	SRB	2012	SDPS	Coalition	49				False	False	False	False
+RS	SRB	2012	SNS	Coalition	640				False	False	False	False
+RS	SRB	2012	SPO	Coalition	108				False	False	False	False
+RS	SRB	2012	SPS	Coalition	248				False	False	False	False
+RS	SRB	2012	SRS	Opposition	56				False	False	False	False
+RS	SRB	2012	SVM	Opposition	53				False	False	False	False
+RS	SRB	2012	ZS	Coalition	24				False	False	False	False
+RS	SRB	2012	ZZŠ	Coalition	54				False	False	False	False
+RS	SRB	2013	BogS	Coalition	26				False	False	False	False
+RS	SRB	2013	DHSS	Coalition	88				False	False	False	False
+RS	SRB	2013	DS	Coalition	2000				False	False	False	False
+RS	SRB	2013	DSS	Opposition	1181				False	False	False	False
+RS	SRB	2013	G17	Coalition	504				False	False	False	False
+RS	SRB	2013	JS	Coalition	81				False	False	False	False
+RS	SRB	2013	LDP	Coalition	749				False	False	False	False
+RS	SRB	2013	LSV	Coalition	90				False	False	False	False
+RS	SRB	2013	NS	Coalition	189				False	False	False	False
+RS	SRB	2013	NSS	Coalition	246				False	False	False	False
+RS	SRB	2013	PS	Coalition	10				False	False	False	False
+RS	SRB	2013	PSSBK	Coalition	11				False	False	False	False
+RS	SRB	2013	PUPS	Coalition	115				False	False	False	False
+RS	SRB	2013	RP	Coalition	72				False	False	False	False
+RS	SRB	2013	SDA	Opposition	44				False	False	False	False
+RS	SRB	2013	SDPS	Coalition	112				False	False	False	False
+RS	SRB	2013	SDU	Coalition	14				False	False	False	False
+RS	SRB	2013	SNS	Coalition	1280				False	False	False	False
+RS	SRB	2013	SPO	Coalition	131				False	False	False	False
+RS	SRB	2013	SPS	Coalition	482				False	False	False	False
+RS	SRB	2013	SVM	Opposition	59				False	False	False	False
+RS	SRB	2013	ZS	Coalition	34				False	False	False	False
+RS	SRB	2013	ZZŠ	Coalition	60				False	False	False	False
+RS	SRB	2014	DHSS	Coalition	46				False	False	False	False
+RS	SRB	2014	DS	Coalition	1082				False	False	False	False
+RS	SRB	2014	JS	Coalition	55				False	False	False	False
+RS	SRB	2014	LSV	Coalition	97				False	False	False	False
+RS	SRB	2014	NS	Coalition	116				False	False	False	False
+RS	SRB	2014	Nova	Coalition	674				False	False	False	False
+RS	SRB	2014	PDD	Opposition	42				False	False	False	False
+RS	SRB	2014	PS	Coalition	86				False	False	False	False
+RS	SRB	2014	PUPS	Coalition	31				False	False	False	False
+RS	SRB	2014	SDA	Opposition	82				False	False	False	False
+RS	SRB	2014	SDPS	Coalition	109				False	False	False	False
+RS	SRB	2014	SDS	Coalition	438				False	False	False	False
+RS	SRB	2014	SNS	Coalition	2267				False	False	False	False
+RS	SRB	2014	SPO	Coalition	121				False	False	False	False
+RS	SRB	2014	SPS	Coalition	351				False	False	False	False
+RS	SRB	2014	SVM	Opposition	36				False	False	False	False
+RS	SRB	2014	ZS	Coalition	39				False	False	False	False
+RS	SRB	2014	ZZS	Coalition	131				False	False	False	False
+RS	SRB	2015	DHSS	Coalition	82				False	False	False	False
+RS	SRB	2015	DS	Coalition	1485				False	False	False	False
+RS	SRB	2015	JS	Coalition	58				False	False	False	False
+RS	SRB	2015	LSV	Coalition	114				False	False	False	False
+RS	SRB	2015	NS	Coalition	95				False	False	False	False
+RS	SRB	2015	Nova	Coalition	977				False	False	False	False
+RS	SRB	2015	PDD	Opposition	32				False	False	False	False
+RS	SRB	2015	PS	Coalition	96				False	False	False	False
+RS	SRB	2015	PUPS	Coalition	35				False	False	False	False
+RS	SRB	2015	SDA	Opposition	47				False	False	False	False
+RS	SRB	2015	SDPS	Coalition	131				False	False	False	False
+RS	SRB	2015	SDS	Coalition	719				False	False	False	False
+RS	SRB	2015	SNS	Coalition	2847				False	False	False	False
+RS	SRB	2015	SPO	Coalition	77				False	False	False	False
+RS	SRB	2015	SPS	Coalition	570				False	False	False	False
+RS	SRB	2015	SVM	Opposition	39				False	False	False	False
+RS	SRB	2015	USS	Coalition	40				False	False	False	False
+RS	SRB	2015	ZS	Coalition	51				False	False	False	False
+RS	SRB	2015	ZZS	Coalition	334				False	False	False	False
+RS	SRB	2016	DJB	Opposition	395				False	False	False	False
+RS	SRB	2016	DS	Coalition	965				False	False	False	False
+RS	SRB	2016	DSS	Coalition	117				False	False	False	False
+RS	SRB	2016	Dveri	Coalition	456				False	False	False	False
+RS	SRB	2016	JS	Coalition	28				False	False	False	False
+RS	SRB	2016	LDP	Coalition	60				False	False	False	False
+RS	SRB	2016	LSV	Coalition	42				False	False	False	False
+RS	SRB	2016	NS	Coalition	132				False	False	False	False
+RS	SRB	2016	NSS	Coalition	136				False	False	False	False
+RS	SRB	2016	Nova	Coalition	301				False	False	False	False
+RS	SRB	2016	PDD	Opposition	12				False	False	False	False
+RS	SRB	2016	PS	Coalition	62				False	False	False	False
+RS	SRB	2016	PUPS	Coalition	41				False	False	False	False
+RS	SRB	2016	SDA	Opposition	22				False	False	False	False
+RS	SRB	2016	SDPS	Coalition	72				False	False	False	False
+RS	SRB	2016	SDS	Coalition	603				False	False	False	False
+RS	SRB	2016	SNS	Coalition	1823				False	False	False	False
+RS	SRB	2016	SPO	Coalition	24				False	False	False	False
+RS	SRB	2016	SPP	Opposition	16				False	False	False	False
+RS	SRB	2016	SPS	Coalition	331				False	False	False	False
+RS	SRB	2016	SRS	Opposition	498				False	False	False	False
+RS	SRB	2016	SVM	Opposition	18				False	False	False	False
+RS	SRB	2016	ZS	Coalition	23				False	False	False	False
+RS	SRB	2016	ZZS	Coalition	108				False	False	False	False
+RS	SRB	2017	DJB	Opposition	502				False	False	False	False
+RS	SRB	2017	DS	Coalition	633				False	False	False	False
+RS	SRB	2017	DSS	Coalition	125				False	False	False	False
+RS	SRB	2017	Dveri	Coalition	337				False	False	False	False
+RS	SRB	2017	JS	Coalition	23				False	False	False	False
+RS	SRB	2017	LDP	Coalition	24				False	False	False	False
+RS	SRB	2017	LSV	Coalition	24				False	False	False	False
+RS	SRB	2017	NS	Coalition	105				False	False	False	False
+RS	SRB	2017	NSS	Coalition	251				False	False	False	False
+RS	SRB	2017	Nova	Coalition	138				False	False	False	False
+RS	SRB	2017	PS	Coalition	64				False	False	False	False
+RS	SRB	2017	PUPS	Coalition	12				False	False	False	False
+RS	SRB	2017	SDPS	Coalition	47				False	False	False	False
+RS	SRB	2017	SDS	Coalition	264				False	False	False	False
+RS	SRB	2017	SNS	Coalition	1202				False	False	False	False
+RS	SRB	2017	SPP	Opposition	31				False	False	False	False
+RS	SRB	2017	SPS	Coalition	165				False	False	False	False
+RS	SRB	2017	SRS	Opposition	497				False	False	False	False
+RS	SRB	2018	DJB	Opposition	309				False	False	False	False
+RS	SRB	2018	DS	Coalition	539				False	False	False	False
+RS	SRB	2018	DSS	Coalition	160				False	False	False	False
+RS	SRB	2018	Dveri	Coalition	500				False	False	False	False
+RS	SRB	2018	JS	Coalition	52				False	False	False	False
+RS	SRB	2018	LDP	Coalition	12				False	False	False	False
+RS	SRB	2018	LSV	Coalition	22				False	False	False	False
+RS	SRB	2018	NS	Coalition	173				False	False	False	False
+RS	SRB	2018	NSS	Coalition	375				False	False	False	False
+RS	SRB	2018	Nova	Coalition	155				False	False	False	False
+RS	SRB	2018	PS	Coalition	194				False	False	False	False
+RS	SRB	2018	PUPS	Coalition	31				False	False	False	False
+RS	SRB	2018	SDPS	Coalition	122				False	False	False	False
+RS	SRB	2018	SDS	Coalition	107				False	False	False	False
+RS	SRB	2018	SNP	Coalition	63				False	False	False	False
+RS	SRB	2018	SNS	Coalition	4103				False	False	False	False
+RS	SRB	2018	SPO	Coalition	10				False	False	False	False
+RS	SRB	2018	SPP	Opposition	35				False	False	False	False
+RS	SRB	2018	SPS	Coalition	443				False	False	False	False
+RS	SRB	2018	SRS	Opposition	1187				False	False	False	False
+RS	SRB	2018	SVM	Opposition	13				False	False	False	False
+RS	SRB	2019	DJB	Opposition	131				False	False	False	False
+RS	SRB	2019	DSS	Coalition	129				False	False	False	False
+RS	SRB	2019	Dveri	Coalition	125				False	False	False	False
+RS	SRB	2019	JS	Coalition	68				False	False	False	False
+RS	SRB	2019	LSV	Coalition	49				False	False	False	False
+RS	SRB	2019	NSS	Coalition	440				False	False	False	False
+RS	SRB	2019	PS	Coalition	126				False	False	False	False
+RS	SRB	2019	PUPS	Coalition	59				False	False	False	False
+RS	SRB	2019	SDPS	Coalition	127				False	False	False	False
+RS	SRB	2019	SNS	Coalition	2233				False	False	False	False
+RS	SRB	2019	SPP	Opposition	108				False	False	False	False
+RS	SRB	2019	SPS	Coalition	454				False	False	False	False
+RS	SRB	2019	SRS	Opposition	2611				False	False	False	False
+RS	SRB	2019	SVM	Opposition	15				False	False	False	False
+RS	SRB	2020	DJB	Opposition	91				False	False	False	False
+RS	SRB	2020	DS	Coalition	10				False	False	False	False
+RS	SRB	2020	DSS	Coalition	75				False	False	False	False
+RS	SRB	2020	Dveri	Coalition	56				False	False	False	False
+RS	SRB	2020	JS	Coalition	96				False	False	False	False
+RS	SRB	2020	LSV	Coalition	22				False	False	False	False
+RS	SRB	2020	NSS	Coalition	136				False	False	False	False
+RS	SRB	2020	Nova	Coalition	13				False	False	False	False
+RS	SRB	2020	PDD	Opposition	21				False	False	False	False
+RS	SRB	2020	PS	Coalition	52				False	False	False	False
+RS	SRB	2020	PUPS	Coalition	16				False	False	False	False
+RS	SRB	2020	SDA	Opposition	46				False	False	False	False
+RS	SRB	2020	SDPS	Coalition	117				False	False	False	False
+RS	SRB	2020	SDS	Coalition	14				False	False	False	False
+RS	SRB	2020	SNS	Coalition	1181				False	False	False	False
+RS	SRB	2020	SPP	Coalition	58				False	False	False	False
+RS	SRB	2020	SPP	Opposition	55				False	False	False	False
+RS	SRB	2020	SPS	Coalition	275				False	False	False	False
+RS	SRB	2020	SRS	Opposition	759				False	False	False	False
+RS	SRB	2020	SVM	Opposition	35				False	False	False	False
+RS	SRB	2021	JS	Coalition	268				False	False	False	False
+RS	SRB	2021	NSS	Coalition	106				False	False	False	False
+RS	SRB	2021	PDD	Opposition	18				False	False	False	False
+RS	SRB	2021	PS	Coalition	67				False	False	False	False
+RS	SRB	2021	PUPS	Coalition	101				False	False	False	False
+RS	SRB	2021	SDA	Opposition	33				False	False	False	False
+RS	SRB	2021	SDPS	Coalition	292				False	False	False	False
+RS	SRB	2021	SNS	Coalition	2023				False	False	False	False
+RS	SRB	2021	SPP	Coalition	300				False	False	False	False
+RS	SRB	2021	SPS	Coalition	414				False	False	False	False
+RS	SRB	2021	SVM	Opposition	145				False	False	False	False
+RS	SRB	2021	ZS	Coalition	10				False	False	False	False
+RS	SRB	2022	JS	Coalition	15				False	False	False	False
+RS	SRB	2022	SDPS	Coalition	13				False	False	False	False
+RS	SRB	2022	SNS	Coalition	97				False	False	False	False
+RS	SRB	2022	SPP	Coalition	17				False	False	False	False
+RS	SRB	2022	SPS	Coalition	25				False	False	False	False
+SI	SVN	2000	LDS	Coalition	45	1252.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2000	NSi	Opposition	37	1047.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2000	SLS+SKD	Coalition	14				False	False	False	False
+SI	SVN	2000	SNS	Opposition	20	981.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2000	ZLSD	Coalition	13	706.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2001	DeSUS	Coalition	79	1587.0	exact_normalized	Opposition	True	True	False	False
+SI	SVN	2001	LDS	Coalition	1118	1252.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2001	NSi	Opposition	664	1047.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2001	SLS+SKD	Coalition	395				False	False	False	False
+SI	SVN	2001	SMS	Coalition	75	1512.0	exact_normalized	Opposition	True	True	False	False
+SI	SVN	2001	SNS	Opposition	248	981.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2001	ZLSD	Coalition	382	706.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2002	DeSUS	Coalition	121	1587.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2002	LDS	Coalition	915	1252.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2002	NSi	Opposition	625	1047.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2002	SLS	Coalition	405	16.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2002	SLS+SKD	Coalition	125				False	False	False	False
+SI	SVN	2002	SMS	Coalition	128	1512.0	exact_normalized	Opposition	True	True	False	False
+SI	SVN	2002	SNS	Opposition	266	981.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2002	ZLSD	Coalition	378	706.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2003	DeSUS	Coalition	155	1587.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2003	LDS	Coalition	929	1252.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2003	NSi	Opposition	717	1047.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2003	SDS	Opposition	419	179.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2003	SLS	Coalition	455	16.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2003	SMS	Coalition	180	1512.0	exact_normalized	Opposition	True	True	False	False
+SI	SVN	2003	SNS	Opposition	385	981.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2003	ZLSD	Coalition	436	706.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2004	DeSUS	Coalition	151	1587.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2004	LDS	Coalition	1206	1252.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2004	LDS	Opposition	48	1252.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2004	NSi	Coalition	28	1047.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2004	NSi	Opposition	734	1047.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2004	SDS	Coalition	44	179.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2004	SDS	Opposition	986	179.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2004	SLS	Coalition	227	16.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2004	SLS	Opposition	209	16.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2004	SMS	Coalition	100	1512.0	exact_normalized	Opposition	True	True	False	False
+SI	SVN	2004	SNS	Opposition	371	981.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2004	ZLSD	Coalition	533	706.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2005	DeSUS	Coalition	233	1587.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2005	LDS	Opposition	1372	1252.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2005	NSi	Coalition	680	1047.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2005	SD	Opposition	731				False	False	False	False
+SI	SVN	2005	SDS	Coalition	948	179.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2005	SLS	Coalition	359	16.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2005	SNS	Opposition	508	981.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2006	DeSUS	Coalition	372	1587.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2006	LDS	Opposition	1946	1252.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2006	NSi	Coalition	954	1047.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2006	SD	Opposition	1126				False	False	False	False
+SI	SVN	2006	SDS	Coalition	1366	179.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2006	SLS	Coalition	572	16.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2006	SNS	Opposition	760	981.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2007	DeSUS	Coalition	261	1587.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2007	LDS	Opposition	991	1252.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2007	NSi	Coalition	672	1047.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2007	SD	Opposition	1153				False	False	False	False
+SI	SVN	2007	SDS	Coalition	1267	179.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2007	SLS	Coalition	410	16.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2007	SNS	Opposition	710	981.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2008	DeSUS	Coalition	243	1587.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2008	LDS	Coalition	18	1252.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2008	LDS	Opposition	684	1252.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2008	NSi	Coalition	584	1047.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2008	SD	Coalition	73				False	False	False	False
+SI	SVN	2008	SD	Opposition	989				False	False	False	False
+SI	SVN	2008	SDS	Coalition	998	179.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2008	SDS	Opposition	82	179.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2008	SLS	Coalition	339	16.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2008	SLS	Opposition	22	16.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2008	SNS	Opposition	341	981.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2008	Zares	Coalition	24	326.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2009	DeSUS	Coalition	325	1587.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2009	LDS	Coalition	472	1252.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2009	SD	Coalition	1529				False	False	False	False
+SI	SVN	2009	SDS	Opposition	2313	179.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2009	SLS	Opposition	585	16.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2009	SNS	Opposition	632	981.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2009	Zares	Coalition	637	326.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2010	DeSUS	Coalition	297	1587.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2010	LDS	Coalition	483	1252.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2010	SD	Coalition	1677				False	False	False	False
+SI	SVN	2010	SDS	Opposition	2105	179.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2010	SLS	Opposition	657	16.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2010	SNS	Opposition	493	981.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2010	Zares	Coalition	580	326.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2011	DeSUS	Coalition	107	1587.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2011	DeSUS	Opposition	141	1587.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2011	LDS	Coalition	358	1252.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2011	SD	Coalition	1287				False	False	False	False
+SI	SVN	2011	SDS	Opposition	1634	179.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2011	SLS	Opposition	531	16.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2011	SNS	Opposition	404	981.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2011	Zares	Coalition	371	326.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2011	Zares	Opposition	115	326.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2012	DL	Coalition	207	1988.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2012	DLGV	Coalition	39				False	False	False	False
+SI	SVN	2012	DeSUS	Coalition	240	1587.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2012	DeSUS	Opposition	11	1587.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2012	NSi	Coalition	264	1047.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2012	PS	Opposition	1239				False	False	False	False
+SI	SVN	2012	SD	Coalition	41				False	False	False	False
+SI	SVN	2012	SD	Opposition	999				False	False	False	False
+SI	SVN	2012	SDS	Coalition	1076	179.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2012	SDS	Opposition	39	179.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2012	SLS	Coalition	449	16.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2012	SLS	Opposition	16	16.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2013	DL	Coalition	427	1988.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2013	DL	Opposition	48	1988.0	exact_normalized	Coalition	True	True	False	False
+SI	SVN	2013	DeSUS	Coalition	248	1587.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2013	DeSUS	Opposition	19	1587.0	exact_normalized	Coalition	True	True	False	False
+SI	SVN	2013	NSi	Coalition	52	1047.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2013	NSi	Opposition	448	1047.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2013	PS	Coalition	637				False	False	False	False
+SI	SVN	2013	PS	Opposition	212				False	False	False	False
+SI	SVN	2013	SD	Coalition	688				False	False	False	False
+SI	SVN	2013	SD	Opposition	161				False	False	False	False
+SI	SVN	2013	SDS	Coalition	175	179.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2013	SDS	Opposition	1985	179.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2013	SLS	Coalition	43	16.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2013	SLS	Opposition	507	16.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2014	DL	Coalition	270	1988.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2014	DeSUS	Coalition	294	1587.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2014	NSi	Opposition	400	1047.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2014	PS	Coalition	342				False	False	False	False
+SI	SVN	2014	SD	Coalition	589				False	False	False	False
+SI	SVN	2014	SDS	Opposition	2020	179.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2014	SLS	Opposition	289	16.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2014	SMC	Coalition	261	2333.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2014	ZL	Opposition	126				False	False	False	False
+SI	SVN	2014	ZaAB	Opposition	69	2337.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2015	DeSUS	Coalition	600	1587.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2015	NSi	Opposition	654	1047.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2015	SD	Coalition	588				False	False	False	False
+SI	SVN	2015	SDS	Opposition	1847	179.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2015	SMC	Coalition	1126	2333.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2015	ZL	Opposition	795				False	False	False	False
+SI	SVN	2015	ZaAB	Opposition	187	2337.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2016	DeSUS	Coalition	528	1587.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2016	NSi	Opposition	711	1047.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2016	SD	Coalition	483				False	False	False	False
+SI	SVN	2016	SDS	Opposition	1716	179.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2016	SMC	Coalition	1149	2333.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2016	ZL	Opposition	769				False	False	False	False
+SI	SVN	2017	DeSUS	Coalition	499	1587.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2017	Levica	Opposition	374	2670.0	exact_normalized		True	False	False	False
+SI	SVN	2017	NSi	Opposition	722	1047.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2017	SD	Coalition	451				False	False	False	False
+SI	SVN	2017	SDS	Opposition	1363	179.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2017	SMC	Coalition	1132	2333.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2017	ZL	Opposition	366				False	False	False	False
+SI	SVN	2018	DeSUS	Coalition	284	1587.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2018	LMŠ	Coalition	138	2668.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2018	Levica	Opposition	403	2670.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2018	NSi	Opposition	429	1047.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2018	SAB	Coalition	82				False	False	False	False
+SI	SVN	2018	SD	Coalition	284				False	False	False	False
+SI	SVN	2018	SDS	Opposition	810	179.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2018	SMC	Coalition	556	2333.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2018	SNS	Opposition	68	981.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2019	DeSUS	Coalition	263	1587.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2019	LMŠ	Coalition	326	2668.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2019	Levica	Opposition	661	2670.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2019	NSi	Opposition	395	1047.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2019	SAB	Coalition	361				False	False	False	False
+SI	SVN	2019	SD	Coalition	396				False	False	False	False
+SI	SVN	2019	SDS	Opposition	1061	179.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2019	SMC	Coalition	405	2333.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2019	SNS	Opposition	253	981.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2020	DeSUS	Coalition	209	1587.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2020	LMŠ	Coalition	48	2668.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2020	LMŠ	Opposition	729	2668.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2020	Levica	Opposition	955	2670.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2020	NSi	Coalition	281	1047.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2020	NSi	Opposition	52	1047.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2020	SAB	Coalition	41				False	False	False	False
+SI	SVN	2020	SAB	Opposition	400				False	False	False	False
+SI	SVN	2020	SD	Coalition	47				False	False	False	False
+SI	SVN	2020	SD	Opposition	591				False	False	False	False
+SI	SVN	2020	SDS	Coalition	458	179.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2020	SDS	Opposition	95	179.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2020	SMC	Coalition	390	2333.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2020	SNS	Opposition	190	981.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2021	DeSUS	Coalition	265	1587.0	exact_normalized	Opposition	True	True	False	False
+SI	SVN	2021	Konkretno	Coalition	35				False	False	False	False
+SI	SVN	2021	LMŠ	Opposition	896	2668.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2021	Levica	Opposition	1118	2670.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2021	NSi	Coalition	468	1047.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2021	SAB	Opposition	608				False	False	False	False
+SI	SVN	2021	SD	Opposition	860				False	False	False	False
+SI	SVN	2021	SDS	Coalition	942	179.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2021	SMC	Coalition	315	2333.0	exact_normalized	Coalition	True	True	True	False
+SI	SVN	2021	SNS	Opposition	231	981.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2022	DeSUS	Coalition	68	1587.0	exact_normalized	Opposition	True	True	False	False
+SI	SVN	2022	Konkretno	Coalition	71				False	False	False	False
+SI	SVN	2022	LMŠ	Opposition	200	2668.0	exact_normalized	Opposition	True	True	True	False
+SI	SVN	2022	Levica	Opposition	240	2670.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2022	NSi	Coalition	146	1047.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2022	SAB	Opposition	148				False	False	False	False
+SI	SVN	2022	SD	Opposition	167				False	False	False	False
+SI	SVN	2022	SDS	Coalition	200	179.0	exact_normalized	Coalition;Opposition	True	False	False	True
+SI	SVN	2022	SNS	Opposition	76	981.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2011	AKP	Coalition	981	901.0	exact_normalized	Coalition	True	True	True	False
+TR	TUR	2011	BDP	Opposition	70				False	False	False	False
+TR	TUR	2011	CHP	Opposition	682				False	False	False	False
+TR	TUR	2011	HDP	Opposition	186	2572.0	exact_normalized		True	False	False	False
+TR	TUR	2011	MHP	Opposition	470	408.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2012	AKP	Coalition	1987	901.0	exact_normalized	Coalition	True	True	True	False
+TR	TUR	2012	BDP	Opposition	165				False	False	False	False
+TR	TUR	2012	BDP;DBP	Opposition	48				False	False	False	False
+TR	TUR	2012	CHP	Opposition	2765				False	False	False	False
+TR	TUR	2012	HDP	Opposition	523	2572.0	exact_normalized		True	False	False	False
+TR	TUR	2012	MHP	Opposition	1515	408.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2013	AKP	Coalition	1930	901.0	exact_normalized	Coalition	True	True	True	False
+TR	TUR	2013	BDP	Opposition	54				False	False	False	False
+TR	TUR	2013	BDP;DBP	Opposition	21				False	False	False	False
+TR	TUR	2013	CHP	Opposition	2761				False	False	False	False
+TR	TUR	2013	HDP	Opposition	602	2572.0	exact_normalized		True	False	False	False
+TR	TUR	2013	MHP	Opposition	1579	408.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2014	AKP	Coalition	1723	901.0	exact_normalized	Coalition	True	True	True	False
+TR	TUR	2014	BDP	Opposition	37				False	False	False	False
+TR	TUR	2014	CHP	Opposition	2710				False	False	False	False
+TR	TUR	2014	HDP	Opposition	781	2572.0	exact_normalized		True	False	False	False
+TR	TUR	2014	MHP	Opposition	1704	408.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2015	AKP	Coalition	913	901.0	exact_normalized	Coalition	True	True	True	False
+TR	TUR	2015	CHP	Opposition	1517				False	False	False	False
+TR	TUR	2015	HDP	Opposition	753	2572.0	exact_normalized	Coalition;Opposition	True	False	False	True
+TR	TUR	2015	MHP	Opposition	974	408.0	exact_normalized	Coalition;Opposition	True	False	False	True
+TR	TUR	2016	AKP	Coalition	2916	901.0	exact_normalized	Coalition	True	True	True	False
+TR	TUR	2016	CHP	Opposition	4246				False	False	False	False
+TR	TUR	2016	HDP	Opposition	2574	2572.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2016	MHP	Opposition	1817	408.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2017	AKP	Coalition	2118	901.0	exact_normalized	Coalition	True	True	True	False
+TR	TUR	2017	CHP	Opposition	3508				False	False	False	False
+TR	TUR	2017	HDP	Opposition	1711	2572.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2017	MHP	Opposition	1097	408.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2018	AKP	Coalition	2071	901.0	exact_normalized	Coalition	True	True	True	False
+TR	TUR	2018	BBP	Opposition	20	240.0	exact_normalized		True	False	False	False
+TR	TUR	2018	CHP	Opposition	3506				False	False	False	False
+TR	TUR	2018	HDP	Opposition	1680	2572.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2018	IYI	Opposition	653	2702.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2018	MHP	Opposition	136	408.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2018	Saadet	Opposition	37				False	False	False	False
+TR	TUR	2018	TIP	Opposition	21	2896.0	exact_normalized		True	False	False	False
+TR	TUR	2019	AKP	Coalition	2018	901.0	exact_normalized	Coalition	True	True	True	False
+TR	TUR	2019	BBP	Opposition	31	240.0	exact_normalized		True	False	False	False
+TR	TUR	2019	CHP	Opposition	3297				False	False	False	False
+TR	TUR	2019	DP	Opposition	12				False	False	False	False
+TR	TUR	2019	HDP	Opposition	1511	2572.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2019	IYI	Opposition	1547	2702.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2019	Saadet	Opposition	29				False	False	False	False
+TR	TUR	2019	TIP	Opposition	69	2896.0	exact_normalized		True	False	False	False
+TR	TUR	2020	AKP	Coalition	2377	901.0	exact_normalized	Coalition	True	True	True	False
+TR	TUR	2020	BBP	Opposition	25	240.0	exact_normalized		True	False	False	False
+TR	TUR	2020	CHP	Opposition	3910				False	False	False	False
+TR	TUR	2020	DP	Opposition	13				False	False	False	False
+TR	TUR	2020	HDP	Opposition	2332	2572.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2020	IYI	Opposition	1641	2702.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2020	Saadet	Opposition	14				False	False	False	False
+TR	TUR	2020	TIP	Opposition	53	2896.0	exact_normalized		True	False	False	False
+TR	TUR	2021	AKP	Coalition	1800	901.0	exact_normalized	Coalition	True	True	True	False
+TR	TUR	2021	CHP	Opposition	3134				False	False	False	False
+TR	TUR	2021	HDP	Opposition	1982	2572.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2021	IYI	Opposition	1472	2702.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2021	Saadet	Opposition	19				False	False	False	False
+TR	TUR	2021	TIP	Opposition	10	2896.0	exact_normalized		True	False	False	False
+TR	TUR	2022	AKP	Coalition	1468	901.0	exact_normalized	Coalition	True	True	True	False
+TR	TUR	2022	CHP	Opposition	3065				False	False	False	False
+TR	TUR	2022	HDP	Opposition	1788	2572.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2022	IYI	Opposition	1554	2702.0	exact_normalized	Opposition	True	True	True	False
+TR	TUR	2022	Saadet	Opposition	29				False	False	False	False
+TR	TUR	2022	TIP	Opposition	19	2896.0	exact_normalized		True	False	False	False
+UA	UKR	2002	frAU	Coalition	10				False	False	False	False
+UA	UKR	2002	frBYuT	Opposition	177				False	False	False	False
+UA	UKR	2002	frCPU	Opposition	306				False	False	False	False
+UA	UKR	2002	frNDP	Coalition	59				False	False	False	False
+UA	UKR	2002	frNU02	Opposition	681				False	False	False	False
+UA	UKR	2002	frPPPU-TU	Coalition	87				False	False	False	False
+UA	UKR	2002	frRegU	Coalition	25				False	False	False	False
+UA	UKR	2002	frSDPU(o)	Coalition	46				False	False	False	False
+UA	UKR	2002	frSPU	Opposition	239				False	False	False	False
+UA	UKR	2002	grDemI	Coalition	48				False	False	False	False
+UA	UKR	2002	grEuChoice	Coalition	25				False	False	False	False
+UA	UKR	2002	grNarodovladdia	Coalition	32				False	False	False	False
+UA	UKR	2003	frBYuT	Opposition	634				False	False	False	False
+UA	UKR	2003	frCPU	Opposition	1196				False	False	False	False
+UA	UKR	2003	frNDP	Coalition	163				False	False	False	False
+UA	UKR	2003	frNU02	Opposition	2273				False	False	False	False
+UA	UKR	2003	frPPPU-TU	Coalition	239				False	False	False	False
+UA	UKR	2003	frRegU	Coalition	146				False	False	False	False
+UA	UKR	2003	frSDPU(o)	Coalition	237				False	False	False	False
+UA	UKR	2003	frSPU	Opposition	761				False	False	False	False
+UA	UKR	2003	grDemI	Coalition	97				False	False	False	False
+UA	UKR	2003	grEuChoice	Coalition	67				False	False	False	False
+UA	UKR	2003	grEuChoice;grDemU	Coalition	13				False	False	False	False
+UA	UKR	2003	grNarodovladdia	Coalition	135				False	False	False	False
+UA	UKR	2003	grNarodovladdia;grCentre	Coalition	14				False	False	False	False
+UA	UKR	2003	grP'sChoice	Coalition	51				False	False	False	False
+UA	UKR	2004	frBYuT	Opposition	647				False	False	False	False
+UA	UKR	2004	frCPU	Opposition	1387				False	False	False	False
+UA	UKR	2004	frNDP	Coalition	48				False	False	False	False
+UA	UKR	2004	frNU02	Opposition	2781				False	False	False	False
+UA	UKR	2004	frPPPU-TU	Coalition	49				False	False	False	False
+UA	UKR	2004	frRegU	Coalition	193				False	False	False	False
+UA	UKR	2004	frRegU;grDemU	Coalition	12				False	False	False	False
+UA	UKR	2004	frSDPU(o)	Coalition	209				False	False	False	False
+UA	UKR	2004	frSPU	Opposition	879				False	False	False	False
+UA	UKR	2004	grDemI	Coalition	42				False	False	False	False
+UA	UKR	2004	grNarodovladdia	Coalition	48				False	False	False	False
+UA	UKR	2004	grP'sChoice	Coalition	28				False	False	False	False
+UA	UKR	2005	frBYuT	Coalition	207				False	False	False	False
+UA	UKR	2005	frCPU	Opposition	1182				False	False	False	False
+UA	UKR	2005	frEdUp	Coalition	88				False	False	False	False
+UA	UKR	2005	frNAPU;frNP05	Coalition	15				False	False	False	False
+UA	UKR	2005	frNDP-TU	Coalition	12				False	False	False	False
+UA	UKR	2005	frNP05	Coalition	243				False	False	False	False
+UA	UKR	2005	frNSNU05	Coalition	352				False	False	False	False
+UA	UKR	2005	frNU02	Coalition	795				False	False	False	False
+UA	UKR	2005	frNU02;frNSNU05	Coalition	10				False	False	False	False
+UA	UKR	2005	frPPPU	Coalition	42				False	False	False	False
+UA	UKR	2005	frPRP	Coalition	67				False	False	False	False
+UA	UKR	2005	frRUKh	Coalition	85				False	False	False	False
+UA	UKR	2005	frRegU	Coalition	415				False	False	False	False
+UA	UKR	2005	frSDPU(o)	Coalition	159				False	False	False	False
+UA	UKR	2005	frSDPU(o)	Opposition	90				False	False	False	False
+UA	UKR	2005	frSPU	Coalition	472				False	False	False	False
+UA	UKR	2005	frUNP	Coalition	176				False	False	False	False
+UA	UKR	2005	frVperedU	Coalition	38				False	False	False	False
+UA	UKR	2005	grDemI	Coalition	14				False	False	False	False
+UA	UKR	2005	grDemU	Coalition	103				False	False	False	False
+UA	UKR	2005	grVoliaN05	Coalition	29				False	False	False	False
+UA	UKR	2006	frBYuT	Coalition	30				False	False	False	False
+UA	UKR	2006	frBYuT	Opposition	753				False	False	False	False
+UA	UKR	2006	frCPU	Coalition	296				False	False	False	False
+UA	UKR	2006	frCPU	Opposition	318				False	False	False	False
+UA	UKR	2006	frNP05	Coalition	125				False	False	False	False
+UA	UKR	2006	frNSNU05	Coalition	245				False	False	False	False
+UA	UKR	2006	frNU06	Coalition	790				False	False	False	False
+UA	UKR	2006	frNU06	Opposition	127				False	False	False	False
+UA	UKR	2006	frPPPU	Coalition	64				False	False	False	False
+UA	UKR	2006	frPR	Coalition	774				False	False	False	False
+UA	UKR	2006	frPR	Opposition	15				False	False	False	False
+UA	UKR	2006	frPRP	Coalition	52				False	False	False	False
+UA	UKR	2006	frRUKh	Coalition	53				False	False	False	False
+UA	UKR	2006	frRegU	Coalition	105				False	False	False	False
+UA	UKR	2006	frSDPU(o)	Opposition	53				False	False	False	False
+UA	UKR	2006	frSPU	Coalition	474				False	False	False	False
+UA	UKR	2006	frUNP	Coalition	105				False	False	False	False
+UA	UKR	2007	frBYuT	Coalition	67				False	False	False	False
+UA	UKR	2007	frBYuT	Opposition	359				False	False	False	False
+UA	UKR	2007	frCPU	Coalition	449				False	False	False	False
+UA	UKR	2007	frCPU	Opposition	37				False	False	False	False
+UA	UKR	2007	frNU06	Coalition	391				False	False	False	False
+UA	UKR	2007	frNUNS	Coalition	75				False	False	False	False
+UA	UKR	2007	frPR	Coalition	1065				False	False	False	False
+UA	UKR	2007	frPR	Opposition	44				False	False	False	False
+UA	UKR	2007	frSPU	Coalition	666				False	False	False	False
+UA	UKR	2008	frBYuT	Coalition	629				False	False	False	False
+UA	UKR	2008	frCPU	Opposition	354				False	False	False	False
+UA	UKR	2008	frNUNS	Coalition	747				False	False	False	False
+UA	UKR	2008	frPR	Opposition	698				False	False	False	False
+UA	UKR	2009	frBYuT	Coalition	1567				False	False	False	False
+UA	UKR	2009	frCPU	Opposition	592				False	False	False	False
+UA	UKR	2009	frNUNS	Coalition	1688				False	False	False	False
+UA	UKR	2009	frPR	Opposition	1152				False	False	False	False
+UA	UKR	2010	frBYuT	Coalition	346				False	False	False	False
+UA	UKR	2010	frBYuT	Opposition	1394				False	False	False	False
+UA	UKR	2010	frCPU	Coalition	417				False	False	False	False
+UA	UKR	2010	frCPU	Opposition	125				False	False	False	False
+UA	UKR	2010	frNUNS	Coalition	415				False	False	False	False
+UA	UKR	2010	frNUNS	Opposition	2474				False	False	False	False
+UA	UKR	2010	frPR	Coalition	956				False	False	False	False
+UA	UKR	2010	frPR	Opposition	248				False	False	False	False
+UA	UKR	2011	frBYuT	Opposition	1349				False	False	False	False
+UA	UKR	2011	frCPU	Coalition	527				False	False	False	False
+UA	UKR	2011	frNUNS	Opposition	2103				False	False	False	False
+UA	UKR	2011	frPR	Coalition	1398				False	False	False	False
+UA	UKR	2012	frBYuT	Opposition	1240				False	False	False	False
+UA	UKR	2012	frBatkivshchyna	Opposition	33				False	False	False	False
+UA	UKR	2012	frCPU	Coalition	345				False	False	False	False
+UA	UKR	2012	frNUNS	Opposition	1233				False	False	False	False
+UA	UKR	2012	frPR	Coalition	997				False	False	False	False
+UA	UKR	2012	frSvoboda	Opposition	20				False	False	False	False
+UA	UKR	2012	frUDAR	Opposition	23				False	False	False	False
+UA	UKR	2013	frBatkivshchyna	Opposition	877				False	False	False	False
+UA	UKR	2013	frCPU	Coalition	367				False	False	False	False
+UA	UKR	2013	frPR	Coalition	845				False	False	False	False
+UA	UKR	2013	frSvoboda	Opposition	598				False	False	False	False
+UA	UKR	2013	frUDAR	Opposition	556				False	False	False	False
+UA	UKR	2014	frBPP	Coalition	88				False	False	False	False
+UA	UKR	2014	frBatkivshchyna	Coalition	773				False	False	False	False
+UA	UKR	2014	frBatkivshchyna	Opposition	109				False	False	False	False
+UA	UKR	2014	frCPU	Coalition	19				False	False	False	False
+UA	UKR	2014	frCPU	Opposition	119				False	False	False	False
+UA	UKR	2014	frLiashko	Coalition	64				False	False	False	False
+UA	UKR	2014	frNF	Coalition	70				False	False	False	False
+UA	UKR	2014	frOpobloc	Opposition	37				False	False	False	False
+UA	UKR	2014	frPR	Coalition	45				False	False	False	False
+UA	UKR	2014	frSamopomich	Coalition	29				False	False	False	False
+UA	UKR	2014	frSvoboda	Coalition	463				False	False	False	False
+UA	UKR	2014	frSvoboda	Opposition	58				False	False	False	False
+UA	UKR	2014	frUDAR	Coalition	383				False	False	False	False
+UA	UKR	2014	frUDAR	Opposition	57				False	False	False	False
+UA	UKR	2014	grER	Coalition	227				False	False	False	False
+UA	UKR	2014	grER	Opposition	19				False	False	False	False
+UA	UKR	2014	grSEU	Coalition	231				False	False	False	False
+UA	UKR	2015	frBPP	Coalition	1659				False	False	False	False
+UA	UKR	2015	frBatkivshchyna	Coalition	682				False	False	False	False
+UA	UKR	2015	frLiashko	Coalition	490				False	False	False	False
+UA	UKR	2015	frLiashko	Opposition	252				False	False	False	False
+UA	UKR	2015	frNF	Coalition	805				False	False	False	False
+UA	UKR	2015	frOpobloc	Opposition	312				False	False	False	False
+UA	UKR	2015	frSamopomich	Coalition	494				False	False	False	False
+UA	UKR	2015	grER	Opposition	18				False	False	False	False
+UA	UKR	2015	grPRevival15	Coalition	57				False	False	False	False
+UA	UKR	2015	grVoliaN	Coalition	86				False	False	False	False
+UA	UKR	2016	frBPP	Coalition	1489				False	False	False	False
+UA	UKR	2016	frBatkivshchyna	Coalition	75				False	False	False	False
+UA	UKR	2016	frBatkivshchyna	Opposition	543				False	False	False	False
+UA	UKR	2016	frLiashko	Opposition	576				False	False	False	False
+UA	UKR	2016	frNF	Coalition	786				False	False	False	False
+UA	UKR	2016	frOpobloc	Opposition	387				False	False	False	False
+UA	UKR	2016	frSamopomich	Coalition	61				False	False	False	False
+UA	UKR	2016	frSamopomich	Opposition	417				False	False	False	False
+UA	UKR	2016	grPRevival15	Coalition	121				False	False	False	False
+UA	UKR	2016	grVoliaN	Coalition	141				False	False	False	False
+UA	UKR	2017	frBPP	Coalition	1384				False	False	False	False
+UA	UKR	2017	frBatkivshchyna	Opposition	1387				False	False	False	False
+UA	UKR	2017	frLiashko	Opposition	635				False	False	False	False
+UA	UKR	2017	frNF	Coalition	585				False	False	False	False
+UA	UKR	2017	frOpobloc	Opposition	454				False	False	False	False
+UA	UKR	2017	frSamopomich	Opposition	978				False	False	False	False
+UA	UKR	2017	grPRevival15	Coalition	120				False	False	False	False
+UA	UKR	2017	grVoliaN	Coalition	110				False	False	False	False
+UA	UKR	2018	frBPP	Coalition	1735				False	False	False	False
+UA	UKR	2018	frBatkivshchyna	Opposition	762				False	False	False	False
+UA	UKR	2018	frLiashko	Opposition	708				False	False	False	False
+UA	UKR	2018	frNF	Coalition	716				False	False	False	False
+UA	UKR	2018	frOpobloc	Opposition	499				False	False	False	False
+UA	UKR	2018	frSamopomich	Opposition	861				False	False	False	False
+UA	UKR	2018	grPRevival15	Coalition	191				False	False	False	False
+UA	UKR	2018	grVoliaN	Coalition	114				False	False	False	False
+UA	UKR	2019	frBPP	Coalition	445				False	False	False	False
+UA	UKR	2019	frBatkivshchyna	Opposition	697				False	False	False	False
+UA	UKR	2019	frES	Opposition	576				False	False	False	False
+UA	UKR	2019	frHolos	Opposition	247				False	False	False	False
+UA	UKR	2019	frLiashko	Opposition	297				False	False	False	False
+UA	UKR	2019	frNF	Coalition	667				False	False	False	False
+UA	UKR	2019	frOPZZh	Opposition	320				False	False	False	False
+UA	UKR	2019	frOpobloc	Opposition	811				False	False	False	False
+UA	UKR	2019	frSN	Coalition	817				False	False	False	False
+UA	UKR	2019	frSamopomich	Opposition	315				False	False	False	False
+UA	UKR	2019	grDovira	Coalition	25				False	False	False	False
+UA	UKR	2019	grPRevival15	Coalition	131				False	False	False	False
+UA	UKR	2019	grVoliaN	Coalition	27				False	False	False	False
+UA	UKR	2020	frBatkivshchyna	Opposition	981				False	False	False	False
+UA	UKR	2020	frES	Opposition	716				False	False	False	False
+UA	UKR	2020	frHolos	Opposition	472				False	False	False	False
+UA	UKR	2020	frOPZZh	Opposition	1268				False	False	False	False
+UA	UKR	2020	frSN	Coalition	922				False	False	False	False
+UA	UKR	2020	grDovira	Coalition	337				False	False	False	False
+UA	UKR	2020	grPZM	Coalition	167				False	False	False	False
+UA	UKR	2021	frBatkivshchyna	Opposition	1683				False	False	False	False
+UA	UKR	2021	frES	Opposition	1007				False	False	False	False
+UA	UKR	2021	frHolos	Opposition	662				False	False	False	False
+UA	UKR	2021	frOPZZh	Opposition	1541				False	False	False	False
+UA	UKR	2021	frSN	Coalition	1322				False	False	False	False
+UA	UKR	2021	grDovira	Coalition	465				False	False	False	False
+UA	UKR	2021	grPZM	Coalition	409				False	False	False	False
+UA	UKR	2022	frBatkivshchyna	Coalition	149				False	False	False	False
+UA	UKR	2022	frBatkivshchyna	Opposition	137				False	False	False	False
+UA	UKR	2022	frES	Coalition	171				False	False	False	False
+UA	UKR	2022	frES	Opposition	173				False	False	False	False
+UA	UKR	2022	frHolos	Coalition	61				False	False	False	False
+UA	UKR	2022	frHolos	Opposition	106				False	False	False	False
+UA	UKR	2022	frOPZZh	Opposition	85				False	False	False	False
+UA	UKR	2022	frSN	Coalition	436				False	False	False	False
+UA	UKR	2022	grDovira	Coalition	92				False	False	False	False
+UA	UKR	2022	grPZM	Coalition	59				False	False	False	False
+UA	UKR	2023	frBatkivshchyna	Opposition	504				False	False	False	False
+UA	UKR	2023	frES	Opposition	993				False	False	False	False
+UA	UKR	2023	frSN	Coalition	601				False	False	False	False
+UA	UKR	2023	grDovira	Coalition	82				False	False	False	False
+UA	UKR	2023	grPZM	Coalition	51				False	False	False	False
+UA	UKR	2023	grPZZhM	Coalition	103				False	False	False	False
+UA	UKR	2023	grVU	Coalition	66				False	False	False	False
