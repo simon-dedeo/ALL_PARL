@@ -56,6 +56,7 @@ nice -n 10 python code/build_speaker_party_classification.py
 PYTHONPATH=code python code/synthesize_speaker_identity.py
 PYTHONPATH=code python code/synthesize_speaker_identity_robust.py
 python code/write_speaker_identity_tables.py
+python code/build_speaker_identity_coverage.py
 python code/plot_speaker_identity.py
 ```
 

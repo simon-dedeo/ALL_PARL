@@ -12,6 +12,7 @@ similarity, not listening, agreement, persuasion, policy adoption, or welfare.
 | 25 corpora were computed; Croatia was excluded before synthesis; 24 systems remain. | `results/speaker_identity/VALIDATION.json`; `data/derived/speaker_identity/MANIFEST.json` | PASS |
 | The primary population contains 1,643,387 selected non-chair speeches; 1,242,150 have exact power labels (524,553 Coalition; 717,597 Opposition). | Sum of `population.n_selected` and `power_counts` in the 24 primary `results/speaker_identity/*_w36_h50.json` manifests; claim-linked macros from `code/write_speaker_identity_tables.py` | PASS |
 | The British target is the House of Commons. | `results/speaker_identity/GB_w36_h50.json`; fail-closed Commons override in `code/validate_speaker_identity.py` | PASS |
+| All 24 analyzed systems use ParlaMint 5.0; eight separately acquired, parsed alternatives for overlapping parliaments are disclosed but do not enter the estimates. | `corpus_coverage.tsv`; `CORPUS_COVERAGE_MANIFEST.json`; `PROVENANCE.md` | PASS |
 | Exact comparable ParlGov labels agree for 99.5% of speech outside Croatia; 47% of labeled national speech is comparable. | Speech-weighted recomputation from `parlgov_party_status_audit.tsv`, excluding HR; database and hashes in `PARLGOV_AUDIT.json` | PASS |
 | Croatia's power field is historically invalid for government/opposition inference. | HR rows in `parlgov_party_status_audit.tsv`; 49.94% agreement among comparable HR speech and dated HDZ checks | EXCLUDED |
 
@@ -77,3 +78,9 @@ similarity, not listening, agreement, persuasion, policy adoption, or welfare.
   uncertainty, and absence of policy outcomes are disclosed.
 - The appendix declares generative-AI assistance and human responsibility for
   design, verification, and interpretation.
+- Bibliography names with diacritics are encoded directly in UTF-8. The compiled
+  PDF audit requires Bäck, Müller, Döring, König, and Çöltekin and rejects the
+  formerly printed quote-mark corruptions.
+- The appendix coverage timeline distinguishes the 24 ParlaMint corpora used in
+  estimation from eight separately acquired alternatives. Its endpoints are
+  access ranges, not claims of uninterrupted observation.

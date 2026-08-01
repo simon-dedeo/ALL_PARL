@@ -43,15 +43,15 @@ def main() -> None:
     abstract = re.sub(r"\\(?:emph|textbf)\{([^{}]*)\}", r"\1", abstract)
     abstract = abstract.replace(r"\%", "%").replace("--", "-")
     abstract = re.sub(r"\\[A-Za-z]+", " ", abstract).replace("{", " ").replace("}", " ")
-    abstract_words = re.findall(r"\b[A-Za-z0-9]+(?:[’'-][A-Za-z0-9]+)*\b", abstract)
+    word_pattern = r"\b[^\W_]+(?:[’'-][^\W_]+)*\b"
+    abstract_words = re.findall(word_pattern, abstract, flags=re.UNICODE)
     reference_pages = [i + 1 for i, text in enumerate(pages) if re.search(r"\bReferences\b", text)]
     if not reference_pages:
         raise ValueError("compiled PDF has no References heading")
     first_reference_page = min(reference_pages)
     main_pages = first_reference_page - 1
     main_text = "\n".join(pages[:main_pages])
-    main_words = re.findall(
-        r"\b[A-Za-z0-9]+(?:[’'-][A-Za-z0-9]+)*\b", main_text)
+    main_words = re.findall(word_pattern, main_text, flags=re.UNICODE)
     reported_word_count_match = re.search(
         r"main text ([\d,]+) words", source, flags=re.I)
     reported_word_count = (
@@ -60,6 +60,8 @@ def main() -> None:
     )
     forbidden = [token for token in ("TODO", "PLACEHOLDER", "Claude", "??") if token in joined]
     source_forbidden = [token for token in ("TODO", "PLACEHOLDER", "Claude") if token in TEX.read_text()]
+    required_unicode_names = ["Bäck", "Müller", "Döring", "König", "Çöltekin"]
+    corrupted_names = ['B"ack', 'M"uller', 'D"oring', 'K"onig', 'Ç"oltekin']
     log_path = ROOT / "output/speaker_identity/speaker_identity.log"
     log_problems: list[str] = []
     if log_path.is_file():
@@ -71,6 +73,10 @@ def main() -> None:
         "front_page_word_count_matches_audit": reported_word_count == len(main_words),
         "no_forbidden_pdf_tokens": not forbidden,
         "no_forbidden_source_tokens": not source_forbidden,
+        "bibliography_diacritics_render_as_unicode": (
+            all(name in joined for name in required_unicode_names)
+            and not any(name in joined for name in corrupted_names)
+        ),
         "no_latex_errors_or_overfull_boxes": not log_problems,
     }
     if not all(checks.values()):
@@ -85,14 +91,17 @@ def main() -> None:
         ROOT / "output/speaker_identity/figures/figure1_system_forest.pdf",
         ROOT / "output/speaker_identity/figures/figure2_switchers_time.pdf",
         ROOT / "output/speaker_identity/figures/appendix_democracy_diagnostics.pdf",
+        ROOT / "output/speaker_identity/figures/appendix_corpus_coverage.pdf",
         ROOT / "data/derived/speaker_identity/MANIFEST.json",
+        ROOT / "data/derived/speaker_identity/corpus_coverage.tsv",
+        ROOT / "data/derived/speaker_identity/CORPUS_COVERAGE_MANIFEST.json",
         ROOT / "data/derived/speaker_identity/SPEAKER_PARTY_CLASSIFICATION_MANIFEST.json",
         ROOT / "data/derived/speaker_identity/ROBUSTNESS_MANIFEST.json",
         ROOT / "results/speaker_identity/VALIDATION.json",
         ROOT / "notes/SPEAKER_IDENTITY_CLAIM_AUDIT.md",
     ]
     output = {
-        "schema": "allparl-speaker-identity-paper-audit-v2",
+        "schema": "allparl-speaker-identity-paper-audit-v3",
         "checks": checks,
         "abstract_words": len(abstract_words),
         "main_text_words_including_front_matter_and_display_text": len(main_words),

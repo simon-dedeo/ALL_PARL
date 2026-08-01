@@ -1,22 +1,23 @@
 {
-  "schema": "allparl-speaker-identity-paper-audit-v2",
+  "schema": "allparl-speaker-identity-paper-audit-v3",
   "checks": {
     "abstract_at_most_150_words": true,
     "main_text_under_11000_words": true,
     "front_page_word_count_matches_audit": true,
     "no_forbidden_pdf_tokens": true,
     "no_forbidden_source_tokens": true,
+    "bibliography_diacritics_render_as_unicode": true,
     "no_latex_errors_or_overfull_boxes": true
   },
   "abstract_words": 150,
-  "main_text_words_including_front_matter_and_display_text": 4122,
-  "front_page_reported_word_count": 4122,
-  "pdf_pages": 17,
+  "main_text_words_including_front_matter_and_display_text": 4121,
+  "front_page_reported_word_count": 4121,
+  "pdf_pages": 19,
   "main_text_pages": 10,
   "references_begin_page": 11,
   "inputs": {
-    "output/speaker_identity/speaker_identity.tex": "f2ec1b34614793275f78b1c93aa186328bf1e36955d88f8b8a46eaed7140c02b",
-    "output/speaker_identity/speaker_identity.bib": "02a6f91a5e574207e23b9b8ee687ac97e6b5bc9e12b2bc33d54e2d9784a48417",
+    "output/speaker_identity/speaker_identity.tex": "85f8d989718eb6c94821c11cf9453ee4e597e401cc20ba1a32fb693db6b8d0ef",
+    "output/speaker_identity/speaker_identity.bib": "29659f0bdffc64cf89121cdb17355ab3c53af3f788d761edce1ef2cbc91817b1",
     "output/speaker_identity/tables/results_macros.tex": "a511d4e3b4a2cf4e2bdef98c5fd67ca7b0a583bc3774d4af05bbfe7c3ac3744f",
     "output/speaker_identity/tables/main_results.tex": "f3f5725d28a432ad1c16bb368d6b866e1e64e22244fe99104115a2187e884769",
     "output/speaker_identity/tables/role_switch_results.tex": "e7709df45eb8f2906b758ae1c258ece1b90f1a5fedcf264788389a34c52f17fe",
@@ -24,13 +25,16 @@
     "output/speaker_identity/figures/figure1_system_forest.pdf": "72e36d989b8dde5ea61565e70540c0fa9792c6c700c812aeaaab1b5eb78e87fb",
     "output/speaker_identity/figures/figure2_switchers_time.pdf": "ca1e975cbfb51cb7edbf1fac4d5458260a6e15e786001497a7f118dd54bcbb73",
     "output/speaker_identity/figures/appendix_democracy_diagnostics.pdf": "f7ff71e291079ba27537d7086041f912455695b1427e6a2abf67e06bce482686",
+    "output/speaker_identity/figures/appendix_corpus_coverage.pdf": "bea5af50b4d191a2be7bdef155ef4f94d44365e5a9cc4823ff7c68991d683b1f",
     "data/derived/speaker_identity/MANIFEST.json": "f3b1d37c75668db2157c4e82e84805bb241c4e60bb7c33b389aa8b2e5a56fc35",
+    "data/derived/speaker_identity/corpus_coverage.tsv": "09a36754a2b1bcabf2d4d146823dc082bce90f13a19adcd8364920f03cc78d63",
+    "data/derived/speaker_identity/CORPUS_COVERAGE_MANIFEST.json": "f5e756343351c8d60cbc6ac8c9e18b61c8c613eaf0ee9626631a05e019495a60",
     "data/derived/speaker_identity/SPEAKER_PARTY_CLASSIFICATION_MANIFEST.json": "09c2b7ac7817046fb7bf60f8c5c0620b69fc5d3c03f96ef3fae0b4e1ce3a6ee2",
     "data/derived/speaker_identity/ROBUSTNESS_MANIFEST.json": "985fc2bdc392dd239b3facad2344cce3919b292220ae3a8683f502dd74529ffa",
     "results/speaker_identity/VALIDATION.json": "555d9a4a4d9d71364470ca33f7a99ef98924f7030aa41f32e3799048692da9b2",
-    "notes/SPEAKER_IDENTITY_CLAIM_AUDIT.md": "fb1da6e58c7382d7dbdc5fa9d90d4cc07bd107c1ba8f4f6b45c96e7ceede3a9f"
+    "notes/SPEAKER_IDENTITY_CLAIM_AUDIT.md": "d6105d66c3c410071883cd9f304ec48fdf5ba8df0d53369bd543bacfd68b91c4"
   },
-  "pdf_sha256": "66c6aabd1972ff93393d7aaae38d0e3ae1e223cd995673961ff98818ca8410cb",
-  "audit_script_sha256": "258f3cfe76f8f8cddc7ada13e805b78445b7028ef9b4bd4f5919ff3af52b369c",
+  "pdf_sha256": "9c310afa18304ecb537f7aaf5fd5e8c65f5148b0a2bf7bbf64f0c7ec014078a1",
+  "audit_script_sha256": "c7deb2efcb95436e976562bbce17a5844ef9de264aa832f3e04927a6bbc53fe2",
   "status": "PASS"
 }
