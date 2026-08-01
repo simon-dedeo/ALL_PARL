@@ -1,5 +1,11 @@
 # ALL_PARL — Results (v3, 2026-08-01, post-review)
 
+> **Superseded by the corrected audit.** This file preserves the earlier post-review
+> narrative for provenance, but its reported era values and inference should not be
+> cited as current results. The chair-matched permutation analysis and research plan
+> are in [the final audit report](../output/pdf/ALL_PARL_research_plan_results.pdf),
+> with pilot outputs in `results/robust/`.
+
 **This supersedes all earlier versions and every `notes/findings_*.md`.** It is
 rewritten after an external code review (see `notes/REVIEW_RESPONSE.md`) that
 identified six real defects, all confirmed. Two previously headline findings are

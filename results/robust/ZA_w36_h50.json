@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-08-01T13:57:45.133214+00:00",
+  "args": {
+    "cc": "ZA",
+    "minlen": 50,
+    "w": 36,
+    "nperm": 100,
+    "nboot": 100,
+    "blocklen": 720,
+    "seed": 20260801,
+    "outdir": "/tmp/allparl_robust"
+  },
+  "dataset": {
+    "main": "ZANA_",
+    "n_raw": 121305,
+    "n_keep": 43223,
+    "chair_share": 0.02343659625662263
+  }
+}

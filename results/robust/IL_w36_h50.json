@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-08-01T14:02:52.234346+00:00",
+  "args": {
+    "cc": "IL",
+    "minlen": 50,
+    "w": 36,
+    "nperm": 100,
+    "nboot": 100,
+    "blocklen": 720,
+    "seed": 20260801,
+    "outdir": "/tmp/allparl_robust"
+  },
+  "dataset": {
+    "main": "IL_",
+    "n_raw": 1402724,
+    "n_keep": 311014,
+    "chair_share": 0.0833499456616101
+  }
+}

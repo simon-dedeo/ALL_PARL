@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-08-01T13:59:00.068494+00:00",
+  "args": {
+    "cc": "TR",
+    "minlen": 50,
+    "w": 36,
+    "nperm": 100,
+    "nboot": 100,
+    "blocklen": 720,
+    "seed": 20260801,
+    "outdir": "/tmp/allparl_robust"
+  },
+  "dataset": {
+    "main": "tbmmsitspepar",
+    "n_raw": 346509,
+    "n_keep": 115776,
+    "chair_share": 0.17361974847982312
+  }
+}

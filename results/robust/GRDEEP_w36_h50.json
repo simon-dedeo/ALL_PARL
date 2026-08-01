@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-08-01T13:59:34.929502+00:00",
+  "args": {
+    "cc": "GRDEEP",
+    "minlen": 50,
+    "w": 36,
+    "nperm": 100,
+    "nboot": 100,
+    "blocklen": 720,
+    "seed": 20260801,
+    "outdir": "/tmp/allparl_robust"
+  },
+  "dataset": {
+    "main": "GRD_",
+    "n_raw": 777509,
+    "n_keep": 279477,
+    "chair_share": 0.14595834362040525
+  }
+}
