@@ -26,6 +26,10 @@ def main():
     for cc in args.codes:
         cdir = os.path.join(os.path.abspath(os.path.expanduser(args.base)), "corpora", cc)
         path = os.path.join(cdir, "analysis_metadata.tsv.gz")
+        if not os.path.exists(path):
+            path = os.path.join(cdir, "speeches.tsv.gz")
+        if not os.path.exists(path):
+            raise FileNotFoundError(f"no metadata source for {cc}: {path}")
         roles, statuses, parties = Counter(), Counter(), Counter()
         rows = speaker_rows = party_rows = status_rows = 0
         speaker_ids = set()
@@ -46,6 +50,7 @@ def main():
                     speaker_ids.add(speaker)
         records.append({
             "cc": cc, "rows": rows,
+            "metadata_source": os.path.relpath(path, os.path.abspath(os.path.expanduser(args.base))),
             "speaker_id_coverage": speaker_rows / max(1, rows),
             "unique_speaker_ids": len(speaker_ids),
             "party_coverage": party_rows / max(1, rows),

@@ -30,6 +30,8 @@ __pycache__/
 # Small frozen analytical outputs that accompany the paper.
 !/results/comparative_cognition/
 !/results/comparative_cognition/**
+!/results/speaker_identity/
+!/results/speaker_identity/**
 !/results/derived/
 !/results/derived/**
 !/results/production_v3/
