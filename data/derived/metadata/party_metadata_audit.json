@@ -1,0 +1,1165 @@
+{
+  "created_utc": "2026-08-01T15:34:38.297809+00:00",
+  "records": [
+    {
+      "cc": "GRDEEP",
+      "rows": 1280918,
+      "speaker_id_coverage": 0.0,
+      "unique_speaker_ids": 0,
+      "party_coverage": 0.9999008523574499,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Regular",
+          818283
+        ],
+        [
+          "Chairperson",
+          462635
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          1280918
+        ]
+      ],
+      "top_parties": [
+        [
+          "νεα δημοκρατια",
+          410593
+        ],
+        [
+          "πανελληνιο σοσιαλιστικο κινημα",
+          380270
+        ],
+        [
+          "συνασπισμος ριζοσπαστικης αριστερας",
+          144380
+        ],
+        [
+          "κομμουνιστικο κομμα ελλαδας",
+          89084
+        ],
+        [
+          "βουλη",
+          46595
+        ],
+        [
+          "συνασπισμος της αριστερας των κινηματων και της οικολογιας",
+          33090
+        ],
+        [
+          "δημοκρατικη συμπαραταξη (πανελληνιο σοσιαλιστικο κινημα - δημοκρατικη αριστερα)",
+          27023
+        ],
+        [
+          "λαικος ορθοδοξος συναγερμος",
+          24875
+        ],
+        [
+          "ανεξαρτητοι ελληνες - πανος καμμενος",
+          19288
+        ],
+        [
+          "εξωκοινοβουλευτικός",
+          16538
+        ],
+        [
+          "το ποταμι",
+          16536
+        ],
+        [
+          "λαικος συνδεσμος - χρυση αυγη",
+          15463
+        ],
+        [
+          "ενωση κεντρωων",
+          12247
+        ],
+        [
+          "ανεξαρτητοι ελληνες εθνικη πατριωτικη δημοκρατικη συμμαχια",
+          11001
+        ],
+        [
+          "δημοκρατικο κοινωνικο κινημα",
+          6056
+        ],
+        [
+          "κινημα αλλαγης",
+          5304
+        ],
+        [
+          "ανεξαρτητοι (εκτος κομματος)",
+          4938
+        ],
+        [
+          "ελληνικη λυση - κυριακος βελοπουλος",
+          4847
+        ],
+        [
+          "δημοκρατικη αριστερα",
+          4490
+        ],
+        [
+          "πολιτικη ανοιξη",
+          3623
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "TR",
+      "rows": 681052,
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 1338,
+      "party_coverage": 0.9982409566376723,
+      "status_coverage": 0.9659556098506429,
+      "roles": [
+        [
+          "Regular",
+          486197
+        ],
+        [
+          "Chairperson",
+          194642
+        ],
+        [
+          "Guest",
+          213
+        ]
+      ],
+      "party_status": [
+        [
+          "Opposition",
+          371821
+        ],
+        [
+          "Coalition",
+          286045
+        ],
+        [
+          "-",
+          23186
+        ]
+      ],
+      "top_parties": [
+        [
+          "AKP",
+          286045
+        ],
+        [
+          "CHP",
+          201425
+        ],
+        [
+          "HDP",
+          94447
+        ],
+        [
+          "MHP",
+          78278
+        ],
+        [
+          "IYI",
+          15246
+        ],
+        [
+          "BDP",
+          2201
+        ],
+        [
+          "-",
+          1198
+        ],
+        [
+          "TIP",
+          693
+        ],
+        [
+          "Saadet",
+          413
+        ],
+        [
+          "EMEP",
+          276
+        ],
+        [
+          "BBP",
+          199
+        ],
+        [
+          "BDP;DBP",
+          189
+        ],
+        [
+          "DBP",
+          113
+        ],
+        [
+          "Memleket",
+          107
+        ],
+        [
+          "DP",
+          76
+        ],
+        [
+          "ANAP",
+          69
+        ],
+        [
+          "DEVA",
+          68
+        ],
+        [
+          "Zafer",
+          5
+        ],
+        [
+          "DYP",
+          3
+        ],
+        [
+          "eParti",
+          1
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "TR50",
+      "rows": 414258,
+      "speaker_id_coverage": 0.5446388482539867,
+      "unique_speaker_ids": 6555,
+      "party_coverage": 0.5441222619720077,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Regular",
+          414258
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          414258
+        ]
+      ],
+      "top_parties": [
+        [
+          "-",
+          188851
+        ],
+        [
+          "CHP",
+          68990
+        ],
+        [
+          "AKP",
+          39352
+        ],
+        [
+          "MHP",
+          17773
+        ],
+        [
+          "ANAP",
+          13683
+        ],
+        [
+          "HDP",
+          12972
+        ],
+        [
+          "DYP",
+          11394
+        ],
+        [
+          "RP",
+          9618
+        ],
+        [
+          "AP",
+          8995
+        ],
+        [
+          "IYI",
+          6855
+        ],
+        [
+          "DP",
+          6636
+        ],
+        [
+          "SHP",
+          5276
+        ],
+        [
+          "DSP",
+          4217
+        ],
+        [
+          "BAG",
+          3972
+        ],
+        [
+          "FP",
+          3636
+        ],
+        [
+          "HP_83",
+          2821
+        ],
+        [
+          "BAGIMSIZ",
+          1723
+        ],
+        [
+          "MDP",
+          1316
+        ],
+        [
+          "HP",
+          990
+        ],
+        [
+          "MSP",
+          895
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "ZA",
+      "rows": 152834,
+      "speaker_id_coverage": 0.0,
+      "unique_speaker_ids": 0,
+      "party_coverage": 0.0,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Regular",
+          128029
+        ],
+        [
+          "Chairperson",
+          24805
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          152834
+        ]
+      ],
+      "top_parties": [
+        [
+          "-",
+          152834
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "IL",
+      "rows": 2478342,
+      "speaker_id_coverage": 0.9610772040339872,
+      "unique_speaker_ids": 637,
+      "party_coverage": 0.912000038735574,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Regular",
+          1680807
+        ],
+        [
+          "Chairperson",
+          797535
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          2478342
+        ]
+      ],
+      "top_parties": [
+        [
+          "הליכוד",
+          522109
+        ],
+        [
+          "מפלגת העבודה הישראלית",
+          221743
+        ],
+        [
+          "-",
+          218094
+        ],
+        [
+          "התאחדות הספרדים שומרי תורה - תנועת ש\"ס",
+          201586
+        ],
+        [
+          "מרצ",
+          125115
+        ],
+        [
+          "קדימה",
+          94110
+        ],
+        [
+          "יהדות התורה",
+          88530
+        ],
+        [
+          "ליכוד-גשר-צומת",
+          79028
+        ],
+        [
+          "יש עתיד",
+          72231
+        ],
+        [
+          "המחנה הציוני",
+          63460
+        ],
+        [
+          "עבודה-מימד",
+          55224
+        ],
+        [
+          "ישראל ביתנו",
+          51373
+        ],
+        [
+          "מפלגה דתית לאומית",
+          45679
+        ],
+        [
+          "חזית דמוקרטית לשלום ושוויון",
+          41545
+        ],
+        [
+          "ישראל אחת (2)",
+          37874
+        ],
+        [
+          "רשימה ערבית מאוחדת",
+          37691
+        ],
+        [
+          "הרשימה המשותפת (חד\"ש, רע\"מ, בל\"ד, תע\"ל)",
+          33952
+        ],
+        [
+          "שינוי - התנועה החילונית",
+          30674
+        ],
+        [
+          "איחוד לאומי",
+          26077
+        ],
+        [
+          "כחול לבן",
+          23143
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "HK",
+      "rows": 812954,
+      "speaker_id_coverage": 0.0,
+      "unique_speaker_ids": 0,
+      "party_coverage": 0.0,
+      "status_coverage": 0.0,
+      "roles": [
+        [
+          "Regular",
+          468295
+        ],
+        [
+          "Chairperson",
+          344659
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          812954
+        ]
+      ],
+      "top_parties": [
+        [
+          "-",
+          812954
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "PL",
+      "rows": 228326,
+      "speaker_id_coverage": 1.0,
+      "unique_speaker_ids": 1209,
+      "party_coverage": 0.81366116867987,
+      "status_coverage": 0.7707444618659285,
+      "roles": [
+        [
+          "Regular",
+          107876
+        ],
+        [
+          "Chairperson",
+          105883
+        ],
+        [
+          "Guest",
+          14567
+        ]
+      ],
+      "party_status": [
+        [
+          "Opposition",
+          97918
+        ],
+        [
+          "Coalition",
+          78063
+        ],
+        [
+          "-",
+          52345
+        ]
+      ],
+      "top_parties": [
+        [
+          "PiS",
+          78350
+        ],
+        [
+          "KO",
+          69043
+        ],
+        [
+          "-",
+          42546
+        ],
+        [
+          "Lewica",
+          12638
+        ],
+        [
+          "KP-PSL",
+          12474
+        ],
+        [
+          "Kukiz15",
+          9613
+        ],
+        [
+          "Konfederacja",
+          2384
+        ],
+        [
+          "Teraz",
+          502
+        ],
+        [
+          "UPR",
+          485
+        ],
+        [
+          "PrzywrócićPrawo",
+          291
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "UA",
+      "rows": 429437,
+      "speaker_id_coverage": 0.9999534273944723,
+      "unique_speaker_ids": 2526,
+      "party_coverage": 0.9162205399162159,
+      "status_coverage": 0.44761862624785476,
+      "roles": [
+        [
+          "Regular",
+          213321
+        ],
+        [
+          "Chairperson",
+          207736
+        ],
+        [
+          "Guest",
+          8380
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          237213
+        ],
+        [
+          "Coalition",
+          100050
+        ],
+        [
+          "Opposition",
+          92174
+        ]
+      ],
+      "top_parties": [
+        [
+          "-",
+          35978
+        ],
+        [
+          "frPR",
+          26220
+        ],
+        [
+          "NF",
+          25483
+        ],
+        [
+          "CPU",
+          25182
+        ],
+        [
+          "frCPU",
+          23766
+        ],
+        [
+          "bZaEdU",
+          22766
+        ],
+        [
+          "BPP",
+          21540
+        ],
+        [
+          "frNUNS",
+          20346
+        ],
+        [
+          "frBYuT",
+          19727
+        ],
+        [
+          "SN",
+          19027
+        ],
+        [
+          "frNP10",
+          16661
+        ],
+        [
+          "frBPP",
+          15355
+        ],
+        [
+          "bLytvyn",
+          14667
+        ],
+        [
+          "frBatkivshchyna",
+          13858
+        ],
+        [
+          "frSPU",
+          12151
+        ],
+        [
+          "frNU02",
+          11245
+        ],
+        [
+          "Samopomich",
+          8738
+        ],
+        [
+          "frSN",
+          8563
+        ],
+        [
+          "frNF",
+          7980
+        ],
+        [
+          "PR",
+          7714
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "HU",
+      "rows": 116346,
+      "speaker_id_coverage": 0.9998195038935589,
+      "unique_speaker_ids": 452,
+      "party_coverage": 0.932872638509274,
+      "status_coverage": 0.892028948137452,
+      "roles": [
+        [
+          "Chairperson",
+          58620
+        ],
+        [
+          "Regular",
+          50975
+        ],
+        [
+          "Guest",
+          6751
+        ]
+      ],
+      "party_status": [
+        [
+          "Coalition",
+          63015
+        ],
+        [
+          "Opposition",
+          40769
+        ],
+        [
+          "-",
+          12562
+        ]
+      ],
+      "top_parties": [
+        [
+          "Fidesz-frakció",
+          43217
+        ],
+        [
+          "KNDP-frakció",
+          20355
+        ],
+        [
+          "JOBBIK-frakció",
+          15260
+        ],
+        [
+          "MSZP-frakció",
+          15140
+        ],
+        [
+          "-",
+          7810
+        ],
+        [
+          "LMP-frakció",
+          5192
+        ],
+        [
+          "DK-frakció",
+          2882
+        ],
+        [
+          "Fidesz",
+          1855
+        ],
+        [
+          "Párbeszéd-frakció",
+          1337
+        ],
+        [
+          "Mi Hazánk-frakció",
+          990
+        ],
+        [
+          "KDNP",
+          830
+        ],
+        [
+          "DK",
+          372
+        ],
+        [
+          "Momentum-frakció",
+          307
+        ],
+        [
+          "MNOÖ",
+          162
+        ],
+        [
+          "Mi Hazánk",
+          125
+        ],
+        [
+          "MSZP",
+          116
+        ],
+        [
+          "JOBBIK",
+          93
+        ],
+        [
+          "EGYÜTT",
+          83
+        ],
+        [
+          "MLP",
+          79
+        ],
+        [
+          "LMP",
+          61
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "RS",
+      "rows": 316069,
+      "speaker_id_coverage": 0.9994526511616134,
+      "unique_speaker_ids": 1492,
+      "party_coverage": 0.9548136641049897,
+      "status_coverage": 0.9398928714932498,
+      "roles": [
+        [
+          "Chairperson",
+          159913
+        ],
+        [
+          "Regular",
+          156156
+        ]
+      ],
+      "party_status": [
+        [
+          "Coalition",
+          231950
+        ],
+        [
+          "Opposition",
+          65121
+        ],
+        [
+          "-",
+          18998
+        ]
+      ],
+      "top_parties": [
+        [
+          "SNS",
+          76108
+        ],
+        [
+          "SRS",
+          42950
+        ],
+        [
+          "SPS",
+          38683
+        ],
+        [
+          "DS",
+          33253
+        ],
+        [
+          "DOS",
+          20821
+        ],
+        [
+          "G17",
+          20748
+        ],
+        [
+          "-",
+          14282
+        ],
+        [
+          "SDPS",
+          10528
+        ],
+        [
+          "DSS",
+          9485
+        ],
+        [
+          "PUPS",
+          7310
+        ],
+        [
+          "SPO",
+          5385
+        ],
+        [
+          "LDP",
+          4243
+        ],
+        [
+          "Nova",
+          3475
+        ],
+        [
+          "NS",
+          3036
+        ],
+        [
+          "SDS",
+          2990
+        ],
+        [
+          "NSS",
+          2351
+        ],
+        [
+          "Dveri",
+          2251
+        ],
+        [
+          "DJB",
+          1983
+        ],
+        [
+          "SVM",
+          1836
+        ],
+        [
+          "JS",
+          1643
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "HR",
+      "rows": 504338,
+      "speaker_id_coverage": 0.9857218769951898,
+      "unique_speaker_ids": 1032,
+      "party_coverage": 0.9326919645158604,
+      "status_coverage": 0.8500231987278373,
+      "roles": [
+        [
+          "Regular",
+          257753
+        ],
+        [
+          "Chairperson",
+          246585
+        ]
+      ],
+      "party_status": [
+        [
+          "Coalition",
+          277802
+        ],
+        [
+          "Opposition",
+          150897
+        ],
+        [
+          "-",
+          75639
+        ]
+      ],
+      "top_parties": [
+        [
+          "HDZ",
+          232922
+        ],
+        [
+          "SDP",
+          100067
+        ],
+        [
+          "nezavisni",
+          41205
+        ],
+        [
+          "-",
+          33946
+        ],
+        [
+          "MOST",
+          19589
+        ],
+        [
+          "HNS",
+          17866
+        ],
+        [
+          "HSS",
+          10621
+        ],
+        [
+          "HDSSB",
+          9136
+        ],
+        [
+          "IDS",
+          3932
+        ],
+        [
+          "Živi zid",
+          3725
+        ],
+        [
+          "GLAS",
+          3413
+        ],
+        [
+          "HSP",
+          2525
+        ],
+        [
+          "SDSS",
+          2470
+        ],
+        [
+          "HSLS",
+          2298
+        ],
+        [
+          "HSU",
+          2268
+        ],
+        [
+          "ZK",
+          2190
+        ],
+        [
+          "DP",
+          2126
+        ],
+        [
+          "PH",
+          1660
+        ],
+        [
+          "ORaH",
+          1515
+        ],
+        [
+          "Hrvatski laburisti",
+          1375
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    },
+    {
+      "cc": "GB",
+      "rows": 670912,
+      "speaker_id_coverage": 0.9955344367070496,
+      "unique_speaker_ids": 1951,
+      "party_coverage": 0.9919557259372317,
+      "status_coverage": 0.26826021892588,
+      "roles": [
+        [
+          "Regular",
+          654567
+        ],
+        [
+          "Chairperson",
+          16345
+        ]
+      ],
+      "party_status": [
+        [
+          "-",
+          490933
+        ],
+        [
+          "Opposition",
+          162760
+        ],
+        [
+          "Coalition",
+          17219
+        ]
+      ],
+      "top_parties": [
+        [
+          "CON",
+          388715
+        ],
+        [
+          "LAB",
+          161215
+        ],
+        [
+          "LD",
+          36955
+        ],
+        [
+          "SNP",
+          31888
+        ],
+        [
+          "CB",
+          19767
+        ],
+        [
+          "DUP",
+          7970
+        ],
+        [
+          "-",
+          3138
+        ],
+        [
+          "GP",
+          2834
+        ],
+        [
+          "PC",
+          2739
+        ],
+        [
+          "I",
+          2607
+        ],
+        [
+          "BI",
+          2378
+        ],
+        [
+          "NA",
+          2259
+        ],
+        [
+          "I;CON",
+          1766
+        ],
+        [
+          "LAB;NA",
+          1178
+        ],
+        [
+          "SDLP",
+          968
+        ],
+        [
+          "UUP",
+          774
+        ],
+        [
+          "UKIP",
+          490
+        ],
+        [
+          "A",
+          271
+        ],
+        [
+          "NA;CB",
+          268
+        ],
+        [
+          "SNP;I",
+          267
+        ]
+      ],
+      "semantic_validation": "coverage inventory only; country-specific meaning requires source documentation"
+    }
+  ]
+}

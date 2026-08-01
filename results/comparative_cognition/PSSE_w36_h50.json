@@ -1,0 +1,119 @@
+{
+  "created_utc": "2026-08-01T17:41:10.168227+00:00",
+  "args": {
+    "code": "PSSE",
+    "base": "/Users/simon/Desktop/ALL_PARL",
+    "window": 36,
+    "minlen": 50,
+    "nperm": 500,
+    "nperm_dayblocks": 250,
+    "seed": 20260801,
+    "chamber": null,
+    "outdir": "/Users/simon/Desktop/ALL_PARL/results/comparative_cognition",
+    "hash_inputs": true
+  },
+  "dataset": {
+    "code": "PSSE",
+    "scope": "all_groups",
+    "target_group": null,
+    "n_groups_at_threshold": 1,
+    "group_counts_at_threshold": {
+      "PSSE_": 260781
+    },
+    "n_modeled": 364012,
+    "n_at_threshold_all_chambers": 260781,
+    "n_target_before_date_role": 260781,
+    "n_missing_date_target": 0,
+    "n_chair_target_dated": 890,
+    "n_analysis": 259891,
+    "role_missing_target": 0,
+    "first_date": "1990-10-02",
+    "last_date": "2018-12-21",
+    "within_group_date_backsteps": 0,
+    "n_group_days": 3310,
+    "median_speeches_per_day": 72.0,
+    "singleton_day_share": 0.005740181268882176,
+    "speech_permutable_share": 0.9999268924279794,
+    "report_years": [
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995,
+      1996,
+      1997,
+      1998,
+      1999,
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018
+    ]
+  },
+  "script": {
+    "path": "/Users/simon/Desktop/ALL_PARL/code/comparative_cognition.py",
+    "size": 14944,
+    "mtime_ns": 1785604866669650671,
+    "sha256": "b23acebf066bf457fecfeedeef327589a3f7195632091f0156ba28af11062444"
+  },
+  "dependencies": [
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/code/ntr.py",
+      "size": 4600,
+      "mtime_ns": 1785553768711472884,
+      "sha256": "fcfaf58039452ed6de26c140f138c9ea95ba9d485d0ec163afaa6e723b0ad9c0"
+    }
+  ],
+  "estimands": {
+    "within_day_premium": "observed Gamma minus mean after speech shuffles within date",
+    "day_chronology_premium": "observed Gamma minus mean after intact-day shuffles within year"
+  },
+  "inputs": [
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/PSSE/documents.txt",
+      "size": 177428143,
+      "mtime_ns": 1785520302000000000,
+      "sha256": "6e20f0d1efe1e66722941cb5934c4fe69b2cfeb8b553facf2d230f87a93b455d"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/PSSE/speech_ids.txt",
+      "size": 8626099,
+      "mtime_ns": 1785520302000000000,
+      "sha256": "65eda8421e133b599a9ae95f931ece00475c4a03b89cf29b14c009e1699fd495"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/PSSE/speech_groups.txt",
+      "size": 2184072,
+      "mtime_ns": 1785529754000000000,
+      "sha256": "e3162e4db18324e8776b884a84617fdc14dbff38237035252f87e5f5668fc059"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/PSSE/speeches.tsv.gz",
+      "size": 263886509,
+      "mtime_ns": 1785520104000000000,
+      "sha256": "04fe42dd93f3e81da0194cc749b996165c2f8fa50413109f429d13317708b7ce"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/results/PSSE/lda/theta.txt",
+      "size": 895278880,
+      "mtime_ns": 1785529752000000000,
+      "sha256": "a4fc655d26ff69876b6cfb9ff49b9af0f63a8ec3bd225ee2b9b9d7a3a477de40"
+    }
+  ]
+}

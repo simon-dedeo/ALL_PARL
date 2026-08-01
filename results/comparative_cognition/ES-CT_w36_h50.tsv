@@ -1,0 +1,2 @@
+cc	period	n_speeches	gamma	within_day_null_mean	within_day_null_lo	within_day_null_hi	within_day_premium	p_within_greater	p_within_less	n_within	day_null_mean	day_null_lo	day_null_hi	day_chronology_premium	p_day_greater	p_day_less	n_day
+ES-CT	ALL	16155	0.2667090730770926	0.18449627075529865	0.1760118673982912	0.1927097924130152	0.08221280232179393	0.001996007984031936	1.0	500	0.27491225549593257	0.2646630719762465	0.2839615656472318	-0.008203182418839994	0.9442231075697212	0.05976095617529881	250

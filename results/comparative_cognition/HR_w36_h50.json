@@ -1,0 +1,109 @@
+{
+  "created_utc": "2026-08-01T17:49:35.575696+00:00",
+  "args": {
+    "code": "HR",
+    "base": "/project/community/sdedeo/ALL_PARL",
+    "window": 36,
+    "minlen": 50,
+    "nperm": 500,
+    "nperm_dayblocks": 250,
+    "seed": 20260801,
+    "chamber": null,
+    "outdir": "/project/community/sdedeo/ALL_PARL/results_comparative_cognition",
+    "hash_inputs": true
+  },
+  "dataset": {
+    "code": "HR",
+    "scope": "all_groups",
+    "target_group": null,
+    "n_groups_at_threshold": 1,
+    "group_counts_at_threshold": {
+      "": 193010
+    },
+    "n_modeled": 411544,
+    "n_at_threshold_all_chambers": 193010,
+    "n_target_before_date_role": 193010,
+    "n_missing_date_target": 0,
+    "n_chair_target_dated": 9741,
+    "n_analysis": 183269,
+    "role_missing_target": 0,
+    "first_date": "2003-12-22",
+    "last_date": "2022-07-15",
+    "within_group_date_backsteps": 0,
+    "n_group_days": 1696,
+    "median_speeches_per_day": 91.0,
+    "singleton_day_share": 0.00589622641509434,
+    "speech_permutable_share": 0.9999454353982398,
+    "report_years": [
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022
+    ]
+  },
+  "script": {
+    "path": "/project/community/sdedeo/ALL_PARL/code/comparative_cognition.py",
+    "size": 14944,
+    "mtime_ns": 1785604903360518931,
+    "sha256": "b23acebf066bf457fecfeedeef327589a3f7195632091f0156ba28af11062444"
+  },
+  "dependencies": [
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/code/ntr.py",
+      "size": 4600,
+      "mtime_ns": 1785595759202769154,
+      "sha256": "fcfaf58039452ed6de26c140f138c9ea95ba9d485d0ec163afaa6e723b0ad9c0"
+    }
+  ],
+  "estimands": {
+    "within_day_premium": "observed Gamma minus mean after speech shuffles within date",
+    "day_chronology_premium": "observed Gamma minus mean after intact-day shuffles within year"
+  },
+  "inputs": [
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/HR/documents.txt",
+      "size": 186299974,
+      "mtime_ns": 1785597970306154115,
+      "sha256": "1166e897e6297819f3ba3d2f34d1625b3c8b2df4466ee6d0626445a07fdd9a0f"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/HR/speech_ids.txt",
+      "size": 13614230,
+      "mtime_ns": 1785597971777685096,
+      "sha256": "4499d56819f6df1b1e256526daf3db7670b08957bff1a53c56186bb580fc864a"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/HR/speech_groups.txt",
+      "size": 411544,
+      "mtime_ns": 1785597972074366602,
+      "sha256": "4d413c8a437ef0ffd9e19523185020ab83f9589c69c867525a10de6d71f6a514"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/HR/analysis_metadata.tsv.gz",
+      "size": 3080483,
+      "mtime_ns": 1785597972587352752,
+      "sha256": "59199fecc5afaa85d41c7af013af3bb234ca3f9f3a4027773b2df4ed7a215fed"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/results/HR/lda/theta.txt",
+      "size": 1013633560,
+      "mtime_ns": 1785598065942834125,
+      "sha256": "2f7500410b1c9d71d34989bae2a913a9dd0cbb0e6b5091d94c3b083fc625949d"
+    }
+  ]
+}

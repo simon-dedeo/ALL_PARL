@@ -1,0 +1,3 @@
+cc	period	n_speeches	gamma	within_day_null_mean	within_day_null_lo	within_day_null_hi	within_day_premium	p_within_greater	p_within_less	n_within	day_null_mean	day_null_lo	day_null_hi	day_chronology_premium	p_day_greater	p_day_less	n_day	year	system_id	country_text_id	primary
+CZ	2013	322								0							0	2013	CZE	CZE	True
+SE	2022	4560								0							0	2022	SWE	SWE	True

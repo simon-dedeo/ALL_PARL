@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-08-01T15:14:23.786610+00:00",
+  "args": {
+    "cc": "GRDEEP",
+    "base": "/project/community/sdedeo/ALL_PARL",
+    "minlen": 50,
+    "w": 36,
+    "min_group": 5,
+    "outdir": "/project/community/sdedeo/ALL_PARL/results_composition"
+  },
+  "main_group": "GRD_",
+  "script_sha256": "c42b5a84f9d622838bebd837978d73ff902d3f62356e50c3a684cd1b9dadafe6",
+  "inputs": {
+    "corpora/GRDEEP/documents.txt": "6e1df90de8d8bfb3795128885a076bde4d1090f2d1be9bb9dd63b3ede894782e",
+    "corpora/GRDEEP/speech_ids.txt": "49f64b809260615b8d5e0aad313ba5b6a0aa8b7cb74f45575b3324aeebefb63b",
+    "corpora/GRDEEP/speech_groups.txt": "f3c411b8a85cb2855f38308124879c0948e731d363067b4770529a05d0f37d7f",
+    "corpora/GRDEEP/analysis_metadata.tsv.gz": "c09da244ef42edbad6f55c8e3e2b3a6a673535152829fbe7ea275e545a96556e",
+    "results/GRDEEP/lda/theta.txt": "c35a42f3afdf84f823b749946f0a28bc3bbae6ce6b2dad22d74323bee4b579a4"
+  },
+  "interpretation": "Descriptive within-era demeaning; not causal inference."
+}

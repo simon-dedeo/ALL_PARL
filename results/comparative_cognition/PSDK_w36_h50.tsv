@@ -1,0 +1,2 @@
+cc	period	n_speeches	gamma	within_day_null_mean	within_day_null_lo	within_day_null_hi	within_day_premium	p_within_greater	p_within_less	n_within	day_null_mean	day_null_lo	day_null_hi	day_chronology_premium	p_day_greater	p_day_less	n_day
+PSDK	ALL	275092	0.690661186805448	0.28547041626345343	0.28245776267064415	0.2884422014326062	0.40519077054199454	0.001996007984031936	1.0	500	0.6974851195925541	0.6939344043494189	0.70055867758987	-0.006823932787106135	1.0	0.00398406374501992	250

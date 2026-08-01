@@ -44,28 +44,33 @@ def slope(x, y, minn=300):
     m = np.isfinite(x) & np.isfinite(y)
     return np.polyfit(x[m], y[m], 1)[0] if m.sum() >= minn else np.nan
 
-for cc, eras in ERAS.items():
-    fp = f"{BASE}/results/{cc}/ntr_h50.tsv.gz"
-    if not os.path.exists(fp):
-        print(f"{cc}: no h50 yet")
-        continue
-    d = pd.read_csv(fp, sep="\t", usecols=["ID", f"N{W}", f"T{W}", f"R{W}"])
-    meta = pd.read_csv(f"{BASE}/corpora/{cc}/speeches.tsv.gz", sep="\t",
-                       usecols=["ID", "Date"], dtype=str, quoting=csv.QUOTE_NONE)
-    d = d.merge(meta, on="ID", how="left")
-    d["House"] = (d["ID"].str.replace(r"\.u\d+$", "", regex=True)
-                  .str.replace(r"^ParlaMint-[A-Z-]+_", "", regex=True)
-                  .str.replace(r"[0-9-]+", "", regex=True))
-    d = d[d["House"] == d["House"].value_counts().idxmax()]
-    d["year"] = pd.to_datetime(d["Date"], errors="coerce").dt.year
+def main():
+    for cc, eras in ERAS.items():
+        fp = f"{BASE}/results/{cc}/ntr_h50.tsv.gz"
+        if not os.path.exists(fp):
+            print(f"{cc}: no h50 yet")
+            continue
+        d = pd.read_csv(fp, sep="\t", usecols=["ID", f"N{W}", f"T{W}", f"R{W}"])
+        meta = pd.read_csv(f"{BASE}/corpora/{cc}/speeches.tsv.gz", sep="\t",
+                           usecols=["ID", "Date"], dtype=str, quoting=csv.QUOTE_NONE)
+        d = d.merge(meta, on="ID", how="left")
+        d["House"] = (d["ID"].str.replace(r"\.u\d+$", "", regex=True)
+                      .str.replace(r"^ParlaMint-[A-Z-]+_", "", regex=True)
+                      .str.replace(r"[0-9-]+", "", regex=True))
+        d = d[d["House"] == d["House"].value_counts().idxmax()]
+        d["year"] = pd.to_datetime(d["Date"], errors="coerce").dt.year
 
-    def era_of(y):
-        for a, b, n in eras:
-            if a <= y <= b:
-                return n
-        return None
-    d["era"] = d["year"].map(era_of)
-    print(f"=== {cc} (harmonized, >=50 tokens)")
-    for era, g in d.dropna(subset=["era"]).groupby("era"):
-        gam = slope(g[f"N{W}"].to_numpy(), g[f"R{W}"].to_numpy())
-        print(f"   {era:20s} n={len(g):7d}  gamma={gam:.3f}  meanN={g[f'N{W}'].mean():.3f}")
+        def era_of(y):
+            for a, b, n in eras:
+                if a <= y <= b:
+                    return n
+            return None
+        d["era"] = d["year"].map(era_of)
+        print(f"=== {cc} (harmonized, >=50 tokens)")
+        for era, g in d.dropna(subset=["era"]).groupby("era"):
+            gam = slope(g[f"N{W}"].to_numpy(), g[f"R{W}"].to_numpy())
+            print(f"   {era:20s} n={len(g):7d}  gamma={gam:.3f}  meanN={g[f'N{W}'].mean():.3f}")
+
+
+if __name__ == "__main__":
+    main()

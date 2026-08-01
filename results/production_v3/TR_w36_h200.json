@@ -1,0 +1,63 @@
+{
+  "created_utc": "2026-08-01T16:02:40.696366+00:00",
+  "args": {
+    "cc": "TR",
+    "base": "/project/community/sdedeo/ALL_PARL",
+    "minlen": 200,
+    "w": 36,
+    "nperm": 1000,
+    "nperm_dayblocks": 500,
+    "nboot": 500,
+    "blocklen": 720,
+    "seed": 20260801,
+    "outdir": "/project/community/sdedeo/ALL_PARL/results_robust_v3",
+    "hash_inputs": true
+  },
+  "dataset": {
+    "main": "tbmmsitspepar",
+    "n_raw": 346509,
+    "n_keep": 34106,
+    "chair_share": 0.11786782384331203,
+    "missing_date_count": 0,
+    "date_backsteps": 0
+  },
+  "script": {
+    "path": "/project/community/sdedeo/ALL_PARL/code/research_robust_v3.py",
+    "size": 15519,
+    "mtime_ns": 1785598028068902605,
+    "sha256": "b7c5d757d31dbf7bef8e0fe63308923938bc69a9c140547ce284bd067a740be8"
+  },
+  "bootstrap_method": "overlapping moving blocks sampled within era; NTR computed separately per block and only complete-window interiors pooled",
+  "inputs": [
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/TR/documents.txt",
+      "size": 106494434,
+      "mtime_ns": 1785595504343486542,
+      "sha256": "db87360bd954d16a6e97b52b49c5989b5be03ca2552975899b416a524e8d96cd"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/TR/speech_ids.txt",
+      "size": 12127815,
+      "mtime_ns": 1785595506818970293,
+      "sha256": "f02449a695a003a1a4775a9c3153904c1e5885c3749c306bb35ecd5970625e40"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/TR/speech_groups.txt",
+      "size": 4851126,
+      "mtime_ns": 1785595508011037948,
+      "sha256": "d680eb88eefbb54713a31927ebe27b7d670970d2ae8d9d44b1ee9db06fca0fb7"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/TR/analysis_metadata.tsv.gz",
+      "size": 5353758,
+      "mtime_ns": 1785595509302506262,
+      "sha256": "3315716ed13eae4424bedc971d6d40b3f259b7640c8cf1dd93b74d38c84f00cb"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/results/TR/lda/theta.txt",
+      "size": 851696410,
+      "mtime_ns": 1785595661167369240,
+      "sha256": "48fc29382214dc9d60706557f67f7b11d00fa14d94c983e1c51bdfb4207aa7b6"
+    }
+  ]
+}

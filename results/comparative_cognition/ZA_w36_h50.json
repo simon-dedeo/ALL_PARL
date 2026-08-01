@@ -1,0 +1,112 @@
+{
+  "created_utc": "2026-08-01T17:34:51.457995+00:00",
+  "args": {
+    "code": "ZA",
+    "base": "/project/community/sdedeo/ALL_PARL",
+    "window": 36,
+    "minlen": 50,
+    "nperm": 500,
+    "nperm_dayblocks": 250,
+    "seed": 20260801,
+    "chamber": null,
+    "outdir": "/project/community/sdedeo/ALL_PARL/results_comparative_cognition",
+    "hash_inputs": true
+  },
+  "dataset": {
+    "code": "ZA",
+    "scope": "all_groups",
+    "target_group": null,
+    "n_groups_at_threshold": 2,
+    "group_counts_at_threshold": {
+      "ZANA_": 43223,
+      "ZANCOP_": 16632
+    },
+    "n_modeled": 121305,
+    "n_at_threshold_all_chambers": 59855,
+    "n_target_before_date_role": 59855,
+    "n_missing_date_target": 0,
+    "n_chair_target_dated": 2026,
+    "n_analysis": 57829,
+    "role_missing_target": 0,
+    "first_date": "2000-02-04",
+    "last_date": "2026-06-26",
+    "within_group_date_backsteps": 0,
+    "n_group_days": 1509,
+    "median_speeches_per_day": 33.0,
+    "singleton_day_share": 0.043074884029158385,
+    "speech_permutable_share": 0.9988759964723581,
+    "report_years": [
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "script": {
+    "path": "/project/community/sdedeo/ALL_PARL/code/comparative_cognition.py",
+    "size": 14944,
+    "mtime_ns": 1785604903360518931,
+    "sha256": "b23acebf066bf457fecfeedeef327589a3f7195632091f0156ba28af11062444"
+  },
+  "dependencies": [
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/code/ntr.py",
+      "size": 4600,
+      "mtime_ns": 1785595759202769154,
+      "sha256": "fcfaf58039452ed6de26c140f138c9ea95ba9d485d0ec163afaa6e723b0ad9c0"
+    }
+  ],
+  "estimands": {
+    "within_day_premium": "observed Gamma minus mean after speech shuffles within date",
+    "day_chronology_premium": "observed Gamma minus mean after intact-day shuffles within year"
+  },
+  "inputs": [
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/ZA/documents.txt",
+      "size": 63038150,
+      "mtime_ns": 1785595495991058393,
+      "sha256": "f15ac10a17b4d7dcc0de02e6f5520bf6dba9a6b043e60a250a6d06a99560d7f4"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/ZA/speech_ids.txt",
+      "size": 2890501,
+      "mtime_ns": 1785595497027216310,
+      "sha256": "2be0066a4ee06bc2f31e8715394687838e6def62039f13fb45db160b29cc5894"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/ZA/speech_groups.txt",
+      "size": 796064,
+      "mtime_ns": 1785595497515769946,
+      "sha256": "4b92b92c87c609b3c7d4c993432526e5044ac055fcc630dc8578010e4f7007b6"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/ZA/analysis_metadata.tsv.gz",
+      "size": 929786,
+      "mtime_ns": 1785595498040783736,
+      "sha256": "086c5ed64ba0f44e973d3bab683bdd955b577807339acedee1e91ae4ae204249"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/results/ZA/lda/theta.txt",
+      "size": 290938450,
+      "mtime_ns": 1785595576062792502,
+      "sha256": "d9720d582c25b89047cc2b110ab637704e05ad06fec3ead6870920304aceebb4"
+    }
+  ]
+}

@@ -1,249 +1,677 @@
-\documentclass[11pt]{article}
-\usepackage[margin=1in]{geometry}
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=.72in,columnsep=.24in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
-\usepackage{booktabs}
-\usepackage{tabularx}
-\usepackage{array}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,longtable,tabularx,array}
+\usepackage{graphicx}
 \usepackage{enumitem}
 \usepackage{xcolor}
 \usepackage{hyperref}
-\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\usepackage{caption}
+\usepackage{placeins}
+\usepackage{balance}
+\setlength{\emergencystretch}{1em}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,
+            urlcolor=blue!50!black,
+            pdftitle={Two Timescales of Parliamentary Cognition: Within-Day Order and Day-Order Attenuation}}
 \setlist{nosep,leftmargin=*}
+\captionsetup{font=small,labelfont=bf}
 \newcommand{\g}{\ensuremath{\Gamma}}
-\newcommand{\nt}{\ensuremath{N/T/R}}
-\newcommand{\code}[1]{\texttt{#1}}
-\title{Parliamentary Novelty and Resonance:\\
-        A Critical Audit and Research Plan for ALL\_PARL}
-\author{Research memorandum}
+\newcommand{\Dw}{\ensuremath{\Delta_{W}}}
+\newcommand{\Dd}{\ensuremath{\Delta_{D}}}
+\IfFileExists{tables/comparative_macros.tex}{\input{tables/comparative_macros.tex}}{
+  \newcommand{\CorpusCount}{42}\newcommand{\SystemCount}{33}
+  \newcommand{\SpeechCount}{--}\newcommand{\AnnualCellCount}{--}
+  \newcommand{\LocalPositiveCorpora}{--}\newcommand{\LocalSignificantCorpora}{--}
+  \newcommand{\DayNegativeCorpora}{--}\newcommand{\DayNegativeSignificantCorpora}{--}
+  \newcommand{\LocalMedian}{--}\newcommand{\LocalMedianLo}{--}
+  \newcommand{\LocalMedianHi}{--}\newcommand{\DayMedian}{--}
+  \newcommand{\DayMedianLo}{--}\newcommand{\DayMedianHi}{--}
+  \newcommand{\MechanicalShare}{--}\newcommand{\PandemicSystemN}{--}
+  \newcommand{\PandemicLocalChange}{--}\newcommand{\PandemicLocalLo}{--}
+  \newcommand{\PandemicLocalHi}{--}\newcommand{\PandemicDayChange}{--}
+  \newcommand{\PandemicDayLo}{--}\newcommand{\PandemicDayHi}{--}
+  \newcommand{\VdemTestCount}{--}\newcommand{\VdemHolmSignificant}{--}}
+
+\title{\textbf{Two Timescales of Parliamentary Cognition:}\\
+Within-Day Order, Day-Order Attenuation, and Political Stress\\
+Across 33 Systems}
+\author{ALL\_PARL Project Working Paper}
 \date{1 August 2026}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-This memorandum reviews the fixes made to an exploratory cross-national study of parliamentary debate inspired by Barron et al.'s analysis of the French Revolution. The principal conclusion is methodological: the project's most interesting signal is real enough to study, but the original era claims were not identified by the reported analysis. Two newly verified problems matter especially. First, the chairperson correction was applied after, rather than before, the neighborhood calculation, so chairs remained in the context used to score non-chair speeches. Second, the reported permutation comparison paired a non-chair observed estimate with an all-role null. In a corrected Greek pilot, the post-junta non-chair estimate is $\g=0.558$, while the matched within-day order null is $0.495$ (20 permutations); the corresponding excess is only $0.063$. The paper should therefore make order dependence, role composition, topic-model uncertainty, and cross-country institutional measurement the primary research questions. This report separates verified results from provisional results, specifies a reproducible analysis, connects it to the text-as-data and parliamentary-politics literatures, and lays out a staged path to a publishable study.
+Parliament is not a mind, but it is a rule-bound system for receiving,
+transforming, and retaining information. We connect this political institution
+to distributed cognition, dialogue alignment, and event segmentation by
+separating two forms of order dependence in debate. For each of \SpeechCount{}
+speeches from \CorpusCount{} corpora representing \SystemCount{} parliamentary
+systems, we measure topic distance from the previous 36 and next 36 speeches.
+Across speeches, the novelty--resonance slope asks whether contributions that
+differ more from the past become less different from what follows. We compare
+that slope with randomizations that (i) shuffle speeches within sitting day and
+(ii) shuffle intact days within calendar year. The within-day order premium is
+positive and significant in all \CorpusCount{} corpora (system-level median
+\LocalMedian{}). The day-order premium is negative in \DayNegativeCorpora{}:
+observed placement of days lowers the slope relative to random day order. A
+COVID-19 period comparison leaves the within-day premium statistically
+unchanged but makes the day-order premium more negative; no annual association
+with V-Dem survives multiplicity correction. These statistics identify order
+dependence in published transcripts, not listening or agenda power. Question
+periods, scripted speaker order, party coordination, scheduled topics, and
+editorial conventions are plausible alternatives. The general result is thus
+a two-timescale sequence pattern. Local uptake and institutional segmentation
+remain hypotheses for directed, metadata-rich tests.
 \end{abstract}
 
-\section{Executive assessment}
+\section{Introduction}
 
-The fixes substantially improved the project. They corrected the most visible overclaims, withdrew Turkey's apparent decline, pinned the temporal-LDA implementation, disclosed nonconvergence, and moved the headline away from a causal story about democratic vitality. Those are important scientific repairs. The remaining work is not cosmetic, however: the implementation still contains an estimand mismatch that changes the interpretation of the central null analysis.
+Legislative debate is usually studied as position taking, party control, or
+representation \cite{proksch2012,proksch2015}. It is also a sequence in which
+many specialized actors encounter information, respond, and leave a public
+record. That makes parliament a promising case of \emph{distributed cognition}:
+the unit that transforms information is an organized activity system, not an
+isolated speaker \cite{hutchins1995}. This perspective is compatible with the
+systemic turn in deliberative theory, which asks how differentiated political
+parts jointly perform epistemic, ethical, and democratic functions
+\cite{mansbridge2012}. It does not assume that the system is intelligent,
+deliberative, or democratic. Those are outcomes to explain, not labels implied
+by textual coordination.
 
-The defensible claim at this stage is:
+Barron et al.'s study of the French Revolution supplied a useful measurement
+language \cite{barron2018}. A speech is novel when its topic distribution is
+different from preceding speech. It has high resonance when it is closer to
+what follows than to what preceded it. The slope \g{} asks, across speeches,
+whether more novel contributions also have more resonance. Yet a high slope can arise mechanically:
+speeches on the same sitting day share topics, lengths, actors, and agenda. Nor
+does a single slope say \emph{where} order matters.
 
-\begin{quote}
-Parliamentary discourse can exhibit a positive association between novelty and subsequent resonance, but its magnitude is highly sensitive to corpus composition, temporal scale, role composition, and topic-model specification. Within-country changes are descriptive and suggestive; they are not yet causal evidence about democratic backsliding, party-system vitality, or institutional decline.
-\end{quote}
+We turn that ambiguity into the research question. Take a speech that differs
+sharply from the previous 36. Do the next 36 speeches become relatively closer
+to it? Across all speeches, is that novelty--resonance relationship stronger in
+the published sequence than after matched shuffles? In every analyzed corpus,
+the slope is larger in published within-day order than after speeches are
+randomized inside the same day. When intact sitting days are instead randomized
+inside each year, the modal sign reverses: the slope is lower in observed day
+order than under random day order. We call these differences the
+\emph{within-day order premium} and the \emph{day-order premium}; a negative
+day-order premium is \emph{day-order attenuation}. Short-range uptake and
+agenda segmentation could produce this pattern, but the permutations alone do
+not establish either mechanism.
 
-The next paper should be framed as a measurement and comparative-inference study. It should ask when the novelty--resonance association exceeds the amount mechanically generated by serial topic structure, whether that excess is stable across institutional settings, and whether it covaries with independently measured changes in legislative contestation and executive constraint.
+This distinction matters under political stress. Emergency government can
+marginalize legislatures even while producing intense local response
+\cite{griglio2020,bolleyer2021}; opposition behavior itself changes over the
+course of a crisis \cite{louwerse2021}. Democratic backsliding likewise often
+works through executive aggrandizement rather than an abrupt end to debate
+\cite{bermeo2016,luhrmann2019}. If short-range order dependence remains stable
+while agenda autonomy contracts, a single textual ``vitality'' score will miss
+the institutional change. We test that possibility descriptively around
+COVID-19 and with annual V-Dem indicators, then state the design needed for
+causal inference.
 
-\section{What the fixes established}
+\section{A cognitive theory of sequence}
 
-Table~\ref{tab:status} distinguishes what is currently supported from what should be withdrawn or held provisional. ``Verified'' means that the claim follows from code/data inspected in this review or from the corrected pilot run; it does not mean that the result is publication-ready.
+\subsection{Local alignment and grounding}
 
-\begin{table}[ht]
-\centering
-\small
-\caption{Status of the main revisions}
-\label{tab:status}
-\begin{tabularx}{\textwidth}{p{0.28\textwidth} X p{0.18\textwidth}}
-\toprule
-Issue & Assessment & Status \\
-\midrule
-Permutation null & Shuffling order within sitting days is a sensible first null. It preserves day composition, speech lengths, and topics while disrupting local sequence. But the observed and null sequences must be defined on the same role population. & Method sound; original comparison invalid; corrected pilot completed. \\
-Chairpersons & Chairs materially depress the Greek post-junta estimate. The prior analysis masked chairs in the regression but left them in the NTR neighborhoods. & Substantive defect remains in the reported fix. \\
-Turkey & The former $p=0.003$ decline is not reproduced by the corrected chair-excluded analysis. In a 100-permutation/100-bootstrap pilot, the local estimates are .386, .344, and .362, with no credible monotonic decline; the matched order excess is positive in each era. & Former decline retracted; replacement result provisional. \\
-Greece & A large raw era gradient survives the chair correction, but the order-dependent excess is much smaller than raw $\g$. The reported post-junta-to-SYRIZA contrast still requires a fully matched pairwise procedure. & Descriptive; not a causal or final inferential result. \\
-Inference & The prose claimed a post-junta-to-SYRIZA test that the old script had not computed. & Serious reporting error; now identified and must be documented as a correction. \\
-LDA convergence & 41 of 42 recorded runs hit the 1000-iteration cap without meeting the stated convergence threshold. & Material uncertainty, not a footnote. \\
-\bottomrule
-\end{tabularx}
-\end{table}
+Dialogue is easier when interlocutors align representations and establish
+common ground \cite{clark1991,pickering2004}. Alignment can be automatic and
+local: a contribution changes the predictive context for the next speaker,
+whose uptake then makes the contribution persist. Parliamentary interaction is
+more strategic and procedurally mediated than ordinary dialogue, but the same
+minimal prediction follows.
 
-\subsection{The critical population mismatch}
+\textbf{Within-day order proposition.} Conditional on the set of speakers and
+contributions within a sitting day, observed speech order should couple novelty
+more strongly to future discourse than random within-day order.
 
-The revised \code{null\_and\_ci.py} computes NTR on the full sequence, then masks chairs when estimating the slope. This is not equivalent to excluding chairs. A speech's N and T are functions of neighboring topic distributions; retaining chairs in the sequence allows chair speeches to influence those neighborhoods even if chair observations are omitted from the regression. The permutation table then compares an all-role observed estimate with an all-role null while presenting a non-chair observed estimate alongside it. The difference is not a minor naming problem: it changes both the estimand and the denominator of the claimed ``mechanical'' component.
+This is a proposition about sequential dependence, not persuasion. Repetition
+may express agreement, rebuttal, ridicule, or a chair-enforced procedure. A
+directed analysis of speakers and parties is needed to distinguish those mechanisms.
 
-I repaired this in \code{research\_robust.py}. The corrected procedure removes chairs before computing NTR, restricts to the largest chamber, shuffles the same non-chair sequence within dates, and uses era-local moving-block bootstrap samples whose blocks cannot cross era boundaries. The script reports all-role, non-chair full-sequence, non-chair era-local, matched null, and bootstrap quantities separately.
+\subsection{Event boundaries and day order}
 
-\section{Verified corrected pilot}
+Cognitive systems do not maintain one undifferentiated stream. Event boundaries
+regulate attention and memory when predictions change \cite{zacks2007}.
+Parliament supplies explicit boundaries---sitting days, agenda items, committee
+referrals, sessions---whose sequence is itself political. Governments and party
+leaders control bill initiation, timing, and floor access
+\cite{konig2022,konig2023}. Consequently, the observed ordering of sitting days
+can either carry a topic forward or close one episode before another begins.
 
-Table~\ref{tab:grpilot} is a direct run on the Greek deep corpus using the corrected implementation, a 36-speech window, a minimum length of 50 words, 20 within-day permutations, and 20 moving-block bootstrap replicates. It is a diagnostic pilot, not a final $p$-value calculation. The low replicate count is shown explicitly so that the table cannot be mistaken for a definitive inferential result.
+\textbf{Day-order proposition.} Once each day's content and internal order
+are held fixed, the chronology of days should have a smaller and more
+institutionally variable effect than within-day order. A negative effect means
+only that the observed arrangement of days yields a lower slope than random
+arrangements. Agenda segmentation is one explanation to test, not part of the
+estimand.
 
-\begin{table}[ht]
-\centering
-\scriptsize
-\caption{Greek corrected pilot: non-chair estimates and matched order null}
-\label{tab:grpilot}
-\begin{tabular}{lrrrrrr}
-\toprule
-Era & $n$ & $\g_{\mathrm{all}}$ & $\g_{\mathrm{NC}}$ & $\g_{\mathrm{NC,local}}$ & null & excess \\
-\midrule
-Post-junta & 27,406 & .339 & .558 & .558 & .495 & .063 \\
-PASOK & 69,493 & .296 & .534 & .534 & .459 & .076 \\
-ND pre-crisis & 48,975 & .249 & .491 & .491 & .423 & .069 \\
-Bailout & 48,920 & .215 & .443 & .443 & .355 & .088 \\
-SYRIZA & 38,155 & .210 & .339 & .339 & .291 & .048 \\
-COVID & 5,736 & .263 & .408 & .408 & .373 & .034 \\
-\bottomrule
-\end{tabular}
-\end{table}
+Together the propositions define a multiscale institutional signature. A
+positive within-day order contrast may be a generic property of organized talk.
+The day-order contrast is where rules, government dominance, crises, and
+changing agenda power may enter. This separation also prevents a normative
+category error: neither component, by itself, measures democratic quality.
 
-The raw all-role estimates decline from .339 to .210 between the first and fifth eras. The matched non-chair estimates also decline, but the order-shuffled null accounts for most of the level in every era. The excess ranges from .034 to .088 in this pilot. This supports a narrower and more useful interpretation: order may add a modest amount of novelty--resonance association beyond local topic and day structure, while raw $\g$ is dominated by context and composition.
+\section{Data and design}
 
-The pilot does not establish that the excess declines monotonically. It also does not solve temporal dependence, speaker dependence, or topic-model uncertainty. The next run should use at least 1,000 permutations for tail probabilities and at least 500 block-bootstrap replicates, with a pre-specified seed and complete machine metadata.
+\subsection{Comparative population}
 
-Three further corrected pilots reinforce the design lesson without being final comparative evidence. Turkey, using 100 permutations and 100 bootstrap replicates, has non-chair local estimates of .386, .344, and .362 across its three eras; the matched null excesses are .128, .153, and .188. Israel's five eras have local estimates of .469, .402, .368, .330, and .244, with excesses of .274, .222, .176, .189, and .133. South Africa has local estimates of .244, .253, and .351, with excesses of .041, .087, and .096. These numbers do not validate a common political mechanism: they show that the corrected null can retain a positive sequence component even where the original era narrative is withdrawn. Because the permutation $p$-values in these pilots are resolved only to increments of $1/101$, they are screening results rather than publication-grade inference.
+The inventory contains \CorpusCount{} usable topic-modeled corpora in multiple
+languages, assembled primarily from ParlaMint and ParlSpeech
+\cite{erjavec2025,rauh2020}. It also includes long national series for Greece,
+Turkey, Hong Kong, Israel, Serbia, Ukraine, and South Africa; source-specific
+citations, versions, and licenses are recorded in \texttt{PROVENANCE.md}. A
+frozen crosswalk selects one source series per
+political system, yielding \SystemCount{} primary systems; Catalonia, Galicia,
+and the Basque Country remain distinct legislatures. Duplicate source corpora
+are retained only to test replication across data pipelines. The UK target is
+the House of Commons, not the Lords.
 
-\section{Why the statistic needs a design, not just more corpora}
-
-Barron et al. define novelty $N$, resonance $T$, and residual novelty $R=N-T$, then estimate $\g$ as the slope of $R$ on $N$ [1]. This statistic is attractive because it operationalizes a recognizable political phenomenon: an idea can be unusual when introduced and subsequently become more expected by later speakers. It is also a composite statistic. Barron et al. explicitly discuss strategic timing and common external causes as alternative sources of the same N/T patterns, and use day-level controls, debate-position analyses, and change-point methods to separate interpretations where possible.
-
-That observation places ALL\_PARL in the broader text-as-data problem. Text is a measurement instrument, not a transparent record of political concepts [2,3]. Topic mixtures, vocabulary, segmentation, translation, speech length, institutional transcription, and missing metadata can all change $N$, $T$, and therefore $\g$. A cross-national comparison is especially vulnerable because a ``speech'' and a ``sitting day'' need not represent the same institutional unit.
-
-Parliamentary debate research also warns against reading speech content as an unmediated ideological position. Position-taking models use institutional context, party competition, and speaker-level structure to infer political meaning [4,5]. The project's party and government/opposition labels should therefore be treated as measurement variables requiring country-specific validation, not as interchangeable explanatory variables.
-
-\section{Research questions and hypotheses}
-
-The revised project should pursue four questions in sequence.
-
-\begin{enumerate}
-\item \textbf{Identification.} What share of the observed novelty--resonance association survives a null that preserves day-level topic composition, speech length, era composition, and role composition while destroying speech order?
-\item \textbf{Comparability.} Is the order-dependent excess comparable across chambers and languages after harmonizing speech, sitting, speaker, and agenda units?
-\item \textbf{Political mechanism.} Does the excess differ with legislative contestation, opposition access, party fragmentation, agenda attention, and executive constraint?
-\item \textbf{Institutional change.} Are within-country shifts in the excess aligned with independently measured changes in legislative constraints and democratic practice, or are they explained by corpus composition and event-driven agenda changes?
-\end{enumerate}
-
-The hypotheses should be stated as estimable contrasts, not broad verdicts:
-
-\begin{description}
-\item[H1 (order).] The observed $\g$ exceeds the matched within-day order null: $\g_{obs}-\g_{null}>0$.
-\item[H2 (institutional heterogeneity).] The excess varies across chambers and countries after accounting for language, period, speech length, and role composition.
-\item[H3 (contestability).] More competitive debate---measured by opposition participation, party polarization or dispersion, and legislative contestation---is associated with a larger excess, conditional on agenda concentration.
-\item[H4 (backsliding).] Changes in the excess are associated with changes in independently measured legislative constraints only after the design controls for event composition, speaker composition, and topic-model uncertainty. This is an association hypothesis, not a causal claim.
-\end{description}
-
-H1 is the immediate validation target. H2--H4 should not be tested by ranking raw country-era $\g$ values.
-
-\section{Data and provenance plan}
-
-\subsection{Core parliamentary data}
-
-The current project contains 44 harmonized corpora, including the principal Greek corpus, Turkey, Israel, Hong Kong, Croatia, and South Africa. Each corpus needs a data card recording: source URL or archive identifier; access date; chamber; date coverage; unit of transcription; speech and sitting identifiers; speaker-role coding; language; preprocessing version; vocabulary and stopword files; topic-model binary and source hashes; and all row filters.
-
-The existing pipeline has several important provenance facts. The temporal-LDA binary is vendored at commit \code{f01422911630b1a6caee4f62529417d662810e46} with source and binary SHA-256 checksums. The convergence log records that 41 of 42 runs reached the iteration cap. Those facts should appear in the main methods and repository manifest, not only in review notes.
-
-The following checks are required before comparative modeling:
-
-\begin{itemize}
-\item Rebuild the full pipeline from raw text in a clean environment and compare row counts, vocabulary hashes, theta checksums, and NTR checksums.
-\item Validate that each corpus is sorted by chamber, date, sitting, and speech order; report ties and missing dates.
-\item Verify that the largest-chamber restriction is intentional and that the corrected grouped day calculation is used for every chamber-specific agenda measure.
-\item Keep chairpersons in a separate role category. Run both a substantive sequence that excludes them before NTR and a sensitivity sequence that retains them, never mixing the resulting estimates.
-\item Preserve an immutable analysis manifest containing code commit, corpus hash, parameter values, random seed, host, compiler, and package versions.
-\end{itemize}
-
-\subsection{External institutional measures}
-
-The next data expansion should link each country-year to V-Dem's versioned measures of legislative constraints, respect for counterarguments, and related democratic institutions. V-Dem v16 was released in March 2026 and supplies versioned codebooks and machine-readable data [6]. The linkage should be lagged and descriptive, with country-specific measurement checks. Use of a single expert-coded index as a ground truth would be inappropriate; recent work on measuring democratic backsliding emphasizes triangulation and construct validity [7].
-
-For parliamentary mechanisms, add country-specific or cross-national measures where available: opposition speaking shares, government bill share, amendment success, committee access, party counts and fragmentation, agenda concentration, and parliamentary election timing. Do not infer these solely from topic models. The agenda should be measured from formal bill or item metadata when available, and from text only as a validated fallback.
-
-\section{Analysis design}
+We retain speeches of at least 50 modeled tokens, remove undated speech and
+chairpersons \emph{before} constructing neighborhoods, and use 100-topic
+temporal LDA models. Corpus group labels have heterogeneous meanings---chamber,
+legislative term, or proceeding type---so all groups are retained by default and
+context windows never cross group boundaries. This avoids selecting one
+Austrian term or Belgian committee merely because it has the largest label.
+The full corpus inventory and selection counts appear in Appendix~\ref{app:data}.
 
 \subsection{Estimands}
 
-Every table should identify one of three estimands:
+In plain language, each focal speech receives three scores. Novelty is its
+average topic distance from the preceding 36 speeches. Transience is its
+average distance from the following 36. Resonance is novelty minus transience.
+For example, suppose a finance proposal differs from the prior debate. If the
+next speeches also discuss its finance topics, its transience is lower than its
+novelty and its resonance is positive. If debate immediately returns to
+unrelated business, it remains distant from what follows and has little or
+negative resonance. The regression slope \g{} summarizes across speeches
+whether higher novelty tends to accompany higher resonance.
 
-\begin{enumerate}
-\item $\g_{all,full}$: the slope on the full chronologically ordered sequence, retaining all roles;
-\item $\g_{NC,full}$: the slope on the chronologically ordered sequence after removing chairs before NTR;
-\item $\g_{NC,local}$: the same non-chair population estimated separately within each era.
-\end{enumerate}
+Let $\theta_i$ denote speech $i$'s topic distribution and $D_{KL}$ use base-2
+logs. For a symmetric window of $w=36$ speeches within a group,
+\begin{align}
+N_i &= \frac{1}{w}\sum_{j=i-w}^{i-1}D_{KL}(\theta_i\Vert\theta_j),\\
+T_i &= \frac{1}{w}\sum_{j=i+1}^{i+w}D_{KL}(\theta_i\Vert\theta_j),\\
+R_i &= N_i-T_i, \qquad
+\g=\frac{\operatorname{Cov}(N_i,R_i)}{\operatorname{Var}(N_i)}.
+\end{align}
+Because $R_i$ contains $N_i$, and because same-day speeches share composition,
+raw \g{} is not by itself evidence of response. We report two matched
+order-premium contrasts:
+\begin{align}
+\Dw &= \g_{obs}-E[\g_{\text{shuffle speech within group--day}}],\\
+\Dd &= \g_{obs}-E[\g_{\text{shuffle intact days within group--year}}].
+\end{align}
+The first null preserves the set of speeches in every day and destroys only
+their internal order. Thus $\Dw>0$ means that the novelty--resonance slope is
+larger in published within-day order than in randomized same-day order. The
+second preserves each day's content and internal order but destroys its place
+in annual chronology. Thus $\Dd<0$ means that the slope is smaller in observed
+day order than when the same intact days are randomly arranged. We use 500 and 250 permutations respectively,
+with independent random streams and exact plus-one one-sided $p$-values.
+Annual statistics use full-sequence neighborhoods. Candidate years require 300
+raw retained speeches; cells with fewer than 300 complete-window observations
+after group-boundary trimming are excluded before panel analysis.
 
-The primary effect is $\Delta_{order}=\g_{NC,full}-E[\g_{NC,perm}]$, where the permutation preserves the sequence of days and permutes speech order within each day. This is a design-based contrast, not a proof that sequence is the only causal mechanism. It leaves intact day-level agenda mixtures, speech-length distributions, and any topic structure within days. A complementary null should permute full sitting blocks across a restricted window to test sensitivity to day boundaries.
+Inference across systems is descriptive and equal-weighted. We report counts,
+medians, and a system bootstrap rather than treating millions of speeches as
+independent cross-national evidence. Appendix~\ref{app:methods} gives the
+complete algorithm, input hashes, validation invariants, and sensitivity grid.
 
-\subsection{Uncertainty and dependence}
+\section{The two-timescale sequence pattern}
 
-The current moving-block bootstrap is an improvement, but blocks must be drawn within era, chamber, and role-defined sequence. Recomputing NTR inside each replicate is essential. Use block lengths tied to the empirical autocorrelation range and report sensitivity, for example 180, 720, and 2,880 speeches. Add a speaker-cluster bootstrap or a two-way resampling design where speaker recurrence is substantial. Report effective numbers of days, speeches, and speakers; a nominal sample size in the tens of thousands does not imply independent observations.
+Figure~\ref{fig:timescales} plots the two order-dependent components for the
+\SystemCount{} de-duplicated systems. \Dw{} is positive in
+\LocalPositiveCorpora{} of \CorpusCount{} corpora and exceeds its permutation
+null at $p\leq .05$ in \LocalSignificantCorpora{}. Across primary systems, its
+median is \LocalMedian{} (system bootstrap 95\% interval
+[\LocalMedianLo{}, \LocalMedianHi{}]). Thus, holding fixed which speeches occur
+on each day, published adjacency produces a larger slope than random same-day
+adjacency.
 
-For pairwise era comparisons, generate the contrast within each bootstrap replicate and report the percentile or studentized interval for $\Delta_{e_1,e_2}$. Do not infer a pairwise test from two non-overlapping marginal intervals. Correct the family of era contrasts with a pre-specified procedure, or state that the contrasts are exploratory.
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.78\textwidth]{figures/comparative_timescales.pdf}
+\caption{Two order-dependent components of novelty--resonance in the frozen
+primary-system sample. Circles compare observed order with speech shuffles
+within sitting day; triangles compare it with shuffles of intact days within
+year. Lines join two estimands for the same parliament, not confidence
+intervals. Corpus-level permutation tail probabilities and the complete
+inventory are in Appendix~\ref{app:data}.}
+\label{fig:timescales}
+\end{figure*}
 
-\subsection{Topic-model and preprocessing sensitivity}
+The raw slope is not the result. At the median, \MechanicalShare\% of raw \g{}
+is reproduced after within-day order is destroyed. The order-dependent excess
+is real, but raw levels substantially reflect the covariance structure of the
+sitting-day mixture.
 
-The convergence issue requires a sensitivity grid, not just a disclosure. Refit a small, representative set of corpora under: multiple topic counts; multiple random seeds; converged and capped runs; vocabulary thresholds; minimum speech lengths; and lemmatized versus surface-form text where the language permits it. For each specification, report theta similarity, held-out predictive fit or another transparent diagnostic, convergence status, and the distribution of $\Delta_{order}$.
+The day-order component has a different sign. \Dd{} is negative in
+\DayNegativeCorpora{} corpora and has an exact lower-tail $p\leq .05$ in
+\DayNegativeSignificantCorpora{}. Its median across primary systems is
+\DayMedian{} (system-bootstrap 95\% interval
+[\DayMedianLo{}, \DayMedianHi{}]). In other words, the novelty--resonance slope
+is usually lower when intact days remain in observed chronological order than
+when those days are randomly reordered within year. Scheduled closure of one
+policy episode before another begins could generate this day-order attenuation;
+so could calendar cycles, bill batching, party strategy, changing day
+composition, or transcript grouping. What generalizes is the opposite sign of
+the two order contrasts, not a common rank order or a demonstrated mechanism.
 
-The existing preprocessing uses tokenization and stopword filtering but does not provide a cross-language lemmatization sensitivity. This is not automatically wrong: lemmatization can erase politically meaningful morphology. It does mean that the paper must show whether the result is robust to a defensible alternative for each language family. Speaker clustering should be used to test whether repeated speakers or speech templates drive the association.
+Three design features make this result stronger than a pooled correlation.
+First, each null is matched to the same speeches and topic model as its observed
+value. Second, the pattern is reproduced in non-primary corpora for countries
+that appear twice. Third, a 12-corpus grid varies speech window
+($w=12,36,72$), minimum length (20, 50, 100, 200 tokens), and bootstrap block
+length; Appendix~\ref{app:sensitivity} reports where magnitude or sign changes.
 
-\subsection{Event and change-point analysis}
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.92\textwidth]{figures/political_stress_tests.pdf}
+\caption{Political stress tests. Left: equal-system mean changes during the
+COVID-19 window with system-bootstrap 95\% intervals. Right: annual
+first-difference associations with V-Dem indicators, year fixed effects, and
+country-clustered 95\% intervals. These are descriptive diagnostics, not causal
+effects.}
+\label{fig:stress}
+\end{figure*}
 
-Treat crises, elections, government changes, and constitutional episodes as event strata, not merely as era labels. Estimate whether $\Delta_{order}$ changes at pre-registered institutional events, using change-point methods only after inspecting the data-generating process. A useful sequence is: event study around election or government-change dates; interrupted time-series or local-level model where the timing is credible; then a descriptive comparison to V-Dem legislative-constraint measures. Avoid post hoc era boundaries selected because they maximize the visual gradient.
+\section{Political stress across scales}
 
-\section{Computational execution and reproducibility}
+The architecture suggests a political prediction weaker and more defensible
+than a universal decline: stress may alter the two scales differently. COVID-19
+is a common temporal shock, not a randomized treatment. We compare each eligible
+system's mean in 2020--2021 with its 2017--2019 mean, requiring two pre-crisis
+years and one crisis year. Among \PandemicSystemN{} systems, mean \Dw{} changed
+by \PandemicLocalChange{} [\PandemicLocalLo{}, \PandemicLocalHi{}], while mean
+\Dd{} changed by \PandemicDayChange{} [\PandemicDayLo{}, \PandemicDayHi{}].
+Country-aggregated sensitivity prevents Spain's four legislatures from
+receiving extra national weight. These estimates describe a shared period
+contrast; they do not identify the effect of emergency law.
+The shift is concentrated at the slower scale: the within-day order interval
+spans zero, whereas the day-order premium becomes more negative. Stronger agenda
+segmentation during crisis is one explanation, but changes in sitting schedules,
+debate composition, remote procedure, or transcription could yield the same
+contrast. In a moving-boundary sensitivity, the day shift is null through 2018,
+turns negative in the 2019 window when 2020 first enters its post-period, and
+reverses in the 2021--2022 windows. This localizes the shared descriptive change
+to pandemic-year observations but cannot separate the pandemic from concurrent
+changes.
 
-ORCHARD is the preferred workhorse for the full factorial runs. The refreshed account is visible on the remote environment hosting the Google Cloud SDK, which lists the ORCHARD controller and compute pools. In this review, controller login did not complete through the available non-interactive SSH path, so the corrected pilot was run against the existing, disk-backed corpus on akdeniz. No new topic-model fitting was launched there. The final production plan is:
+For democratic backsliding, we join annual outcomes to V-Dem v16 legislative
+constraints, deliberative democracy, and electoral democracy
+\cite{vdem2026}. We average multiple legislatures within country-year, take only
+consecutive-year first differences, include year fixed effects, and cluster
+uncertainty by country. Figure~\ref{fig:stress} reports change in each cognitive
+component per 0.1-point institutional change. Of \VdemTestCount{} tests,
+\VdemHolmSignificant{} survive Holm correction. The key result is therefore not
+a democracy coefficient but possible \emph{decoupling}: formal institutional
+contraction need not extinguish the local response structure of floor speech.
+That possibility accords with contemporary backsliding, in which legislatures
+can remain active while executive control expands \cite{waldner2018,little2024}.
+Appendix~\ref{app:stress} displays the annual trajectories for Greece, Hungary,
+Poland, Turkey, and Ukraine with historically dated markers but no fitted breaks.
 
-\begin{enumerate}
-\item Stage the immutable corpus snapshot and vendored binaries on the ORCHARD shared filesystem.
-\item Run deterministic integrity checks and a 2--3 corpus pilot.
-\item Run the full corrected NTR/null/bootstrap grid as array jobs, writing one manifest and one result file per corpus/specification.
-\item Aggregate only from manifest-validated files; retain failed, capped, and incomplete jobs in an audit table.
-\item Render tables and figures from the aggregate outputs in a clean LaTeX build directory.
-\end{enumerate}
+This null or heterogeneous institutional linkage is substantively informative.
+It undercuts the shortcut of treating \g{} or \Dw{} as a scalar democracy index.
+Backsliding may instead appear in \emph{who} receives uptake, which agenda
+boundaries become impermeable, and whether opposition innovations reach later
+government speech. Those directed mechanisms are hidden by an aggregate slope.
 
-The most valuable computational use of additional cores is not an unbounded expansion of countries. It is the crossed sensitivity design: role population $\times$ window $\times$ min-length $\times$ null $\times$ block length $\times$ topic specification. This directly measures how much uncertainty is methodological.
+\section{What the measures do---and do not---show}
 
-\section{Publication plan and decision rules}
+The broad regularity supports a cognitive-level claim: parliamentary systems
+possess a reproducible temporal organization that is not reducible to topic
+composition. It does not establish collective intelligence, persuasion,
+reason-giving, policy learning, or democratic quality. Positive \Dw{} needs no
+direct speaker response: question--answer adjacency, procedural turn taking,
+preassigned speaker lists, party scripts, agenda-item clustering, or editorial
+ordering can all make neighboring speeches topically dependent. Negative
+\Dd{} does not measure the similarity of each adjacent pair of days or recover
+formal agenda segments. It likewise needs no deliberate suppression: scheduled topic closure,
+recess and calendar cycles, bill batching, changes in day length or composition,
+and source-specific day grouping can make observed day order differ from random
+order. A rebuttal can have positive resonance, while efficient scheduling can
+produce attenuation. Normative evaluation requires actors, institutions, and
+outcomes external to these metrics.
 
-The project is ready for a methods-forward working paper after the following gates:
+Six limitations set the boundary of inference. First, topic mixtures are
+estimated measurements, not ideas; 41 of 42 LDA runs reached the 1,000-iteration
+cap before the specified convergence threshold. The matched null conditions on
+each fitted representation, but cross-model levels remain sensitive to
+preprocessing and topic specification \cite{grimmer2013,denny2018,ying2022}.
+Second, transcript conventions, speech segmentation, and role metadata vary by
+source. Third, within-day exchangeability is a diagnostic counterfactual, not a
+claim that every order was procedurally feasible. Fourth, annual crisis and
+V-Dem analyses are short, unbalanced panels with measurement error on both
+sides. Fifth, the present statistic is undirected: it cannot distinguish
+government uptake from opposition uptake or one speaker's influence from
+agenda-induced repetition. Sixth, the archive is Europe-heavy and date spans
+differ; it is neither a random sample of legislatures nor of historical eras.
 
-\begin{itemize}
-\item \textbf{Gate 1:} all observed and null estimates use exactly matched populations and sequence definitions;
-\item \textbf{Gate 2:} every reported contrast has a directly computed interval or randomization probability;
-\item \textbf{Gate 3:} LDA convergence, topic count, vocabulary, language, and minimum length are sensitivity dimensions;
-\item \textbf{Gate 4:} metadata for chairs, chambers, parties, speakers, and dates are independently spot-validated;
-\item \textbf{Gate 5:} the central result replicates in held-out corpora and under at least one alternative topic representation;
-\item \textbf{Gate 6:} institutional correlates are framed as external validation or association, with no causal language absent a design that supports it.
-\end{itemize}
+These limits motivate, rather than erase, the result. A broadly positive
+within-day contrast and a usually negative day-order contrast tell us where to
+look next, while leaving their causal interpretation open.
 
-Decision rules should be written before the final sweep. For example, call H1 supported if the matched randomization interval for $\Delta_{order}$ excludes zero in a pre-specified majority of adequately powered corpus-era cells and the sign is stable across role, window, and topic specifications. Call H2 supported only if heterogeneity persists after those controls. If those conditions fail, the result remains a valuable negative or measurement-boundary result: raw novelty--resonance gradients are largely explainable by sequence-independent context.
+\newpage
+\balance
+\section{A cumulative research program}
 
-\section{Bottom line}
+The next study should replace the aggregate order contrast with a directed, preregistered
+design. It will (1) validate party, government/opposition, speaker, and agenda
+metadata country by country; (2) estimate who introduces novelty and which
+actors subsequently reduce its transience; (3) align day boundaries with bills,
+questions, committees, and emergency decrees; and (4) exploit dated changes in
+standing orders, agenda rights, and executive authority. The estimand of
+greatest political interest is not whether within-day dependence exists, but whether
+opposition-originating novelty enters later government discourse when
+legislative constraints weaken.
 
-Claude's fixes corrected the project's rhetoric but not all of its statistical plumbing. The strongest remaining contribution is to make the plumbing the contribution. The corrected Greek pilot shows why: a large raw $\g$ can coexist with a much smaller, positive order-dependent excess, and a chair correction can change both levels and interpretation. Turkey's retraction is evidence that the design is doing useful work, not a failure of the project.
+A held-out Japanese Diet corpus---3.18 million parsed speeches from 1947--1965,
+with CJK tokenization validated but no accepted topic model---offers a demanding
+out-of-sample test. Multilingual embedding and alternative topic-model
+representations should be required to reproduce the two-scale sign pattern
+before country rankings are attempted. Finally, text should be linked to
+amendment success, oversight responses, and policy correction. Those outcomes
+can determine when the observed order contrasts reflect institutional learning
+rather than mere coordination.
 
-The appropriate next paper is therefore not ``parliamentary vitality declined.'' It is a careful comparative study of how much novelty becomes resonant beyond local agenda structure, how that quantity is measured across institutions and languages, and whether it aligns with independently observed changes in parliamentary contestation. If the full null sweep preserves a positive excess, the project will have a credible empirical foundation for a political-science contribution. If the excess mostly disappears, the project will still have established an important boundary condition on importing the French-Revolution result into modern comparative legislatures.
+\section{Conclusion}
 
-\begin{thebibliography}{99}
-\bibitem{barron2018}
-David N. Barron, Eric M. H. B. et al. (2018). ``Individuals, groups, and the evolution of ideas in the French Revolution.'' \emph{Proceedings of the National Academy of Sciences} 115(18): 4607--4612. DOI: \href{https://doi.org/10.1073/pnas.1713119115}{10.1073/pnas.1713119115}.
+Across a wide and heterogeneous parliamentary archive, observed within-day
+order strengthens the novelty--resonance slope, while observed day order usually
+attenuates it. This two-timescale sequence pattern connects distributed
+cognition to testable questions about speech and agenda power without treating
+textual dependence as institutional learning. Its strongest implication is
+architectural, not normative: neighboring contributions are organized
+differently from intact sitting days. Crisis and backsliding should therefore be
+studied as changes in the coupling between scales and actors, not as movement on
+a single textual vitality index.
 
-\bibitem{grimmer2013}
-Justin Grimmer and Brandon M. Stewart (2013). ``Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts.'' \emph{Political Analysis} 21(3): 267--297. DOI: \href{https://doi.org/10.1093/pan/mps028}{10.1093/pan/mps028}.
+\FloatBarrier
+\clearpage
+\onecolumn
+\begin{thebibliography}{99}\small
+\bibitem{barron2018} Barron, A. T. J., Huang, J., Spang, R. L., and DeDeo, S.
+2018. ``Individuals, Institutions, and Innovation in the Debates of the French
+Revolution.'' \emph{PNAS} 115(18):4607--4612.
+\href{https://doi.org/10.1073/pnas.1717729115}{doi:10.1073/pnas.1717729115}.
 
-\bibitem{gentzkow2019}
-Matthew Gentzkow, Bryan Kelly, and Matt Taddy (2019). ``Text as Data.'' \emph{Journal of Economic Literature} 57(3): 535--574. DOI: \href{https://doi.org/10.1257/jel.20181020}{10.1257/jel.20181020}.
+\bibitem{bermeo2016} Bermeo, N. 2016. ``On Democratic Backsliding.''
+\emph{Journal of Democracy} 27(1):5--19.
+\href{https://doi.org/10.1353/jod.2016.0012}{doi:10.1353/jod.2016.0012}.
 
-\bibitem{proksch2010}
-Sven-Oliver Proksch and Jonathan B. Slapin (2010). ``Position Taking in European Parliament Speeches.'' \emph{British Journal of Political Science} 40(3): 587--611. DOI: \href{https://doi.org/10.1017/S0007123409990299}{10.1017/S0007123409990299}.
+\bibitem{bolleyer2021} Bolleyer, N., and Sal\'at, O. 2021. ``Parliaments in
+Times of Crisis: COVID-19, Populism and Executive Dominance.'' \emph{West
+European Politics} 44(5--6):1103--1128.
+\href{https://doi.org/10.1080/01402382.2021.1930733}{doi:10.1080/01402382.2021.1930733}.
 
-\bibitem{proksch2015}
-Sven-Oliver Proksch and Jonathan B. Slapin (2015). \emph{The Politics of Parliamentary Debate: Parties, Rebels and Representation}. Cambridge University Press. DOI: \href{https://doi.org/10.1017/CBO9781139342673}{10.1017/CBO9781139342673}.
+\bibitem{clark1991} Clark, H. H., and Brennan, S. E. 1991. ``Grounding in
+Communication.'' In \emph{Perspectives on Socially Shared Cognition}, 127--149.
+APA.
+\href{https://doi.org/10.1037/10096-006}{doi:10.1037/10096-006}.
 
-\bibitem{vdem}
-Varieties of Democracy Institute (2026). \emph{V-Dem Dataset v16 and Codebook}. Dataset archive: \href{https://v-dem.net/data/dataset-archive/}{v-dem.net/data/dataset-archive/}.
+\bibitem{denny2018} Denny, M. J., and Spirling, A. 2018. ``Text Preprocessing
+for Unsupervised Learning.'' \emph{Political Analysis} 26(2):168--189.
+\href{https://doi.org/10.1017/pan.2017.44}{doi:10.1017/pan.2017.44}.
 
-\bibitem{backslidingmeasure}
-Andrew T. Little and Anne Meng (2024). ``Measuring Democratic Backsliding.'' \emph{PS: Political Science \& Politics} 57(2): 149--161. DOI: \href{https://doi.org/10.1017/S104909652300063X}{10.1017/S104909652300063X}.
+\bibitem{erjavec2025} Erjavec, T., et al. 2025. ``ParlaMint II: Advancing
+Comparable Parliamentary Corpora across Europe.'' \emph{Language Resources and
+Evaluation} 59:2071--2102.
+\href{https://doi.org/10.1007/s10579-024-09798-w}{doi:10.1007/s10579-024-09798-w}.
 
-\bibitem{bermeo2016}
-Nancy Bermeo (2016). ``On Democratic Backsliding.'' \emph{Journal of Democracy} 27(1): 5--19. DOI: \href{https://doi.org/10.1353/jod.2016.0012}{10.1353/jod.2016.0012}.
+\bibitem{griglio2020} Griglio, E. 2020. ``Parliamentary Oversight under the
+Covid-19 Emergency: Striving against Executive Dominance.'' \emph{Theory and
+Practice of Legislation} 8(1--2):49--70.
+\href{https://doi.org/10.1080/20508840.2020.1789935}{doi:10.1080/20508840.2020.1789935}.
 
-\bibitem{luhrmann2019}
-Anna Luehrmann and Staffan I. Lindberg (2019). ``A Third Wave of Autocratization Is Here: What Is New About It?'' \emph{Democratization} 26(7): 1095--1113. DOI: \href{https://doi.org/10.1080/13510347.2019.1582029}{10.1080/13510347.2019.1582029}.
+\bibitem{grimmer2013} Grimmer, J., and Stewart, B. M. 2013. ``Text as Data.''
+\emph{Political Analysis} 21(3):267--297.
+\href{https://doi.org/10.1093/pan/mps028}{doi:10.1093/pan/mps028}.
 
-\bibitem{vicinanza2023}
-Francesca Vicinanza, Amir Goldberg, and Manu A. Srivastava (2023). ``A deep-learning model of prescient ideas demonstrates that they emerge from the periphery.'' \emph{PNAS Nexus} 2(1): pgac275. DOI: \href{https://doi.org/10.1093/pnasnexus/pgac275}{10.1093/pnasnexus/pgac275}.
+\bibitem{hutchins1995} Hutchins, E. 1995. \emph{Cognition in the Wild}.
+Cambridge, MA: MIT Press. ISBN 9780262082310.
+
+\bibitem{konig2022} K\"onig, T., Lin, N., Lu, X., Silva, T. N., Yordanova, N.,
+and Zudenkova, G. 2022. ``Agenda Control and Timing of Bill Initiation.''
+\emph{American Political Science Review} 116(1):231--248.
+\href{https://doi.org/10.1017/S0003055421000897}{doi:10.1017/S0003055421000897}.
+
+\bibitem{konig2023} K\"onig, T., Lin, N., and Silva, T. N. 2023. ``Government
+Dominance and the Role of Opposition in Parliamentary Democracies.''
+\emph{European Journal of Political Research} 62(2):594--611.
+\href{https://doi.org/10.1111/1475-6765.12525}{doi:10.1111/1475-6765.12525}.
+
+\bibitem{little2024} Little, A. T., and Meng, A. 2024. ``Measuring Democratic
+Backsliding.'' \emph{PS: Political Science \& Politics} 57(2):149--161.
+\href{https://doi.org/10.1017/S104909652300063X}{doi:10.1017/S104909652300063X}.
+
+\bibitem{louwerse2021} Louwerse, T., Sieberer, U., Tuttnauer, O., and Andeweg,
+R. B. 2021. ``Opposition in Times of Crisis: COVID-19 in Parliamentary
+Debates.'' \emph{West European Politics} 44(5--6):1025--1051.
+\href{https://doi.org/10.1080/01402382.2021.1886519}{doi:10.1080/01402382.2021.1886519}.
+
+\bibitem{luhrmann2019} L\"uhrmann, A., and Lindberg, S. I. 2019. ``A Third Wave
+of Autocratization Is Here.'' \emph{Democratization} 26(7):1095--1113.
+\href{https://doi.org/10.1080/13510347.2019.1582029}{doi:10.1080/13510347.2019.1582029}.
+
+\bibitem{mansbridge2012} Mansbridge, J., Bohman, J., Chambers, S., Christiano,
+T., Fung, A., Parkinson, J., Thompson, D. F., and Warren, M. E. 2012. ``A
+Systemic Approach to Deliberative Democracy.'' In \emph{Deliberative Systems},
+1--26. Cambridge University Press.
+\href{https://doi.org/10.1017/CBO9781139178914.002}{doi:10.1017/CBO9781139178914.002}.
+
+\bibitem{pickering2004} Pickering, M. J., and Garrod, S. 2004. ``Toward a
+Mechanistic Psychology of Dialogue.'' \emph{Behavioral and Brain Sciences}
+27(2):169--225.
+\href{https://doi.org/10.1017/S0140525X04000056}{doi:10.1017/S0140525X04000056}.
+
+\bibitem{proksch2012} Proksch, S.-O., and Slapin, J. B. 2012. ``Institutional
+Foundations of Legislative Speech.'' \emph{American Journal of Political
+Science} 56(3):520--537.
+\href{https://doi.org/10.1111/j.1540-5907.2011.00565.x}{doi:10.1111/j.1540-5907.2011.00565.x}.
+
+\bibitem{proksch2015} Proksch, S.-O., and Slapin, J. B. 2015. \emph{The
+Politics of Parliamentary Debate}. Cambridge University Press.
+\href{https://doi.org/10.1017/CBO9781139680752}{doi:10.1017/CBO9781139680752}.
+
+\bibitem{rauh2020} Rauh, C., and Schwalbach, J. 2020. \emph{The ParlSpeech V2
+Data Set}. Harvard Dataverse.
+\href{https://doi.org/10.7910/DVN/L4OAKN}{doi:10.7910/DVN/L4OAKN}.
+
+\bibitem{vdem2026} Coppedge, M., et al. 2026. \emph{V-Dem Country-Year Dataset
+v16}. Varieties of Democracy Project.
+\href{https://doi.org/10.23696/vdemds26}{doi:10.23696/vdemds26}.
+
+\bibitem{waldner2018} Waldner, D., and Lust, E. 2018. ``Unwelcome Change:
+Coming to Terms with Democratic Backsliding.'' \emph{Annual Review of Political
+Science} 21:93--113.
+\href{https://doi.org/10.1146/annurev-polisci-050517-114628}{doi:10.1146/annurev-polisci-050517-114628}.
+
+\bibitem{ying2022} Ying, L., Montgomery, J. M., and Stewart, B. M. 2022.
+``Topics, Concepts, and Measurement.'' \emph{Political Analysis} 30(4):570--589.
+\href{https://doi.org/10.1017/pan.2021.33}{doi:10.1017/pan.2021.33}.
+
+\bibitem{zacks2007} Zacks, J. M., Speer, N. K., Swallow, K. M., Braver, T. S.,
+and Reynolds, J. R. 2007. ``Event Perception: A Mind--Brain Perspective.''
+\emph{Psychological Bulletin} 133(2):273--293.
+\href{https://doi.org/10.1037/0033-2909.133.2.273}{doi:10.1037/0033-2909.133.2.273}.
 \end{thebibliography}
+
+\appendix
+\section{Corpus inventory and provenance}\label{app:data}
+
+The corpus table records the exact analysis population after the 50-token,
+date, role, and group rules. ``Primary'' marks the frozen one-source-per-system
+crosswalk used for system-level summaries. Non-primary rows are genuine
+replications but are not independent country observations. The source archive,
+parser, license, and retrieval log are recorded in \texttt{PROVENANCE.md};
+analytical input hashes are frozen in the per-result JSON manifests.
+The raw archive also contains unmodeled Australian, Canadian, US, Russian, and
+other collections. Acquisition alone does not admit a corpus: each extension
+must pass the same ID, chamber, sequence, topic-model, and null validation.
+Redistribution remains governed by each source license; no transcript text is
+redistributed through Git.
+
+\begingroup\scriptsize\setlength{\tabcolsep}{3pt}
+\IfFileExists{tables/corpus_inventory.tex}{\input{tables/corpus_inventory.tex}}{
+Inventory table generated after validation.}
+\endgroup
+
+\section{Estimator, randomization, and validation}\label{app:methods}
+
+For every retained group, the implementation computes KL novelty and transience
+with cumulative log-topic sums. Edge speeches lacking a complete past or future
+window are excluded from the slope. Group-level NTR vectors are pooled only
+after construction; no neighborhood crosses a chamber, term, or proceeding
+label. Within-day permutations reassign speeches only among positions sharing
+the same group and ISO date. Day permutations move complete group--date blocks
+only among positions in the same group and calendar year. The two random
+streams are spawned independently from seed 20260801.
+
+The fail-closed validator requires exactly \CorpusCount{} manifests; the frozen
+script and dependency hashes; 500 within-day and 250 day permutations; complete
+input SHA-256 values; the Commons target for GB and all-group scope elsewhere;
+zero within-group date reversals; matching annual-year lists; valid plus-one
+$p$-values for estimable cells; explicit zero-replicate markers for
+complete-window-ineligible annual cells; and both premium identities to
+numerical precision. Deterministic
+unit tests verify that neither randomization crosses group, date, or year cells
+and that annual statistics and exact $p$-values have the intended meaning.
+
+\section{Specification and temporal sensitivity}\label{app:sensitivity}
+
+The broad design fixes $K=100$, $w=36$, and a 50-token threshold before
+cross-system synthesis. A focal 12-corpus production grid varies $w$ over
+12, 36, and 72 speeches and minimum length over 20, 50, 100, and 200 tokens,
+with 1,000 within-day permutations, 500 day permutations, and 500
+boundary-safe moving-block bootstrap replicates per cell. NTR is recomputed
+inside each sampled block and only complete-window interiors are pooled, so
+bootstrap joins never create fictitious neighbors. The analysis keeps
+full-context randomization estimands separate from era-local bootstrap
+estimands.
+
+\IfFileExists{tables/specification_stability.tex}{
+\begin{table}[ht]\centering\scriptsize
+\caption{Specification stability of first-to-last-era changes in the
+within-day premium.}
+\input{tables/specification_stability.tex}
+\end{table}}{}
+
+\section{Political-stress models}\label{app:stress}
+
+COVID comparisons are paired within primary parliamentary system. The
+pre-period is the system mean over 2017--2019 and the crisis period the mean over
+2020--2021; eligibility requires at least two pre years and one crisis year.
+Intervals resample systems 20,000 times. Wilcoxon and sign tests are reported
+alongside mean changes. A sensitivity first averages legislatures to country,
+removing the extra national weight otherwise assigned to Spain.
+
+The moving-boundary diagnostic applies that same three-year-pre/two-year-post
+rule to each boundary from 2015 through 2022. Its windows overlap and its
+eligible sample changes, so it diagnoses pretrends and temporal localization
+rather than constituting a multiple event study. The displayed Wilcoxon
+$p$-values are unadjusted descriptive diagnostics, not eight independent tests.
+
+\begin{table}[ht]\centering\scriptsize
+\caption{Moving-boundary sensitivity for the common-shock comparison.}
+\resizebox{\textwidth}{!}{\IfFileExists{tables/boundary_sensitivity.tex}{
+\input{tables/boundary_sensitivity.tex}}{Generated after validation.}}
+\end{table}
+
+V-Dem models first average all primary legislatures within country-year. For
+outcome $Y$, indicator $V$, country $c$, and year $t$, the fitted diagnostic is
+\[
+ \Delta Y_{ct}=\beta\Delta V_{ct}+\alpha_t+\varepsilon_{ct},
+\]
+using only consecutive years, year fixed effects, and country-clustered standard
+errors. Each model uses 507 consecutive changes from 30 countries. Coefficients
+are scaled to a 0.1-point V-Dem change and the six tests are Holm-adjusted.
+Threshold-based contractions of .025, .05, and .10 are retained
+as exploratory sensitivity, not as discovered ``events.''
+
+Figure~\ref{fig:cases} keeps five politically important trajectories visible
+rather than allowing the pooled model to erase them. Event labels mark timing
+only. They are not fitted breakpoints, and the panels should be read as a map
+for case-specific institutional research.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.82\textwidth]{figures/case_trajectories.pdf}
+\caption{Descriptive annual trajectories in crisis and backsliding cases. The
+dashed grey series is V-Dem's legislative-constraints index on a separate
+0--1 axis. Vertical labels are historical markers, not treatment assignments.}
+\label{fig:cases}
+\end{figure}
+
+\begin{table}[ht]\centering\scriptsize
+\caption{Common-shock and institutional-change diagnostics.}
+\resizebox{\textwidth}{!}{\IfFileExists{tables/stress_results.tex}{
+\input{tables/stress_results.tex}}{Generated after validation.}}
+\end{table}
+
+\section{Convergence, measurement, and scope}
+
+The temporal-LDA executable, source, commit, and binary checksums are vendored.
+Forty-one of 42 fitted models reached the 1,000-iteration cap without satisfying
+the requested $10^{-6}$ convergence rule. This is reported as model uncertainty,
+not silently converted into success. The sequence tests remain informative
+conditional on each fitted representation because observed and randomized
+statistics share the same $\theta$, but model-to-model levels and rankings do
+not acquire cross-lingual validity from that conditioning. Required robustness
+work includes reruns at multiple seeds and topic counts, lemmatization and
+tokenization sensitivity, and a multilingual embedding representation that
+does not inherit LDA's convergence criterion.
+
+The design also conditions on transcript order. Interruptions, applause,
+simultaneous speech, unpublished remarks, and editorial segmentation can alter
+the spoken interaction. Exact agenda-item identifiers are not yet harmonized.
+The day null consequently estimates chronology in the published institutional
+record, which is substantively important but not identical to real-time
+psychological processing.
+
+\section{\hspace{.25em}Concrete next research steps}\label{app:next}
+
+\begin{enumerate}
+\item \textbf{Directed uptake.} Validate speaker and party IDs against official
+membership lists; classify government, coalition, opposition, chair, and
+minister roles by date. Estimate source-to-recipient resonance networks and
+pre-register opposition-to-government uptake as the primary outcome.
+\item \textbf{Institutional boundaries.} Recover agenda item, bill, question,
+committee, and procedural-stage IDs. Compare statistical event boundaries with
+formal boundaries and estimate whether government agenda rights increase
+cross-item segmentation.
+\item \textbf{Causal shocks.} Build a dated register of standing-order reforms,
+emergency decrees, opposition boycotts, committee-power changes, and remote
+sitting rules. Use interrupted time series or matched difference-in-differences
+only where parallel pre-trends and unaffected comparison chambers are credible.
+\item \textbf{Backsliding mechanism.} Replace generic democracy-score
+correlations with tests of legislative constraint loss: does opposition novelty
+still receive immediate rebuttal but fail to propagate into later government
+or bill language? Separate floor exclusion from agenda displacement.
+\item \textbf{Representation robustness.} Refit multiple topic counts and
+seeds; add lemmatized, sentence-transformer, and dynamic-embedding pipelines;
+require sign replication for both premiums. Finish the held-out Japanese model
+on ORCHARD and test each Diet chamber separately.
+\item \textbf{External outcomes.} Link uptake to amendment adoption, ministerial
+answers, oversight corrections, bill revision, and policy reversal. Only these
+outcomes can distinguish coordinated repetition from useful institutional
+learning.
+\end{enumerate}
+
+\section{Reproducibility statement}
+
+Code, frozen crosswalks, small derived results, claim audits, LaTeX sources, and
+the verified PDF are version-controlled. Raw and modeled payloads remain outside
+Git on the authoritative akdeniz store; a resumable Mac copy is incomplete.
+Every analytical JSON records arguments, seed, script and dependency
+hashes, input sizes, modification times, and hashes. The final build is accepted
+only after unit tests, fail-closed result validation, a clean LaTeX warning
+audit, text extraction, page-count checks, and visual inspection of every
+rendered page.
 
 \end{document}

@@ -1,0 +1,64 @@
+{
+  "created_utc": "2026-08-01T16:33:54.154428+00:00",
+  "args": {
+    "cc": "GB",
+    "base": "/project/community/sdedeo/ALL_PARL",
+    "minlen": 50,
+    "w": 36,
+    "nperm": 1000,
+    "nperm_dayblocks": 500,
+    "nboot": 500,
+    "blocklen": 720,
+    "seed": 20260801,
+    "chamber": "commons",
+    "outdir": "/project/community/sdedeo/ALL_PARL/results_robust_v31_uk",
+    "hash_inputs": true
+  },
+  "dataset": {
+    "main": "commons",
+    "n_raw": 624127,
+    "n_keep": 93216,
+    "chair_share": 0.012111654651561964,
+    "missing_date_count": 0,
+    "date_backsteps": 0
+  },
+  "script": {
+    "path": "/project/community/sdedeo/ALL_PARL/code/research_robust_v31.py",
+    "size": 15879,
+    "mtime_ns": 1785601319116549158,
+    "sha256": "9d57312c2cebc43a981bba44b152f797d15dd286890329a3a00188d975d66654"
+  },
+  "bootstrap_method": "overlapping moving blocks sampled within era; NTR computed separately per block and only complete-window interiors pooled",
+  "inputs": [
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/GB/documents.txt",
+      "size": 170611477,
+      "mtime_ns": 1785598084430141625,
+      "sha256": "60fac84a1e477b39b8608702b1b96a162341e0a129a90a10750159c52761e245"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/GB/speech_ids.txt",
+      "size": 22492497,
+      "mtime_ns": 1785598086759018002,
+      "sha256": "2dff6335647614bd339124a5d225913392ced50e29e55e782f7be2e87e9574bc"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/GB/speech_groups.txt",
+      "size": 4615400,
+      "mtime_ns": 1785598087439690206,
+      "sha256": "b4caca7864d03f7f269d71676780872e35c33e7d6fc075f240da28079b3ff3bb"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/GB/analysis_metadata.tsv.gz",
+      "size": 6764063,
+      "mtime_ns": 1785598088349681073,
+      "sha256": "cbc3674c0a71a3f9f1f468887cbf64aec5cb191c63ad2bd31400bf20580d4708"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/results/GB/lda/theta.txt",
+      "size": 1542965230,
+      "mtime_ns": 1785598229846449877,
+      "sha256": "076d4a698d2842549dfae0d69fd2d3633816bc3a7ff0933b5388cbb33781eaa4"
+    }
+  ]
+}

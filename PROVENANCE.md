@@ -1,8 +1,13 @@
 # ALL_PARL — Data Provenance
 
-All raw data retrieved 2026-07-31 (UTC-4) onto akdeniz.lan.cmu.edu unless noted.
-Bulk storage: /mnt/constantinople/simon/ALL_PARL/{corpora,results} (symlinked from
-~/ALL_PARL/). Download/processing logs: akdeniz:~/ALL_PARL/logs/. Retrieval scripts:
+All raw data were retrieved beginning 2026-07-31 (UTC-4) onto
+akdeniz.lan.cmu.edu unless noted. The source trees are
+`/mnt/constantinople/simon/ALL_PARL/{corpora,results}` (symlinked from
+`~/ALL_PARL/`), with download and processing logs in `~/ALL_PARL/logs/`.
+A resumable transfer to the local Mac exists under `corpora/` and `results/`,
+but was paused before byte-complete certification; akdeniz remains the
+authoritative bulk store. The payloads are excluded from Git. Analytical input
+hashes are frozen in the per-result JSON manifests. Retrieval scripts:
 code/download_*.sh, code/harvest_*.py (this repo). Processing: code/parse_*.py,
 code/preprocess.py (vocab 10k, max-df 0.4, stopwords-iso lists, min 5 tokens),
 code/temporal-lda @ github.com/simon-dedeo/temporal-lda (K=100, iters=1000, seed=42,
@@ -43,8 +48,11 @@ code/ntr_days.py (calendar windows).
 
 ### Harvested from official APIs (corpora/JP/raw, corpora/ZA/raw)
 - JP: Kokkai Kaigiroku API (kokkai.ndl.go.jp/api/speech), National Diet Library,
-  1947-05→present, JSON, monthly shards; harvester code/harvest_kokkai.py, 2s/request
-  politeness; NDL terms: free reuse with citation. Harvest window began 2026-07-31.
+  1947-05--1965-03, JSON, 214 monthly shards; harvester
+  `code/harvest_kokkai.py`, 2s/request politeness; NDL terms: free reuse with
+  citation. The held-out build contains 3,179,360 parsed speeches and 2,928,013
+  aligned modeled documents, but no accepted topic model or NTR output. See
+  `notes/JAPAN_PROVENANCE.md` and `data/derived/japan/preprocess_validation.json`.
 - ZA: PMG API (api.pmg.org.za/hansard/), Parliamentary Monitoring Group, CC BY 3.0 ZA,
   2,537 plenary records (~2000s–2026-06); code/harvest_pmg_za.py, completed 2026-07-31.
 

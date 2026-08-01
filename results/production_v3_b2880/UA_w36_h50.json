@@ -1,0 +1,63 @@
+{
+  "created_utc": "2026-08-01T16:15:05.737411+00:00",
+  "args": {
+    "cc": "UA",
+    "base": "/project/community/sdedeo/ALL_PARL",
+    "minlen": 50,
+    "w": 36,
+    "nperm": 100,
+    "nperm_dayblocks": 100,
+    "nboot": 500,
+    "blocklen": 2880,
+    "seed": 20260801,
+    "outdir": "/project/community/sdedeo/ALL_PARL/results_robust_v3_b2880",
+    "hash_inputs": true
+  },
+  "dataset": {
+    "main": "m",
+    "n_raw": 339472,
+    "n_keep": 156846,
+    "chair_share": 0.18847787001262384,
+    "missing_date_count": 0,
+    "date_backsteps": 0
+  },
+  "script": {
+    "path": "/project/community/sdedeo/ALL_PARL/code/research_robust_v3.py",
+    "size": 15519,
+    "mtime_ns": 1785598028068902605,
+    "sha256": "b7c5d757d31dbf7bef8e0fe63308923938bc69a9c140547ce284bd067a740be8"
+  },
+  "bootstrap_method": "overlapping moving blocks sampled within era; NTR computed separately per block and only complete-window interiors pooled",
+  "inputs": [
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/UA/documents.txt",
+      "size": 99636071,
+      "mtime_ns": 1785597730351169365,
+      "sha256": "d5977db3ceb39ad185a424a930a8e8fb7b9e199f353f91b7c0b6aa629934b4c7"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/UA/speech_ids.txt",
+      "size": 10671580,
+      "mtime_ns": 1785597731582109934,
+      "sha256": "580095329b52717ea4c1eae718e1c3b6e88ca82e1ce1252da1fdcc93352b02dc"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/UA/speech_groups.txt",
+      "size": 678944,
+      "mtime_ns": 1785597731865077040,
+      "sha256": "abf2ebee21b7ff1993dd5775a202eb664f0cd0310576dae5c8cd3e89813643a7"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/UA/analysis_metadata.tsv.gz",
+      "size": 4148486,
+      "mtime_ns": 1785597732465276354,
+      "sha256": "d64ef02a6c8faacacf2ee793c737a733840d8d240b4f4fdf0cbb01b5cbcb9c67"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/results/UA/lda/theta.txt",
+      "size": 834174280,
+      "mtime_ns": 1785597807468128291,
+      "sha256": "2d4b6334e6b3daf3df5da37674e66e38a9c30aa886d44920572c71eb8fd5da0e"
+    }
+  ]
+}

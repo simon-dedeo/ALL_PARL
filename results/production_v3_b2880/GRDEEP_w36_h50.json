@@ -1,0 +1,63 @@
+{
+  "created_utc": "2026-08-01T16:13:32.695632+00:00",
+  "args": {
+    "cc": "GRDEEP",
+    "base": "/project/community/sdedeo/ALL_PARL",
+    "minlen": 50,
+    "w": 36,
+    "nperm": 100,
+    "nperm_dayblocks": 100,
+    "nboot": 500,
+    "blocklen": 2880,
+    "seed": 20260801,
+    "outdir": "/project/community/sdedeo/ALL_PARL/results_robust_v3_b2880",
+    "hash_inputs": true
+  },
+  "dataset": {
+    "main": "GRD_",
+    "n_raw": 777509,
+    "n_keep": 279477,
+    "chair_share": 0.14595834362040525,
+    "missing_date_count": 0,
+    "date_backsteps": 0
+  },
+  "script": {
+    "path": "/project/community/sdedeo/ALL_PARL/code/research_robust_v3.py",
+    "size": 15519,
+    "mtime_ns": 1785598028068902605,
+    "sha256": "b7c5d757d31dbf7bef8e0fe63308923938bc69a9c140547ce284bd067a740be8"
+  },
+  "bootstrap_method": "overlapping moving blocks sampled within era; NTR computed separately per block and only complete-window interiors pooled",
+  "inputs": [
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/GRDEEP/documents.txt",
+      "size": 364639356,
+      "mtime_ns": 1785596976583684602,
+      "sha256": "6e1df90de8d8bfb3795128885a076bde4d1090f2d1be9bb9dd63b3ede894782e"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/GRDEEP/speech_ids.txt",
+      "size": 17967603,
+      "mtime_ns": 1785596978464369467,
+      "sha256": "49f64b809260615b8d5e0aad313ba5b6a0aa8b7cb74f45575b3324aeebefb63b"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/GRDEEP/speech_groups.txt",
+      "size": 3887545,
+      "mtime_ns": 1785596979101030260,
+      "sha256": "f3c411b8a85cb2855f38308124879c0948e731d363067b4770529a05d0f37d7f"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/GRDEEP/analysis_metadata.tsv.gz",
+      "size": 7753556,
+      "mtime_ns": 1785596980084102557,
+      "sha256": "c09da244ef42edbad6f55c8e3e2b3a6a673535152829fbe7ea275e545a96556e"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/results/GRDEEP/lda/theta.txt",
+      "size": 1924886410,
+      "mtime_ns": 1785597148862743310,
+      "sha256": "c35a42f3afdf84f823b749946f0a28bc3bbae6ce6b2dad22d74323bee4b579a4"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+cc	period	n_speeches	gamma	within_day_null_mean	within_day_null_lo	within_day_null_hi	within_day_premium	p_within_greater	p_within_less	n_within	day_null_mean	day_null_lo	day_null_hi	day_chronology_premium	p_day_greater	p_day_less	n_day
+PSGB	ALL	460924	0.7058807742895808	0.347477256317541	0.34560942450384713	0.3493340370042366	0.35840351797203984	0.001996007984031936	1.0	500	0.7155931768241985	0.7137884057064084	0.7173166266775978	-0.009712402534617692	1.0	0.00398406374501992	250

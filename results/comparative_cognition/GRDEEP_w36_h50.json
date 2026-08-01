@@ -1,0 +1,121 @@
+{
+  "created_utc": "2026-08-01T17:54:31.071128+00:00",
+  "args": {
+    "code": "GRDEEP",
+    "base": "/project/community/sdedeo/ALL_PARL",
+    "window": 36,
+    "minlen": 50,
+    "nperm": 500,
+    "nperm_dayblocks": 250,
+    "seed": 20260801,
+    "chamber": null,
+    "outdir": "/project/community/sdedeo/ALL_PARL/results_comparative_cognition",
+    "hash_inputs": true
+  },
+  "dataset": {
+    "code": "GRDEEP",
+    "scope": "all_groups",
+    "target_group": null,
+    "n_groups_at_threshold": 1,
+    "group_counts_at_threshold": {
+      "GRD_": 279477
+    },
+    "n_modeled": 777509,
+    "n_at_threshold_all_chambers": 279477,
+    "n_target_before_date_role": 279477,
+    "n_missing_date_target": 0,
+    "n_chair_target_dated": 40792,
+    "n_analysis": 238685,
+    "role_missing_target": 0,
+    "first_date": "1989-01-09",
+    "last_date": "2020-12-06",
+    "within_group_date_backsteps": 0,
+    "n_group_days": 4889,
+    "median_speeches_per_day": 46.0,
+    "singleton_day_share": 0.005113520147269381,
+    "speech_permutable_share": 0.9998952594423612,
+    "report_years": [
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1996,
+      1997,
+      1998,
+      1999,
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020
+    ]
+  },
+  "script": {
+    "path": "/project/community/sdedeo/ALL_PARL/code/comparative_cognition.py",
+    "size": 14944,
+    "mtime_ns": 1785604903360518931,
+    "sha256": "b23acebf066bf457fecfeedeef327589a3f7195632091f0156ba28af11062444"
+  },
+  "dependencies": [
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/code/ntr.py",
+      "size": 4600,
+      "mtime_ns": 1785595759202769154,
+      "sha256": "fcfaf58039452ed6de26c140f138c9ea95ba9d485d0ec163afaa6e723b0ad9c0"
+    }
+  ],
+  "estimands": {
+    "within_day_premium": "observed Gamma minus mean after speech shuffles within date",
+    "day_chronology_premium": "observed Gamma minus mean after intact-day shuffles within year"
+  },
+  "inputs": [
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/GRDEEP/documents.txt",
+      "size": 364639356,
+      "mtime_ns": 1785596976583684602,
+      "sha256": "6e1df90de8d8bfb3795128885a076bde4d1090f2d1be9bb9dd63b3ede894782e"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/GRDEEP/speech_ids.txt",
+      "size": 17967603,
+      "mtime_ns": 1785596978464369467,
+      "sha256": "49f64b809260615b8d5e0aad313ba5b6a0aa8b7cb74f45575b3324aeebefb63b"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/GRDEEP/speech_groups.txt",
+      "size": 3887545,
+      "mtime_ns": 1785596979101030260,
+      "sha256": "f3c411b8a85cb2855f38308124879c0948e731d363067b4770529a05d0f37d7f"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/GRDEEP/analysis_metadata.tsv.gz",
+      "size": 7753556,
+      "mtime_ns": 1785596980084102557,
+      "sha256": "c09da244ef42edbad6f55c8e3e2b3a6a673535152829fbe7ea275e545a96556e"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/results/GRDEEP/lda/theta.txt",
+      "size": 1924886410,
+      "mtime_ns": 1785597148862743310,
+      "sha256": "c35a42f3afdf84f823b749946f0a28bc3bbae6ce6b2dad22d74323bee4b579a4"
+    }
+  ]
+}

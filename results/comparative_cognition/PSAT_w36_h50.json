@@ -1,0 +1,113 @@
+{
+  "created_utc": "2026-08-01T17:30:36.831438+00:00",
+  "args": {
+    "code": "PSAT",
+    "base": "/Users/simon/Desktop/ALL_PARL",
+    "window": 36,
+    "minlen": 50,
+    "nperm": 500,
+    "nperm_dayblocks": 250,
+    "seed": 20260801,
+    "chamber": null,
+    "outdir": "/Users/simon/Desktop/ALL_PARL/results/comparative_cognition",
+    "hash_inputs": true
+  },
+  "dataset": {
+    "code": "PSAT",
+    "scope": "all_groups",
+    "target_group": null,
+    "n_groups_at_threshold": 1,
+    "group_counts_at_threshold": {
+      "PSAT_": 82340
+    },
+    "n_modeled": 174307,
+    "n_at_threshold_all_chambers": 82340,
+    "n_target_before_date_role": 82340,
+    "n_missing_date_target": 0,
+    "n_chair_target_dated": 10844,
+    "n_analysis": 71496,
+    "role_missing_target": 0,
+    "first_date": "1996-01-15",
+    "last_date": "2018-12-13",
+    "within_group_date_backsteps": 0,
+    "n_group_days": 600,
+    "median_speeches_per_day": 116.0,
+    "singleton_day_share": 0.0,
+    "speech_permutable_share": 1.0,
+    "report_years": [
+      1996,
+      1997,
+      1998,
+      1999,
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018
+    ]
+  },
+  "script": {
+    "path": "/Users/simon/Desktop/ALL_PARL/code/comparative_cognition.py",
+    "size": 14944,
+    "mtime_ns": 1785604866669650671,
+    "sha256": "b23acebf066bf457fecfeedeef327589a3f7195632091f0156ba28af11062444"
+  },
+  "dependencies": [
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/code/ntr.py",
+      "size": 4600,
+      "mtime_ns": 1785553768711472884,
+      "sha256": "fcfaf58039452ed6de26c140f138c9ea95ba9d485d0ec163afaa6e723b0ad9c0"
+    }
+  ],
+  "estimands": {
+    "within_day_premium": "observed Gamma minus mean after speech shuffles within date",
+    "day_chronology_premium": "observed Gamma minus mean after intact-day shuffles within year"
+  },
+  "inputs": [
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/PSAT/documents.txt",
+      "size": 76308701,
+      "mtime_ns": 1785521271000000000,
+      "sha256": "3efbe097888d6f5b6735178a8ebe40ea4391419e62241ae24d603e328ef25619"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/PSAT/speech_ids.txt",
+      "size": 4083975,
+      "mtime_ns": 1785521271000000000,
+      "sha256": "74b51d919c551ee950f5f085341c9730ad67b80d56b198206076fb9671fb20f9"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/PSAT/speech_groups.txt",
+      "size": 1045842,
+      "mtime_ns": 1785538635000000000,
+      "sha256": "91c63a99e37dfe4ea852d10b99c8ab1719051802935013b4567a18b8883b5d33"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/PSAT/speeches.tsv.gz",
+      "size": 131969788,
+      "mtime_ns": 1785521183000000000,
+      "sha256": "4d86b34aa9a443a559fcd80e7ce91a090af680ece0264f89f30fa59c6d9f4231"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/results/PSAT/lda/theta.txt",
+      "size": 422913430,
+      "mtime_ns": 1785538635000000000,
+      "sha256": "f03ce8ce4d27b1643fa350c147f6ce2dab20e1ebe17274c6439936c81b4e6fb1"
+    }
+  ]
+}

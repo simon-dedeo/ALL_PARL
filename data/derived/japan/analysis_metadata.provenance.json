@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-08-01T15:24:05.520603+00:00",
+  "cc": "JP",
+  "columns": [
+    "ID",
+    "Date",
+    "Term",
+    "Session",
+    "Meeting",
+    "Speaker_role",
+    "Speaker_ID",
+    "Speaker_name",
+    "Speaker_party",
+    "Speaker_party_name",
+    "Party_status"
+  ],
+  "rows": 3179360,
+  "source": {
+    "path": "/home/simon/ALL_PARL/corpora/JP/speeches.tsv.gz",
+    "size": 949295049,
+    "sha256": "4469ae7ad6811429d6f5af18cbd4e6c4196ba8871ce9c069648498d4a408b70f"
+  },
+  "output": {
+    "path": "/home/simon/ALL_PARL/corpora/JP/analysis_metadata.tsv.gz",
+    "size": 16175562,
+    "sha256": "af9f627f67979aa7e6e4cc48fbdff48b7734817ff243bc1547d4195954ead6cd"
+  },
+  "script": {
+    "path": "/home/simon/ALL_PARL/code/extract_analysis_metadata.py",
+    "sha256": "28b090ac6e63d39152d6b82ec9d55047c2696ea62db2b2f83d56d278b4f1b50f"
+  }
+}

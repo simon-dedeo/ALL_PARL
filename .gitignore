@@ -10,3 +10,33 @@ theta.txt
 ntr*.tsv.gz
 .DS_Store
 *.pkl
+*.pyc
+*.fdb_latexmk
+*.fls
+/output/pdf/*.aux
+/output/pdf/*.log
+/output/pdf/*.out
+__pycache__/
+/tmp/
+
+# Local bulk mirror. These trees are provenance-tracked by SHA-256 manifests,
+# not stored as ordinary Git objects. Already tracked files remain tracked.
+/corpora/
+/results/[A-Z]*/
+/results/cross_country_summary.txt
+/logs/
+/data/external/
+
+# Small frozen analytical outputs that accompany the paper.
+!/results/comparative_cognition/
+!/results/comparative_cognition/**
+!/results/derived/
+!/results/derived/**
+!/results/production_v3/
+!/results/production_v3/**
+!/results/production_v3_b180/
+!/results/production_v3_b180/**
+!/results/production_v3_b2880/
+!/results/production_v3_b2880/**
+!/results/composition_production/
+!/results/composition_production/**

@@ -1,5 +1,11 @@
 # Data manifest — akdeniz:/mnt/constantinople/simon/ALL_PARL (generated 2026-08-01T03:10Z)
 
+> **Historical snapshot.** This inventory was generated before the Japan harvest
+> and final production runs completed. It is retained as an acquisition-time
+> record, not as the paper's freeze manifest. A byte-complete Mac mirror was not
+> certified before transfer was paused. Analysis populations and input hashes
+> are instead frozen in the per-result JSON and fail-closed validation records.
+
 ## Raw downloaded archives (corpora/parlamint50, corpora/secondary)
 | file | bytes | sha256 (first 16) |
 |---|---|---|

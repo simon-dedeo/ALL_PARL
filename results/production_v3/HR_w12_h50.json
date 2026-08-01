@@ -1,0 +1,63 @@
+{
+  "created_utc": "2026-08-01T16:32:44.271135+00:00",
+  "args": {
+    "cc": "HR",
+    "base": "/project/community/sdedeo/ALL_PARL",
+    "minlen": 50,
+    "w": 12,
+    "nperm": 1000,
+    "nperm_dayblocks": 500,
+    "nboot": 500,
+    "blocklen": 720,
+    "seed": 20260801,
+    "outdir": "/project/community/sdedeo/ALL_PARL/results_robust_v3",
+    "hash_inputs": true
+  },
+  "dataset": {
+    "main": "",
+    "n_raw": 411544,
+    "n_keep": 193010,
+    "chair_share": 0.05046888762240299,
+    "missing_date_count": 0,
+    "date_backsteps": 0
+  },
+  "script": {
+    "path": "/project/community/sdedeo/ALL_PARL/code/research_robust_v3.py",
+    "size": 15519,
+    "mtime_ns": 1785598028068902605,
+    "sha256": "b7c5d757d31dbf7bef8e0fe63308923938bc69a9c140547ce284bd067a740be8"
+  },
+  "bootstrap_method": "overlapping moving blocks sampled within era; NTR computed separately per block and only complete-window interiors pooled",
+  "inputs": [
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/HR/documents.txt",
+      "size": 186299974,
+      "mtime_ns": 1785597970306154115,
+      "sha256": "1166e897e6297819f3ba3d2f34d1625b3c8b2df4466ee6d0626445a07fdd9a0f"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/HR/speech_ids.txt",
+      "size": 13614230,
+      "mtime_ns": 1785597971777685096,
+      "sha256": "4499d56819f6df1b1e256526daf3db7670b08957bff1a53c56186bb580fc864a"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/HR/speech_groups.txt",
+      "size": 411544,
+      "mtime_ns": 1785597972074366602,
+      "sha256": "4d413c8a437ef0ffd9e19523185020ab83f9589c69c867525a10de6d71f6a514"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/corpora/HR/analysis_metadata.tsv.gz",
+      "size": 3080483,
+      "mtime_ns": 1785597972587352752,
+      "sha256": "59199fecc5afaa85d41c7af013af3bb234ca3f9f3a4027773b2df4ed7a215fed"
+    },
+    {
+      "path": "/project/community/sdedeo/ALL_PARL/results/HR/lda/theta.txt",
+      "size": 1013633560,
+      "mtime_ns": 1785598065942834125,
+      "sha256": "2f7500410b1c9d71d34989bae2a913a9dd0cbb0e6b5091d94c3b083fc625949d"
+    }
+  ]
+}

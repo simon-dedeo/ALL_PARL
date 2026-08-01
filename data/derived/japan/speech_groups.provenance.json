@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-08-01T15:23:35.370967+00:00",
+  "method": "ID prefix assigned by parse_secondary.py JP from nameOfHouse",
+  "counts": {
+    "SANGIIN": 1310791,
+    "SHUGIIN": 1617222
+  },
+  "source": {
+    "path": "/home/simon/ALL_PARL/corpora/JP/speech_ids.txt",
+    "sha256": "8a0e6b9795cbf417062e7713ef65cb22500e60644ce8f47aa0cae5d6044c4f2f"
+  },
+  "output": {
+    "path": "/home/simon/ALL_PARL/corpora/JP/speech_groups.txt",
+    "sha256": "0cf27d387659fd3785a9bdb0c4a8a38bfa497e75120534288f8bf8b6fbfdc3e7"
+  },
+  "script": {
+    "path": "/home/simon/ALL_PARL/code/build_japan_groups.py",
+    "sha256": "f5accd252ffe84cb1b06cbad9a854f88a340fc322ba6b710b72007eeae8e3c88"
+  }
+}

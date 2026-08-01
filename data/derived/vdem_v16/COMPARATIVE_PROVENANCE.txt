@@ -1,0 +1,10 @@
+created_utc=2026-08-01 17:22:30 UTC
+dataset=V-Dem Country-Year Full+Others v16 (official vdemdata package)
+doi=10.23696/vdemds26
+source_file=/Users/simon/Desktop/ALL_PARL/data/external/vdem_v16/vdemdata/data/vdem.RData
+source_sha256=39b412d39a061c18f20c98e4ad4d6355b05a0441df31be4ee9aec420dc3d95ea
+vdemdata_commit=f4dd26922e658442524dfd954bf14f7ebe622d5d
+rows=7611
+corpora=42
+primary_systems=33
+variables=v2xlg_legcon,v2dlcountr,v2x_delibdem,v2psoppaut,v2pscohesv,v2psnatpar,v2lgqstexp,v2lginvstp,v2x_polyarchy,v2x_libdem,v2xps_party

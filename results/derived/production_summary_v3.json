@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-08-01 19:03:09 UTC",
+  "corpora": 12,
+  "era_cells": 48,
+  "era_speeches": 1919569,
+  "within_day_positive_cells": 47,
+  "day_chronology_positive_cells": 0,
+  "day_chronology_negative_cells": 39,
+  "first_last_raw_positive": 3,
+  "first_last_raw_negative": 4,
+  "first_last_withinday_positive": 6,
+  "first_last_withinday_negative": 5,
+  "first_last_dayblock_positive": 3,
+  "first_last_dayblock_negative": 3,
+  "median_null_share": 0.5911,
+  "primary_h50_retention_min": 0.2141,
+  "primary_h50_retention_median": 0.4655,
+  "primary_h50_retention_max": 0.9603
+}

@@ -1,0 +1,98 @@
+{
+  "created_utc": "2026-08-01T17:33:20.727982+00:00",
+  "args": {
+    "code": "IS",
+    "base": "/Users/simon/Desktop/ALL_PARL",
+    "window": 36,
+    "minlen": 50,
+    "nperm": 500,
+    "nperm_dayblocks": 250,
+    "seed": 20260801,
+    "chamber": null,
+    "outdir": "/Users/simon/Desktop/ALL_PARL/results/comparative_cognition",
+    "hash_inputs": true
+  },
+  "dataset": {
+    "code": "IS",
+    "scope": "all_groups",
+    "target_group": null,
+    "n_groups_at_threshold": 1,
+    "group_counts_at_threshold": {
+      "": 83570
+    },
+    "n_modeled": 92321,
+    "n_at_threshold_all_chambers": 83570,
+    "n_target_before_date_role": 83570,
+    "n_missing_date_target": 0,
+    "n_chair_target_dated": 1712,
+    "n_analysis": 81858,
+    "role_missing_target": 0,
+    "first_date": "2015-01-20",
+    "last_date": "2022-06-16",
+    "within_group_date_backsteps": 0,
+    "n_group_days": 758,
+    "median_speeches_per_day": 94.0,
+    "singleton_day_share": 0.005277044854881266,
+    "speech_permutable_share": 0.9999511348921303,
+    "report_years": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022
+    ]
+  },
+  "script": {
+    "path": "/Users/simon/Desktop/ALL_PARL/code/comparative_cognition.py",
+    "size": 14944,
+    "mtime_ns": 1785604866669650671,
+    "sha256": "b23acebf066bf457fecfeedeef327589a3f7195632091f0156ba28af11062444"
+  },
+  "dependencies": [
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/code/ntr.py",
+      "size": 4600,
+      "mtime_ns": 1785553768711472884,
+      "sha256": "fcfaf58039452ed6de26c140f138c9ea95ba9d485d0ec163afaa6e723b0ad9c0"
+    }
+  ],
+  "estimands": {
+    "within_day_premium": "observed Gamma minus mean after speech shuffles within date",
+    "day_chronology_premium": "observed Gamma minus mean after intact-day shuffles within year"
+  },
+  "inputs": [
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/IS/documents.txt",
+      "size": 64821850,
+      "mtime_ns": 1785534959000000000,
+      "sha256": "bde8ee233544076e9c9184c1ceaccdc3e4165913a16c015a251fec207832b40d"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/IS/speech_ids.txt",
+      "size": 2887273,
+      "mtime_ns": 1785534959000000000,
+      "sha256": "12b4a9bea24ffcf9dff20bc4b4847a5016a5bf22ed22350885b4c000adda0557"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/IS/speech_groups.txt",
+      "size": 92321,
+      "mtime_ns": 1785555828000000000,
+      "sha256": "4a77ca36648c3f6f494f8944704e3a3519b34cb2858c866a086ae2a96d7220fa"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/IS/speeches.tsv.gz",
+      "size": 68395444,
+      "mtime_ns": 1785534683000000000,
+      "sha256": "8b850a98ab242533b7f2b13a703710661f7a61d2703b50099b0d8cfff92c280e"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/results/IS/lda/theta.txt",
+      "size": 219536190,
+      "mtime_ns": 1785555828000000000,
+      "sha256": "073df76cd7509879f5ad178e4dc941c08b1011580b614dfb6a0e1591cafcc8a1"
+    }
+  ]
+}

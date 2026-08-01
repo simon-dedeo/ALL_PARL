@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-08-01T15:26:40.451412+00:00",
+  "args": {
+    "cc": "PL",
+    "base": "/project/community/sdedeo/ALL_PARL",
+    "minlen": 50,
+    "w": 36,
+    "min_group": 5,
+    "outdir": "/project/community/sdedeo/ALL_PARL/results_composition"
+  },
+  "main_group": "sejm",
+  "script_sha256": "c42b5a84f9d622838bebd837978d73ff902d3f62356e50c3a684cd1b9dadafe6",
+  "inputs": {
+    "corpora/PL/documents.txt": "8c6d69e82e2ee8234fa17cd7160676febcc5996406b3c4e0dba72fb5b5c79d84",
+    "corpora/PL/speech_ids.txt": "c5e24686cbda065b848052d07b1edf6713892afd8e3e7d3acb88eaf6823168d0",
+    "corpora/PL/speech_groups.txt": "ce4dfdbac53895f6d9d894ca854ad255548cb576bfd25fde0bebe0b7f6b5c995",
+    "corpora/PL/analysis_metadata.tsv.gz": "14574d4451aecf49dff8571baacc6bc624eef50dbed600faae16b77a6d4fb543",
+    "results/PL/lda/theta.txt": "70e6c58e10d88c1c5ddd9bbff85fc3f45fae76952ab3dbfcf99cbaf5c91a99d8"
+  },
+  "interpretation": "Descriptive within-era demeaning; not causal inference."
+}

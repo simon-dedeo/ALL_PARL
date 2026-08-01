@@ -1,0 +1,13 @@
+cc	country	metric	break_years	n_breaks
+GRDEEP	Greece	gamma	2007, 2015	2
+GRDEEP	Greece	excess	1994, 1999, 2008, 2015	4
+TR50	Turkey (1950-23)	gamma	1960, 1993	2
+TR50	Turkey (1950-23)	excess	1963, 1976, 2005	3
+IL	Israel	gamma	2004	1
+IL	Israel	excess	2006	1
+HK	Hong Kong	gamma	1992, 2021	2
+HK	Hong Kong	excess	1992	1
+UA	Ukraine	gamma	2018	1
+UA	Ukraine	excess	2008	1
+RS	Serbia	gamma	2016	1
+RS	Serbia	excess	2007	1

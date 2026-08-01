@@ -1,0 +1,424 @@
+{
+  "created_utc": "2026-08-01T19:03:11.111565+00:00",
+  "script_sha256": "7f4ce931d51e384d30178b38c79c819c5d3b646da91eec04a0da7c4929e56f13",
+  "inputs": {
+    "data/derived/vdem_v16/comparative_crosswalk.csv": "076b2821e6359127f15a506ccae32780b9683c2b0b02de70eeb21301b1946d9f",
+    "data/derived/vdem_v16/comparative_country_year.csv": "701cc8575e3431678443ccb45cdf9348bc025a88debc15e3c45e5c6479980209"
+  },
+  "inventory": {
+    "n_corpora": 42,
+    "n_primary_systems": 33,
+    "n_analysis_speeches_all_corpora": 5149971,
+    "n_analysis_speeches_primary": 3503621,
+    "annual_complete_window_cells": 762,
+    "annual_cells_excluded_after_windowing": 2,
+    "first_report_year": 1950,
+    "last_report_year": 2026,
+    "all_corpora": {
+      "within_positive": 42,
+      "within_p_le_05": 42,
+      "day_positive": 2,
+      "day_positive_p_le_05": 1,
+      "day_negative_p_le_05": 35,
+      "within_median_ci": [
+        0.192829751539916,
+        0.1561590446248439,
+        0.24890377664254149
+      ],
+      "day_median_ci": [
+        -0.0133829164870702,
+        -0.021620416613856303,
+        -0.00895779247672875
+      ],
+      "gamma_median_ci": [
+        0.4891120429927036,
+        0.4280787955587543,
+        0.5494190618456252
+      ],
+      "median_mechanical_share": 0.5710223225854999
+    },
+    "primary_systems": {
+      "within_positive": 33,
+      "within_p_le_05": 33,
+      "day_positive": 1,
+      "day_positive_p_le_05": 1,
+      "day_negative_p_le_05": 28,
+      "within_median_ci": [
+        0.1911604168662452,
+        0.1435775623940424,
+        0.2154595407768943
+      ],
+      "day_median_ci": [
+        -0.0173566481724048,
+        -0.0259159381518394,
+        -0.0097516408810083
+      ],
+      "gamma_median_ci": [
+        0.4627369480808159,
+        0.4144282160986487,
+        0.5262345222880267
+      ],
+      "median_mechanical_share": 0.5779634278581703
+    }
+  },
+  "pandemic": [
+    {
+      "unit": "parliamentary_system",
+      "outcome": "gamma",
+      "n": 32,
+      "mean_change": -0.02593759414820301,
+      "ci_low": -0.05497663566409814,
+      "ci_high": 0.0005334431604509272,
+      "median_change": -0.007034166535901859,
+      "positive": 15,
+      "wilcoxon_p": 0.2539480281993747,
+      "sign_p": 0.860050065908581
+    },
+    {
+      "unit": "parliamentary_system",
+      "outcome": "within_day_premium",
+      "n": 32,
+      "mean_change": -0.010100972255295977,
+      "ci_low": -0.02887955350771017,
+      "ci_high": 0.005956238225389311,
+      "median_change": 0.0026387264411497774,
+      "positive": 17,
+      "wilcoxon_p": 0.9926442098803818,
+      "sign_p": 0.860050065908581
+    },
+    {
+      "unit": "parliamentary_system",
+      "outcome": "day_chronology_premium",
+      "n": 32,
+      "mean_change": -0.016146851258758498,
+      "ci_low": -0.02559820994957991,
+      "ci_high": -0.008033804229303354,
+      "median_change": -0.010766581742375766,
+      "positive": 10,
+      "wilcoxon_p": 0.0005578021518886089,
+      "sign_p": 0.050102459732443094
+    },
+    {
+      "unit": "country",
+      "outcome": "gamma",
+      "n": 29,
+      "mean_change": -0.024666614976047458,
+      "ci_low": -0.055110048349119985,
+      "ci_high": 0.0036386117951254433,
+      "median_change": -0.005267280885045689,
+      "positive": 14,
+      "wilcoxon_p": 0.346684567630291,
+      "sign_p": 1.0
+    },
+    {
+      "unit": "country",
+      "outcome": "within_day_premium",
+      "n": 29,
+      "mean_change": -0.009090496227385102,
+      "ci_low": -0.029265679791832203,
+      "ci_high": 0.008119668301760065,
+      "median_change": 0.0047736805516021275,
+      "positive": 17,
+      "wilcoxon_p": 0.7013288475573063,
+      "sign_p": 0.45825831964612007
+    },
+    {
+      "unit": "country",
+      "outcome": "day_chronology_premium",
+      "n": 29,
+      "mean_change": -0.014577627766121272,
+      "ci_low": -0.02204109942966486,
+      "ci_high": -0.007582171639925928,
+      "median_change": -0.013221789922516766,
+      "positive": 9,
+      "wilcoxon_p": 0.0008884184062480927,
+      "sign_p": 0.06142834573984146
+    }
+  ],
+  "pandemic_boundary_sensitivity": [
+    {
+      "boundary": 2015,
+      "outcome": "gamma",
+      "n": 15,
+      "mean_change": 0.0028263106276782005,
+      "ci_low": -0.02708884419699868,
+      "ci_high": 0.03131520591428352,
+      "wilcoxon_p": 0.846923828125
+    },
+    {
+      "boundary": 2015,
+      "outcome": "within_day_premium",
+      "n": 15,
+      "mean_change": 0.011940782661785039,
+      "ci_low": -0.0035362368995067507,
+      "ci_high": 0.027342458627325573,
+      "wilcoxon_p": 0.1876220703125
+    },
+    {
+      "boundary": 2015,
+      "outcome": "day_chronology_premium",
+      "n": 15,
+      "mean_change": -0.0004957303299947206,
+      "ci_low": -0.011714172127798671,
+      "ci_high": 0.009748215186295364,
+      "wilcoxon_p": 1.0
+    },
+    {
+      "boundary": 2016,
+      "outcome": "gamma",
+      "n": 22,
+      "mean_change": 0.0030781225101401953,
+      "ci_low": -0.02161682587427289,
+      "ci_high": 0.028489215890004218,
+      "wilcoxon_p": 1.0
+    },
+    {
+      "boundary": 2016,
+      "outcome": "within_day_premium",
+      "n": 22,
+      "mean_change": 0.004972420460925733,
+      "ci_low": -0.013007071357746014,
+      "ci_high": 0.02295405536043821,
+      "wilcoxon_p": 0.4825911521911621
+    },
+    {
+      "boundary": 2016,
+      "outcome": "day_chronology_premium",
+      "n": 22,
+      "mean_change": -0.004391057532916288,
+      "ci_low": -0.014196789067841767,
+      "ci_high": 0.005215373124765086,
+      "wilcoxon_p": 0.42448854446411133
+    },
+    {
+      "boundary": 2017,
+      "outcome": "gamma",
+      "n": 31,
+      "mean_change": -0.0007470952031563954,
+      "ci_low": -0.02142640660493795,
+      "ci_high": 0.019714368798447995,
+      "wilcoxon_p": 0.7793471785262227
+    },
+    {
+      "boundary": 2017,
+      "outcome": "within_day_premium",
+      "n": 31,
+      "mean_change": -0.0016261467376168734,
+      "ci_low": -0.012863271519341685,
+      "ci_high": 0.01009390733233845,
+      "wilcoxon_p": 0.6495812004432082
+    },
+    {
+      "boundary": 2017,
+      "outcome": "day_chronology_premium",
+      "n": 31,
+      "mean_change": -0.0001471504312434423,
+      "ci_low": -0.010344350292196705,
+      "ci_high": 0.009157335481415762,
+      "wilcoxon_p": 0.5948144253343344
+    },
+    {
+      "boundary": 2018,
+      "outcome": "gamma",
+      "n": 32,
+      "mean_change": 0.003571049056963543,
+      "ci_low": -0.010099278335879555,
+      "ci_high": 0.016733712005142728,
+      "wilcoxon_p": 0.5607573566958308
+    },
+    {
+      "boundary": 2018,
+      "outcome": "within_day_premium",
+      "n": 32,
+      "mean_change": -0.003973993758215811,
+      "ci_low": -0.014702092255842854,
+      "ci_high": 0.006855110872549457,
+      "wilcoxon_p": 0.4540447914041579
+    },
+    {
+      "boundary": 2018,
+      "outcome": "day_chronology_premium",
+      "n": 32,
+      "mean_change": 0.0015245532714396443,
+      "ci_low": -0.0052724852342145275,
+      "ci_high": 0.009208827389507877,
+      "wilcoxon_p": 0.6779994335956872
+    },
+    {
+      "boundary": 2019,
+      "outcome": "gamma",
+      "n": 33,
+      "mean_change": -0.02727702852552178,
+      "ci_low": -0.04886248177509709,
+      "ci_high": -0.006752431683475268,
+      "wilcoxon_p": 0.03534287237562239
+    },
+    {
+      "boundary": 2019,
+      "outcome": "within_day_premium",
+      "n": 33,
+      "mean_change": -0.01628032136509701,
+      "ci_low": -0.03076192815130631,
+      "ci_high": -0.0031587251297052472,
+      "wilcoxon_p": 0.06256920890882611
+    },
+    {
+      "boundary": 2019,
+      "outcome": "day_chronology_premium",
+      "n": 33,
+      "mean_change": -0.013728811426366474,
+      "ci_low": -0.02169161108272714,
+      "ci_high": -0.006350121348847159,
+      "wilcoxon_p": 0.0006023156456649303
+    },
+    {
+      "boundary": 2020,
+      "outcome": "gamma",
+      "n": 32,
+      "mean_change": -0.02593759414820301,
+      "ci_low": -0.05487465480521936,
+      "ci_high": 0.00024006449896034606,
+      "wilcoxon_p": 0.2539480281993747
+    },
+    {
+      "boundary": 2020,
+      "outcome": "within_day_premium",
+      "n": 32,
+      "mean_change": -0.010100972255295977,
+      "ci_low": -0.0289385587913883,
+      "ci_high": 0.005813010998209138,
+      "wilcoxon_p": 0.9926442098803818
+    },
+    {
+      "boundary": 2020,
+      "outcome": "day_chronology_premium",
+      "n": 32,
+      "mean_change": -0.016146851258758498,
+      "ci_low": -0.025550073960043357,
+      "ci_high": -0.008075570536905973,
+      "wilcoxon_p": 0.0005578021518886089
+    },
+    {
+      "boundary": 2021,
+      "outcome": "gamma",
+      "n": 31,
+      "mean_change": 0.028247641445774865,
+      "ci_low": 0.0014238075666876784,
+      "ci_high": 0.05409156544649172,
+      "wilcoxon_p": 0.00806064996868372
+    },
+    {
+      "boundary": 2021,
+      "outcome": "within_day_premium",
+      "n": 31,
+      "mean_change": 0.017967385746800953,
+      "ci_low": -0.0021564332229956997,
+      "ci_high": 0.037874113589127095,
+      "wilcoxon_p": 0.09416095819324255
+    },
+    {
+      "boundary": 2021,
+      "outcome": "day_chronology_premium",
+      "n": 31,
+      "mean_change": 0.007699245913407877,
+      "ci_low": 5.965396116228477e-05,
+      "ci_high": 0.015549494811333168,
+      "wilcoxon_p": 0.024645620957016945
+    },
+    {
+      "boundary": 2022,
+      "outcome": "gamma",
+      "n": 28,
+      "mean_change": 0.05250920306819536,
+      "ci_low": 0.028593419325260692,
+      "ci_high": 0.07937234750197852,
+      "wilcoxon_p": 0.0001353248953819275
+    },
+    {
+      "boundary": 2022,
+      "outcome": "within_day_premium",
+      "n": 28,
+      "mean_change": 0.030053598471650976,
+      "ci_low": 0.01109139018812559,
+      "ci_high": 0.050703826132159006,
+      "wilcoxon_p": 0.008859716355800629
+    },
+    {
+      "boundary": 2022,
+      "outcome": "day_chronology_premium",
+      "n": 28,
+      "mean_change": 0.012323084475231843,
+      "ci_low": 0.003803382431225739,
+      "ci_high": 0.021292191904242502,
+      "wilcoxon_p": 0.011838570237159729
+    }
+  ],
+  "vdem_models": [
+    {
+      "outcome": "within_day_premium",
+      "predictor": "v2xlg_legcon",
+      "n_country_year_changes": 507,
+      "n_countries": 30,
+      "effect_per_point1": 0.0035233587090648605,
+      "ci_low": -0.01022938711691941,
+      "ci_high": 0.01727610453504913,
+      "p": 0.6155765945597793,
+      "p_holm": 1.0
+    },
+    {
+      "outcome": "within_day_premium",
+      "predictor": "v2x_delibdem",
+      "n_country_year_changes": 507,
+      "n_countries": 30,
+      "effect_per_point1": 0.0127247263217637,
+      "ci_low": -0.0019680670648511396,
+      "ci_high": 0.027417519708378538,
+      "p": 0.08961517587896381,
+      "p_holm": 0.35846070351585524
+    },
+    {
+      "outcome": "within_day_premium",
+      "predictor": "v2x_polyarchy",
+      "n_country_year_changes": 507,
+      "n_countries": 30,
+      "effect_per_point1": 0.019116699198128858,
+      "ci_low": 0.0007431677848644208,
+      "ci_high": 0.037490230611393296,
+      "p": 0.041426071162353334,
+      "p_holm": 0.24855642697412
+    },
+    {
+      "outcome": "day_chronology_premium",
+      "predictor": "v2xlg_legcon",
+      "n_country_year_changes": 507,
+      "n_countries": 30,
+      "effect_per_point1": 0.006298638785434799,
+      "ci_low": 0.00016584463256527905,
+      "ci_high": 0.012431432938304319,
+      "p": 0.04411822252266475,
+      "p_holm": 0.24855642697412
+    },
+    {
+      "outcome": "day_chronology_premium",
+      "predictor": "v2x_delibdem",
+      "n_country_year_changes": 507,
+      "n_countries": 30,
+      "effect_per_point1": 0.0024964953926784,
+      "ci_low": -0.0057723375280307855,
+      "ci_high": 0.010765328313387584,
+      "p": 0.5540213158971616,
+      "p_holm": 1.0
+    },
+    {
+      "outcome": "day_chronology_premium",
+      "predictor": "v2x_polyarchy",
+      "n_country_year_changes": 507,
+      "n_countries": 30,
+      "effect_per_point1": 0.003705411730102816,
+      "ci_low": -0.010633668349460326,
+      "ci_high": 0.01804449180966596,
+      "p": 0.6125189305082245,
+      "p_holm": 1.0
+    }
+  ]
+}

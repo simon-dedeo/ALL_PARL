@@ -1,0 +1,1157 @@
+{
+  "created_utc": "2026-08-01T19:03:40.107488+00:00",
+  "status": "PASS",
+  "checks": {
+    "line_counts_equal": true,
+    "processed_count_matches_metadata": true,
+    "vocab_count_matches_metadata": true,
+    "raw_count_matches_summary": true,
+    "all_processed_ids_found_in_raw": true,
+    "processed_dates_match_raw": true,
+    "processed_ids_unique": true,
+    "raw_ids_unique": true,
+    "documents_valid": true,
+    "dates_valid": true,
+    "dates_monotonic": true,
+    "raw_range_matches_summary": true,
+    "monthly_archive_count": true
+  },
+  "counts": {
+    "raw_rows": 3179360,
+    "processed_rows": 2928013,
+    "found_processed": 2928013,
+    "vocab": 10000,
+    "raw_archives": 214,
+    "duplicate_ids": 0,
+    "raw_duplicate_ids": 0,
+    "invalid_documents": 0,
+    "invalid_dates": 0,
+    "date_backsteps": 0,
+    "processed_date_mismatches": 0,
+    "processed_ids_missing_from_raw": 0
+  },
+  "date_range": {
+    "min": "1947-05-20",
+    "max": "1965-03-01"
+  },
+  "preprocess_script_sha256_executed": "7638e55113cf7f2729b6050903d1eac0f1bddeab0c5ce697e269c37386865bdb",
+  "validator": {
+    "path": "/Users/simon/Desktop/ALL_PARL/code/validate_japan_preprocess.py",
+    "size": 7189,
+    "sha256": "8736b5607b072470aa1722b9588ba6404c89f4428ca5e5f9ba24dff61962e29f"
+  },
+  "parser": {
+    "path": "/Users/simon/Desktop/ALL_PARL/code/parse_secondary.py",
+    "size": 13599,
+    "sha256": "940163a4a6c43d8fc03ec91e19f97322617f09af4800b63aeaee7036c4c3661c"
+  },
+  "files": {
+    "speeches.tsv.gz": {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/speeches.tsv.gz",
+      "size": 949295049,
+      "sha256": "4469ae7ad6811429d6f5af18cbd4e6c4196ba8871ce9c069648498d4a408b70f"
+    },
+    "summary.json": {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/summary.json",
+      "size": 1243,
+      "sha256": "6736537fa963949623a38fa6141a4161badd2e1cb02919c02a6f5aac80da4c60"
+    },
+    "documents.txt": {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/documents.txt",
+      "size": 789867238,
+      "sha256": "8b135a9cc0dfde65667fece6f15463707c7554f7210293b731df3e6ddf3c1999"
+    },
+    "speech_ids.txt": {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/speech_ids.txt",
+      "size": 86869205,
+      "sha256": "8a0e6b9795cbf417062e7713ef65cb22500e60644ce8f47aa0cae5d6044c4f2f"
+    },
+    "speech_dates.txt": {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/speech_dates.txt",
+      "size": 32208143,
+      "sha256": "665e29d2e08820bb68406715c5163778ded26065e47f892ee6092c7921e31918"
+    },
+    "vocab.txt": {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/vocab.txt",
+      "size": 79315,
+      "sha256": "e803db605fc4f774ec8770fd32bd3a9b6876fcaa3555f544c0f90b6b7872b51c"
+    },
+    "metadata.txt": {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/metadata.txt",
+      "size": 94,
+      "sha256": "3c3edae0f0f76956feaa5c9e33430e132053c9998a3b24e585c462e65516430d"
+    }
+  },
+  "raw_archives": [
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1947-05.jsonl.gz",
+      "size": 24970,
+      "sha256": "e1332f1a6e9f1329d2e2dd5ce3b3ec65f6b05bdfdf78a42679bb887c85d0fcd8"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1947-06.jsonl.gz",
+      "size": 121369,
+      "sha256": "4ae232d79f5dd949dcbff85b75392e412aec7d80ab9a920a745fbbe64fc381ee"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1947-07.jsonl.gz",
+      "size": 2370890,
+      "sha256": "dd769b66d4240d50387a223419448695d7413907eaeb43caa040db1d6926fcab"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1947-08.jsonl.gz",
+      "size": 6251149,
+      "sha256": "2ce8b2f92fe10bc8690638cc237364debd626494a7f5286671fff9a6d0f89e9d"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1947-09.jsonl.gz",
+      "size": 3501994,
+      "sha256": "eaca9bb00fc82bbc380e223edae0dcd92822f3b7999002dd82c903af5063f397"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1947-10.jsonl.gz",
+      "size": 5890326,
+      "sha256": "a4988c4c33495b6d5a6d975d75fd819573160981b0b42ae2fb3edd97c8f1ec98"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1947-11.jsonl.gz",
+      "size": 6370103,
+      "sha256": "efe4b9b5050eac7c5e6f0ae2a5ea6993955308d03bee6fa5bcc23e589d65a0f0"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1947-12.jsonl.gz",
+      "size": 3034086,
+      "sha256": "6347b739deff5450a5b7f3ac92dda6ef468be33f1b2170c9ad37a5c00a9636f6"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1948-01.jsonl.gz",
+      "size": 1203869,
+      "sha256": "587181d2e0ef65bb7be2701f5bd24e943c037972ed3f926ee917cf274f924032"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1948-02.jsonl.gz",
+      "size": 1146818,
+      "sha256": "091b68a27c0a749165a66f0903e2b63d8bcaf454c046285b8b02e16a3423df55"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1948-03.jsonl.gz",
+      "size": 2063772,
+      "sha256": "d47db78f4e1f2bebfe7c51722730ccd923f03b191b8cbc13ea1827e7a0393fdc"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1948-04.jsonl.gz",
+      "size": 2134826,
+      "sha256": "016af78f1c1cbc9a47b57f6f8f4839aec8a03ec134f58f4a016f3d3973e50344"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1948-05.jsonl.gz",
+      "size": 3631624,
+      "sha256": "df4d71afd34c71cc5f4b17d7fe15f914a45bc5a43adaa7e25cf1588f30a40988"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1948-06.jsonl.gz",
+      "size": 9171892,
+      "sha256": "18dae31d034f062c6f1bb06bbe02c0e6f59600636c14601a63f4f83135a79ad6"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1948-07.jsonl.gz",
+      "size": 3086339,
+      "sha256": "c1671458110ad82c544d4a9c97d403bbef462088002ee1e40490b3c8b53e2132"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1948-08.jsonl.gz",
+      "size": 731844,
+      "sha256": "c9953eaad90b63e2adec7d6e428a9847b8c4f5c12a9246964ea3b7ed8d3f4184"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1948-09.jsonl.gz",
+      "size": 702188,
+      "sha256": "5b73dd6563ebc6e2f81c8af805b6259154b0b8fe89794feb1bc9a3e7b2379862"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1948-10.jsonl.gz",
+      "size": 977875,
+      "sha256": "77f896158b1f91e680f59182a860de1444d9b488650c2cb27ab772a8dcc2053a"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1948-11.jsonl.gz",
+      "size": 6083477,
+      "sha256": "48d7a4d20948c1ee743f09ee475857b354540a4c6876997d07fa957def2d2716"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1948-12.jsonl.gz",
+      "size": 4576994,
+      "sha256": "63aaa2c14b58a5a693b0a6341f9b00b383f2743113658b151d8987f22eeb26ac"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1949-01.jsonl.gz",
+      "size": 448980,
+      "sha256": "834e60a0242f1eea525fe24dbef5d4e6e56536db8f3514614c6ff28986c079dd"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1949-02.jsonl.gz",
+      "size": 443420,
+      "sha256": "9fd802418fbfb039e7778865267a11209d293fce677e98798a1671d03dd64ba4"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1949-03.jsonl.gz",
+      "size": 2567662,
+      "sha256": "1b4bbcdd83de0de9600ed3354aa12915d18b43af4d70d41c0375876569355116"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1949-04.jsonl.gz",
+      "size": 8610801,
+      "sha256": "544ce36d5cfda1faec74ecae9fe4037dd31fb856382c3a2fc1540ee1a722b018"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1949-05.jsonl.gz",
+      "size": 12176293,
+      "sha256": "233078511a38cb1bf5bd54f0e78b5696cc2265452e7da7f2d2dfdf561e62bf01"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1949-06.jsonl.gz",
+      "size": 1391489,
+      "sha256": "b0b3267a09ba5388f80eafc2cbaaa1b5a7c20440b326e7c8b5f6343c82122ebd"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1949-07.jsonl.gz",
+      "size": 2563306,
+      "sha256": "7d2479cb9f28141f1ad54963d07e42ecdab6ae69d80453fe2613dd51833133d6"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1949-08.jsonl.gz",
+      "size": 2019556,
+      "sha256": "2eb3984866cda4f3e27e5433058fd3a3250d28a0fd25845d4a8c7050330a4370"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1949-09.jsonl.gz",
+      "size": 2187129,
+      "sha256": "972bdc3ee2d0c2f52b983694add2d016ae70f6ac556de2eefacf0d0a96fe0cbf"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1949-10.jsonl.gz",
+      "size": 2172560,
+      "sha256": "66c46804087c7ddfdee8d8667695e52afced3afb668b951bae9a510294923cfa"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1949-11.jsonl.gz",
+      "size": 9896857,
+      "sha256": "613df53859c2d17c28b608a5d4214bf821701836c414ef1f8fb978264a7aef64"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1949-12.jsonl.gz",
+      "size": 3882401,
+      "sha256": "94f45dda7a7c39d880a081037c0141f025139cdcaf7d7c4ce827e25d18def04a"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1950-01.jsonl.gz",
+      "size": 1509220,
+      "sha256": "9093191f47a3d36d2e4bf606f6f0971f65de126d30ad1109ba8cda1c99f61899"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1950-02.jsonl.gz",
+      "size": 7433268,
+      "sha256": "359248ceb660988d3a632097148c0f05858bace81c098e81903d06832166a734"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1950-03.jsonl.gz",
+      "size": 10150749,
+      "sha256": "d1b0c0f19438a013be2dad1149a5aa4a03d9b9922e9e6abd3a6e0ebbb7093a03"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1950-04.jsonl.gz",
+      "size": 11738132,
+      "sha256": "0bae8f93445a563f339b75479e290d11af9a6ac60eb36b9fef161d07f2b56de6"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1950-05.jsonl.gz",
+      "size": 1081109,
+      "sha256": "2c2114d3132b0a874d194edb0f16446961ecd948fe0e9a1e924e2922e0110315"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1950-06.jsonl.gz",
+      "size": 472957,
+      "sha256": "52bf30d260564d6e91182100aa620a9d33c8947982b979704261caeb613b9db8"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1950-07.jsonl.gz",
+      "size": 7751765,
+      "sha256": "e0000b325769ddb4e455ca8d05ab423c7a5e7f8d2776599a9c7db46a260204b9"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1950-08.jsonl.gz",
+      "size": 764960,
+      "sha256": "336e7cc403e07eba4ad3a461a497af8daab2abb31ecfd7834d1b6ac601f5328c"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1950-09.jsonl.gz",
+      "size": 1737429,
+      "sha256": "04318d5198b3ed661d41553cd0205590faeddb63798a8c5242785213738def30"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1950-10.jsonl.gz",
+      "size": 2988312,
+      "sha256": "2af3e3de228227a39c1a5172f4637d5c1e791c41b6fa162eb982ff108c50f471"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1950-11.jsonl.gz",
+      "size": 5144510,
+      "sha256": "844df64c7ef5ff463f6706f365bb4f20ab3b42dff05840a67e22c9e1e1c1f7e0"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1950-12.jsonl.gz",
+      "size": 6613786,
+      "sha256": "a9258ac5beac78fedd69979cf8bce3ff1f7be867932f0b2538bd3b3e597e628c"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1951-01.jsonl.gz",
+      "size": 1173462,
+      "sha256": "99b609f2968c1397a8aaee39b4eb872f1bb988b0d5fad2f1181eeb5a5324eafd"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1951-02.jsonl.gz",
+      "size": 8142208,
+      "sha256": "b3e588a3eca69403d51f1d4f0c5f0e228932e80cb07d3561b2a506c7245c02be"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1951-03.jsonl.gz",
+      "size": 10721646,
+      "sha256": "81cf206097b5edf1f2d0b774be54e0ccfb780ab5b57c85f9db9627ddc2a42b0f"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1951-04.jsonl.gz",
+      "size": 37790,
+      "sha256": "7fb012ee880a17a975392151c8b5e7425f72623b0d1162190cf8cf03da285684"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1951-05.jsonl.gz",
+      "size": 10211820,
+      "sha256": "a89385ae91c19b26bc1611bc0ab4c1653d8791f43f615f916358d18c731d68b0"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1951-06.jsonl.gz",
+      "size": 2089218,
+      "sha256": "8ea9f95c08beddb2ab5a760d29f4872be9c2ba1627e1cf4c298533a6073e7098"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1951-07.jsonl.gz",
+      "size": 1513749,
+      "sha256": "ecd3e7a0879c2ef4c7d77b3d346089400ce8e6fcdf93a85650d1577ed386a6ab"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1951-08.jsonl.gz",
+      "size": 2137144,
+      "sha256": "764ae313f1d9bc0e32b84f33c8db6ed0999326dc5029c714b8052ad3512435d2"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1951-09.jsonl.gz",
+      "size": 1454964,
+      "sha256": "24422b4a349fce2f1d6bb9008d514b645a789c22b503c9058fdc822bd1cb8686"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1951-10.jsonl.gz",
+      "size": 6594429,
+      "sha256": "b0bf85a329eb56a4b7ae292b9a749000856a8912456ab1ef6cfdf374eae0a15e"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1951-11.jsonl.gz",
+      "size": 12400620,
+      "sha256": "a469de8ef9c41c47ea83df6a0ed638e887fa10a8fe91501e93145a54e514a1c8"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1951-12.jsonl.gz",
+      "size": 1221817,
+      "sha256": "8ba5ae136f6e93e6a28288cac780fb18c4467a746b8ce5b3f8eab7f973b1b002"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1952-01.jsonl.gz",
+      "size": 1794348,
+      "sha256": "ab4945fc1df97d1592428311b0f01bd6bbb1f94e3e0ef4aeb647f654d31d7188"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1952-02.jsonl.gz",
+      "size": 9004749,
+      "sha256": "96ece159757af65e0aee8c2b1e38241af3dd072e5863f8a5a9c2b5ae6fe289ff"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1952-03.jsonl.gz",
+      "size": 9828197,
+      "sha256": "1010ac44a174686390c3c8714a484e301adb37f13e29ee4ee653da06d8609f52"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1952-04.jsonl.gz",
+      "size": 7779456,
+      "sha256": "c3f57d024718f7de7375531e5970cef9aea7d400b9d1379df3d47d9b9a05ccb8"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1952-05.jsonl.gz",
+      "size": 11830767,
+      "sha256": "7c0d938aeac0f1f52ad81494a1dce2947635ce3310760e33e3a2afe2b409e609"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1952-06.jsonl.gz",
+      "size": 11538994,
+      "sha256": "b74b10c71dd678a826810e0627201fc5ef5e63c525fce6fde728076ac168bc5e"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1952-07.jsonl.gz",
+      "size": 4689307,
+      "sha256": "60fbd27eea44c42bcda1ecc8450040d8e8201a3091a6b26abac0fd17b7d96a6c"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1952-08.jsonl.gz",
+      "size": 197602,
+      "sha256": "7f3e7c68c5d86ebec4691b9322a5e5627dc7ec9c09ac9826ff933af3b02e432f"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1952-09.jsonl.gz",
+      "size": 39,
+      "sha256": "efae22e3841d830b91293bde8dae055a045379f8a0d26fdf30fb8e080b7a7f75"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1952-10.jsonl.gz",
+      "size": 71691,
+      "sha256": "50cf6fb7fb50ed758ab1aeb14c323f879a99489493e0590d4080f81405a235b1"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1952-11.jsonl.gz",
+      "size": 2462515,
+      "sha256": "17a9c1939df14d53a9e327496dc442c218df9baecd958924591a94f8dee32de4"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1952-12.jsonl.gz",
+      "size": 10316666,
+      "sha256": "d25f5eb55253d1da130d8e1cad036afd02b2f8f4a30b09724627aa79a1176809"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1953-01.jsonl.gz",
+      "size": 286507,
+      "sha256": "e3531e8dfcee799c3957b9179035469965365ea1cc99990994e52c10d1963fc4"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1953-02.jsonl.gz",
+      "size": 7643322,
+      "sha256": "ca6eedea18bb009858ca1ee0b359fae9365895bf9e69cfbcac09a9f5d20de24d"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1953-03.jsonl.gz",
+      "size": 6647056,
+      "sha256": "4175408c818d8a432bf8694d4e441da459090ababacc80f423a7c48635016b12"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1953-04.jsonl.gz",
+      "size": 39,
+      "sha256": "7c1cadd271e34704d1cc857772034dc5b92226515c0fbe18552ed34030eff9c6"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1953-05.jsonl.gz",
+      "size": 1601038,
+      "sha256": "4f6b42491e12b41b2be4de44116cfe0cc3934a1699ca791a1f42a90ca0cfd21d"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1953-06.jsonl.gz",
+      "size": 5695871,
+      "sha256": "24800962c758d0b8e7dae271cdcd0fb38b5d734fce95f6986fad32b45fd67c90"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1953-07.jsonl.gz",
+      "size": 22504925,
+      "sha256": "8a3923d883d274a2b2c71583c7a0fd3b3b5d3a5384e4c1cc69fec07888c1b102"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1953-08.jsonl.gz",
+      "size": 4263412,
+      "sha256": "afa8c802f256c7d0dbdcf2ba916140196955f51e4c788fdddd799a0d54dfd0b3"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1953-09.jsonl.gz",
+      "size": 2280706,
+      "sha256": "d52da6617ca4808e4dce616c565484a3002b61cf81cf8fdc421a70004e190902"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1953-10.jsonl.gz",
+      "size": 3614507,
+      "sha256": "6df8f095ccec0a8425e75d81bcbf0cff367d335a2bb5d326d935ba341cec65c7"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1953-11.jsonl.gz",
+      "size": 6925962,
+      "sha256": "9bb62a8e11981d4e8d5f291fdf0f8b1308063dcba5d7486ffc70695aee2e0eb0"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1953-12.jsonl.gz",
+      "size": 6792755,
+      "sha256": "c4a3e111bcfe8b4ddc1cb484a5077af629a79afe71cd3a48135a8cd1a5d94ceb"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1954-01.jsonl.gz",
+      "size": 1224759,
+      "sha256": "a234b7239759ac95957112366b42b169147bc4990258c4a5656209a14e1d4c1b"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1954-02.jsonl.gz",
+      "size": 9979577,
+      "sha256": "9f7396ac4e53154d1bb8940b02fb734abdb3bcb647495cfb84b515c5994d913e"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1954-03.jsonl.gz",
+      "size": 17437699,
+      "sha256": "d53c0985298501f540d052c03ca8da1e249cee4fdae54ff8825ef62faa3d798b"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1954-04.jsonl.gz",
+      "size": 12553894,
+      "sha256": "d3be7ce79efaf181dedb580246d1b6fc788ee38ee1a90bd6bbed19621d6473ba"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1954-05.jsonl.gz",
+      "size": 12941972,
+      "sha256": "ba3e2b64e52e22a5386cef320b4226e7e4f77db1e107a4f07efdaa5046fcc51f"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1954-06.jsonl.gz",
+      "size": 1988836,
+      "sha256": "c65befd596118c6f46b9c599a90db0ff830b7ec19f0e4c73791520c64b4db79e"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1954-07.jsonl.gz",
+      "size": 1964240,
+      "sha256": "a5a895039bda23241a03765cb9ce0fa1dfaf1a974f5e7f9f1c05ae7a25b2eb78"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1954-08.jsonl.gz",
+      "size": 3026497,
+      "sha256": "86b1a61a66d8e1dd0cf0b03b273caa9b2d6ce9f2f51df3983c4aa9a320ecf826"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1954-09.jsonl.gz",
+      "size": 3830554,
+      "sha256": "42031d68574d12239cab487df910e0a1dbaf910c5db71419d0ad0d2505d096d0"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1954-10.jsonl.gz",
+      "size": 4535746,
+      "sha256": "048564042ea927e88e85c604f06857142227ddd69e82a2a5ff1323491b5a5bbb"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1954-11.jsonl.gz",
+      "size": 3919418,
+      "sha256": "54abf99b9c0e0459076c6a53ec8402d1e24d0b413c589f21cabeae9cd1b90af1"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1954-12.jsonl.gz",
+      "size": 4075788,
+      "sha256": "e2dedf5c01ac7a68f923ad7229767f6c0320bdb0c533b67050715691fbc4ffd5"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1955-01.jsonl.gz",
+      "size": 929576,
+      "sha256": "28f25800d5ff2e5097dcb581c1482b2bb2c068d80572f563a0106e0d779b8759"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1955-02.jsonl.gz",
+      "size": 39,
+      "sha256": "f94e80f70a7862998a6c31435dd60f35f7f952e6d5dbd6fc7ecc9f244cda7132"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1955-03.jsonl.gz",
+      "size": 2697629,
+      "sha256": "bddc8b9808ee12550fd1569ddb99363920acd8c32782dc887cae1aa973026051"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1955-04.jsonl.gz",
+      "size": 787538,
+      "sha256": "8df6a2c5aa1528847e77d3da28d3557c490df1d1760d7099f71e18c0f1d2c807"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1955-05.jsonl.gz",
+      "size": 8662908,
+      "sha256": "b459abb76a9930d38621f3b2544538d6f3ece2510d55af7f8bae59f6bc2e3576"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1955-06.jsonl.gz",
+      "size": 14354567,
+      "sha256": "cc6939596c5caf58008ff4320ea8c17717382d8c5d9cbfb3066953a77df29ccc"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1955-07.jsonl.gz",
+      "size": 16364940,
+      "sha256": "f40900460a87077eb55776e389281c3b41c96ceb6261bcd329b65572894b68d2"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1955-08.jsonl.gz",
+      "size": 261294,
+      "sha256": "2cbde4903b37ecd761cbbedc3b9cfbe2d8e6053ff8aa124b196ec9e465d50eda"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1955-09.jsonl.gz",
+      "size": 1114596,
+      "sha256": "1f20c2f441f739ae3e178d97fa58ebdc94d34346d5bfcfd763e68a76bc3531bc"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1955-10.jsonl.gz",
+      "size": 1205228,
+      "sha256": "c5dec595a2243e00f5768d06379563c8e61d715d0d087b609243ec6dad5dc00a"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1955-11.jsonl.gz",
+      "size": 1424068,
+      "sha256": "84b8820856967943165949f7facace13296cc51e85006bdb831e934351d4aaa2"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1955-12.jsonl.gz",
+      "size": 5632295,
+      "sha256": "7dcfdef3aee7f8a307b18731412d73d703b4f32663e6f3ff14637fc384f228fb"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1956-01.jsonl.gz",
+      "size": 534489,
+      "sha256": "f0cc7fa3c1aa1aa93193a3a37d26b4be7fad31d8730f0507106ebf47e7d7b653"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1956-02.jsonl.gz",
+      "size": 9170944,
+      "sha256": "e7da63c76a2cb20b5eeb7954d10a4c7fcbf220daf2e875afcaf771c8e2085dfc"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1956-03.jsonl.gz",
+      "size": 10693678,
+      "sha256": "6fd29263a391e5fcb864869f8cae63649d7447d92e86de8f19d4bae495c18179"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1956-04.jsonl.gz",
+      "size": 9253636,
+      "sha256": "1adca7be4224bc267231b3aa09e0c213a3d13479393f4a821adf0d70210ef9d6"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1956-05.jsonl.gz",
+      "size": 11460025,
+      "sha256": "431f37f6df1298f57be110489d2336ccf4215a059cf3eb2cc9f787b5939fd881"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1956-06.jsonl.gz",
+      "size": 1567365,
+      "sha256": "43eb1f5cccc68d1b84cb41219e3db48d4b5d9a5fc57d81dec48bb3b65448b09b"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1956-07.jsonl.gz",
+      "size": 727624,
+      "sha256": "44218eaf8adda42a76f43f481e71c15bf91982e53e4f73ea080aa14797f499c3"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1956-08.jsonl.gz",
+      "size": 678101,
+      "sha256": "417fc10fe00b22a7f3289e2670154d4f9ca5b4b63a8a36857b60b25693588f44"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1956-09.jsonl.gz",
+      "size": 919223,
+      "sha256": "d974a9ed194647233f1c6f0d025aabd4122ef811b4e2d3ff387d0a70c2c0aa8c"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1956-10.jsonl.gz",
+      "size": 1793415,
+      "sha256": "1778c47766e779916073dfdfdb1556529b4846af6dce240d2876dc9319ca8290"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1956-11.jsonl.gz",
+      "size": 4931582,
+      "sha256": "b05ab2e2452d70c9e4fefde4b3215c1fce541949f89827f92e35fbef2fdbe973"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1956-12.jsonl.gz",
+      "size": 3431221,
+      "sha256": "eaf630f2470a1c2e160a4b63456c37624bf72749db1bf8e994ceaae566952f25"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1957-01.jsonl.gz",
+      "size": 155493,
+      "sha256": "9817a42d803e1a9f52cfe7946880b7c50c7b0a6a3deb532246c5b4c5436c25da"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1957-02.jsonl.gz",
+      "size": 7147739,
+      "sha256": "a71705ceb6319e5877bf9937c45fca742abf1eb8e498d121902471c7b616e419"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1957-03.jsonl.gz",
+      "size": 14176123,
+      "sha256": "cfdff5b87c546221c21e6723754fdeaf8d4226e9dd8b2cd24c546265a6113bbc"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1957-04.jsonl.gz",
+      "size": 9696741,
+      "sha256": "acfdf9bfeb6cdef0e8e84d1260fa4ad750d1dedf3937bec469b6ac4ed0dd78a5"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1957-05.jsonl.gz",
+      "size": 7283746,
+      "sha256": "09126e3548dc0b48a18af4fbaf0f4d6698a1ae74775c4d795b71c14a4b544a93"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1957-06.jsonl.gz",
+      "size": 1214997,
+      "sha256": "89564c39ce08fe4bacf01af7238c3ebc25a965bb21d80a4c932df338fa68a86c"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1957-07.jsonl.gz",
+      "size": 1516895,
+      "sha256": "633b00837177ce1d342f378c6c994ee1013f895bc00518ca7d0473666f1ed535"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1957-08.jsonl.gz",
+      "size": 1259260,
+      "sha256": "3721e863f70af236dc175310e4ec1b523aa0b4241c6771bfefc3360c5860b983"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1957-09.jsonl.gz",
+      "size": 2297276,
+      "sha256": "7cdb0cb89f47b36a4282bd16188204eaa06f8c0a39b89db69580d876feef67e3"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1957-10.jsonl.gz",
+      "size": 2144205,
+      "sha256": "9b0997755dec2639842294836489ac41d339a88bdf602151cdab3b4982d9c901"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1957-11.jsonl.gz",
+      "size": 5118430,
+      "sha256": "77885df85febf10199ead16675fc2cec9396dec1a18a4fef7eed20251b5db5da"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1957-12.jsonl.gz",
+      "size": 1195700,
+      "sha256": "ecca75e315d1ed349fe433c30fda29c9d51bab0792666e3a6232006f864dc9cc"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1958-01.jsonl.gz",
+      "size": 503050,
+      "sha256": "3511a4f075b38b8e6db07b02ef639d95a4bb11e3405d5a8126c41520b55a1764"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1958-02.jsonl.gz",
+      "size": 8403888,
+      "sha256": "6d72f8db6bb2da5c91aeed41076512e94fc4717feaafcd409e8a37e43a1bab31"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1958-03.jsonl.gz",
+      "size": 14178677,
+      "sha256": "66b75de1de79e3e26cead64a17a9f92afd67d359ff49afd07b18cd59ae2b5fed"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1958-04.jsonl.gz",
+      "size": 9716984,
+      "sha256": "841a63f477589a3b7c8ee2a0f1ee66553a100dcf3541aeb8a27679aa9d6809d8"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1958-05.jsonl.gz",
+      "size": 98002,
+      "sha256": "0ed96f81fbb24eb021d58ff2f1f52cf5f28febe9465448c128c2a5be80c708ad"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1958-06.jsonl.gz",
+      "size": 4132501,
+      "sha256": "3bc9941c4fc7bfcb80127daa11b4ecf6a942fd23b919a8280414f18e13ad82ac"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1958-07.jsonl.gz",
+      "size": 4068449,
+      "sha256": "c23e497cb4904f44151bfaca38ebf4112ac81ae9b1698a694ca020e9bdca9ebd"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1958-08.jsonl.gz",
+      "size": 1787384,
+      "sha256": "f948133372428fa1ea2a5ab392fc81c326208008b31c430edb8ba6d5d1eedfc8"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1958-09.jsonl.gz",
+      "size": 2294290,
+      "sha256": "d64d63a665cffd5803ac04870f74770cbd594542b9c7efe83e1a7546e52415c1"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1958-10.jsonl.gz",
+      "size": 8377731,
+      "sha256": "f11bb1f197378ba57766dff6f97addceb05a258b1a34be2933c78e06cc08b161"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1958-11.jsonl.gz",
+      "size": 1036705,
+      "sha256": "a119e9f400baf69b22347523651c3b5149ad4b5d662622118b1b7b43362ff83f"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1958-12.jsonl.gz",
+      "size": 2306871,
+      "sha256": "9cc9231d1ad561521e7ec474b2185e25c555b3796faabb91de667d4b81f2f250"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1959-01.jsonl.gz",
+      "size": 597559,
+      "sha256": "c22e93014305bb038eac531819f2cd223ce552519610335bb27af5240c059138"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1959-02.jsonl.gz",
+      "size": 7277293,
+      "sha256": "fb23607f19b897cbcf1202cf017abe64acb0b31d93293b0f3690bc0a57298e09"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1959-03.jsonl.gz",
+      "size": 13636862,
+      "sha256": "83034d0f2c5be90da53db7691ad0c06086b271696135f250effe2ee6301d8f3f"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1959-04.jsonl.gz",
+      "size": 2266145,
+      "sha256": "7dcd564b025b277abe4281f068c7465ac2c2a2e51e59ca7e9eb2987447acb1df"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1959-05.jsonl.gz",
+      "size": 356627,
+      "sha256": "0bd2397d3ad6bea50ed1f89ccf425b36e8d768c413779ba53501caec3fd67b0d"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1959-06.jsonl.gz",
+      "size": 924182,
+      "sha256": "2a3d3b0e79c47bfa980be3613ac536a37d818d20be23beeb303ba40cd3c7d903"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1959-07.jsonl.gz",
+      "size": 1892056,
+      "sha256": "dc3ebc38a9a659dd09ada94c03d6e01ee94320cd64a89d1266cc4aa191820158"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1959-08.jsonl.gz",
+      "size": 1534715,
+      "sha256": "14c370e83aa1b32822dd0373589eb89262410ad0ba4d95b3a1879a7f216a7d45"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1959-09.jsonl.gz",
+      "size": 2213529,
+      "sha256": "67a1d7e6ef8b5717efcd04d43f00004b9f241793f954d9cc1dcfe23a39d05c02"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1959-10.jsonl.gz",
+      "size": 2505357,
+      "sha256": "7db871019299393ff00d8539d3e28b74bf941186cbfad2d0c480c8d96ead0edd"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1959-11.jsonl.gz",
+      "size": 8787390,
+      "sha256": "cc7355a65a546260ae34f1021c71f4c2e9f3b468fbfe38fd10a3ecaa74900e50"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1959-12.jsonl.gz",
+      "size": 7331249,
+      "sha256": "24e21796efc99246d575472abdbf12b1d8c1a86143afdae03721eed433d38062"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1960-01.jsonl.gz",
+      "size": 58470,
+      "sha256": "3af984548002a0d284c53e228dfb56672d4650608c45207bf5c2aef40a07694c"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1960-02.jsonl.gz",
+      "size": 7093749,
+      "sha256": "62d754fb034a258905c88d17401036d4bd6c68a47c9d0c901e0345f7108d3253"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1960-03.jsonl.gz",
+      "size": 12524528,
+      "sha256": "9a4716da09e9e7cdcc11200dd76863a356ff5642fa50a845d5272550d62d4da1"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1960-04.jsonl.gz",
+      "size": 6737441,
+      "sha256": "8fc638352974679a3918da43c5c5250a63dc1f1ea1715ecf3e5e4a84bfa9ea20"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1960-05.jsonl.gz",
+      "size": 4199105,
+      "sha256": "f716d3954a6b83ebe936ef4ffb737e720b8afb5401c9d38fc35766cdf5ee09a5"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1960-06.jsonl.gz",
+      "size": 654302,
+      "sha256": "5f99972a0b75d7e10f2098a7ccf873431bedc7cabceb0a73ec52b4f8b34453ca"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1960-07.jsonl.gz",
+      "size": 570375,
+      "sha256": "97d2fb095ef4cbfb7f96b6f8afd2d34e8d7ad8037ea513effcc93253dfd9bce4"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1960-08.jsonl.gz",
+      "size": 1494901,
+      "sha256": "f1f8d1c3272d0a0fe0facda8ecbef066265abaaade504b761f882b4652427337"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1960-09.jsonl.gz",
+      "size": 1341582,
+      "sha256": "c71fd85401129c73cea5cbf97de73b6f129a29513cf6716c20c124aab76de396"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1960-10.jsonl.gz",
+      "size": 1407345,
+      "sha256": "29e7152d34f6b8731d61276bb29889584a5badb16788b576b29da3349b6a2d2e"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1960-11.jsonl.gz",
+      "size": 455280,
+      "sha256": "9aeaa58359da6f1b3a727f1b4b368a8e4e0bceab28353c737058f4318ea8cae9"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1960-12.jsonl.gz",
+      "size": 3648837,
+      "sha256": "919412679dc12a8640e0b048816f4fef5db365c7b0be037e7cfe991b532d0544"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1961-01.jsonl.gz",
+      "size": 285021,
+      "sha256": "61b96b244b6ecba035ab8cc5fe93ead94239496353d48dd9f56fff7b8d7003f9"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1961-02.jsonl.gz",
+      "size": 8281817,
+      "sha256": "a395548771b2ec3e47079541f465fb18267b4fe90a1347d3b1a3c4e8fcb213c2"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1961-03.jsonl.gz",
+      "size": 12891411,
+      "sha256": "54402a43b28f4c7d4e33339a7ae72c30c07e3022865a7c07fc483bffd707a9b7"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1961-04.jsonl.gz",
+      "size": 8845836,
+      "sha256": "a348246afe36c5713874e31f8e9d915be7e5d93962620e8b7174b277bb093df6"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1961-05.jsonl.gz",
+      "size": 10110573,
+      "sha256": "be3b63c3ed1e9a3393b836b5d13837a3fd28ad203635de1b381061fe6511e7a1"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1961-06.jsonl.gz",
+      "size": 2757694,
+      "sha256": "f4925710faa239a75e00282440eab458d08995bbe182ac357117b0242f31692b"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1961-07.jsonl.gz",
+      "size": 900428,
+      "sha256": "f91058874af570dcb9e854ebd9c4e665aa212ca834dd7af0f46f7387beda9770"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1961-08.jsonl.gz",
+      "size": 715090,
+      "sha256": "a1db429552a4b1ac3561348c15f35087c0f133243f1cc4faa002f4eecdf02fb5"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1961-09.jsonl.gz",
+      "size": 702277,
+      "sha256": "c1de0feb3cbf945ee14675a8271b2305e1fe3e3eb1d051713d169c62b566cf1a"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1961-10.jsonl.gz",
+      "size": 11132914,
+      "sha256": "5ace3a6d2bb3419677d0e91a3e1989e2f09b51ed84ec850db283ee220d699a6a"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1961-11.jsonl.gz",
+      "size": 644834,
+      "sha256": "647ab1a71661a75f761d23b385568f5bb63c89f8afbf8c8b06af02e9f7333587"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1961-12.jsonl.gz",
+      "size": 1345616,
+      "sha256": "8af9dd966adfc14caf341bd1838cd5e9760562a772c2893851c4f8e063415582"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1962-01.jsonl.gz",
+      "size": 1261121,
+      "sha256": "83edfa12eb0524b652ecf1ff290770fd66469cc10114742bd82c8f86421ded61"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1962-02.jsonl.gz",
+      "size": 10329570,
+      "sha256": "75bd16811bea78e052f9d50b2c827b9f5950329ef392f169274223439d5f2f87"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1962-03.jsonl.gz",
+      "size": 14140040,
+      "sha256": "2b7183e0a80063928ed4f4911f133135cfb4f9c595096f86a7b904c035201d10"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1962-04.jsonl.gz",
+      "size": 10812412,
+      "sha256": "60cc8407f4750fe2b289343f31defbad1e2bec6001124c80ca54844dab303bf3"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1962-05.jsonl.gz",
+      "size": 2284214,
+      "sha256": "06f934a86e8dc6af52ed5bf1e86d78d9a466fe40fe4892eb2473ff192e17e460"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1962-06.jsonl.gz",
+      "size": 498470,
+      "sha256": "a8a7967e953f30d963b8256c61113555e22a9c20819b013837ef54cb293fb95d"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1962-07.jsonl.gz",
+      "size": 569459,
+      "sha256": "3fa81ecb0e3d34857b5d898a0be43d45641e3afad06a33fe6645e3170901c8fa"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1962-08.jsonl.gz",
+      "size": 6606544,
+      "sha256": "bd7ebe13eb106f5bd79a52ccb36551875ebbf3647afd133515233e465ff7e3c6"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1962-09.jsonl.gz",
+      "size": 1756150,
+      "sha256": "51b19c1d348cda419b2d31cb09a688fdf1e48e219b41a8121c389d365417160a"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1962-10.jsonl.gz",
+      "size": 1958356,
+      "sha256": "4f1168cff396e624b28e7172dc387a39955595478536e7de8bf52c506f93c550"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1962-11.jsonl.gz",
+      "size": 1648880,
+      "sha256": "4c9222930c9a1a4bb86af00841f61331b476b651dcd9763a099fee40f1ed80ae"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1962-12.jsonl.gz",
+      "size": 2467427,
+      "sha256": "801b430fa597118766f62cdae937227e4420b23fb55bd9a29e7836febeb704b5"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1963-01.jsonl.gz",
+      "size": 1296574,
+      "sha256": "afafa4f3e0cb7fceb275887e098b2eb7541155e212d07c5a533f4c9d0f2b549c"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1963-02.jsonl.gz",
+      "size": 10519695,
+      "sha256": "a7ea587103aa196867c6c80b3fef44c1418058a7de3183705123806a79f439d4"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1963-03.jsonl.gz",
+      "size": 11413898,
+      "sha256": "0d26253f09dc6efa2505156c3dad67db84fbf77d0835b95a387f82e0f89e44bc"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1963-04.jsonl.gz",
+      "size": 46629,
+      "sha256": "3cd5dca7c98c5b15ed1b936a872d2e8f393cbf32f61bf11a0ef2c757915b26fd"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1963-05.jsonl.gz",
+      "size": 5599024,
+      "sha256": "6ff597e4f7529ae319d7c92b215ef2389f7ee4bac2cdcddd60f7e769c3aeb844"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1963-06.jsonl.gz",
+      "size": 9642284,
+      "sha256": "716136a21586e1a9c0e3333fc96439e81b3e336d69bfcdcf0dd43ea160ae2a54"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1963-07.jsonl.gz",
+      "size": 1568469,
+      "sha256": "ed792a5907e59492590f9c486e99b29024b51832223e5f03ceb337838bdb489a"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1963-08.jsonl.gz",
+      "size": 39,
+      "sha256": "568a50a614a7dac761f4ea23fc5257e26007babd2f8735a987ae37475366db07"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1963-09.jsonl.gz",
+      "size": 39,
+      "sha256": "41bd038b4b31bae2f53fa4537c4ce012724d5f15b013781af3d3aacd2392e9fd"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1963-10.jsonl.gz",
+      "size": 343612,
+      "sha256": "f197e46aa1669d879e75a00a8c8fef75357eadc93a727f29a9219ec2c2daff53"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1963-11.jsonl.gz",
+      "size": 293562,
+      "sha256": "ca6439ff50607afd531f3fc5577911b5133ffd12cb63ee0449b6480bdea75d8c"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1963-12.jsonl.gz",
+      "size": 2607946,
+      "sha256": "5e9696512921888c1511a2ed5e50cc0757f87f7923bb5c60e581e89ec7a3d417"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1964-01.jsonl.gz",
+      "size": 1065265,
+      "sha256": "813c80a614ad171768828b3c77f484fb2b035a581b8ce0999211a1d8541f082d"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1964-02.jsonl.gz",
+      "size": 9865367,
+      "sha256": "d70bb1428e8ceebfe3404d6397614ce1c7fd35d7f83b0a94459c0bbecb22a5cc"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1964-03.jsonl.gz",
+      "size": 13034671,
+      "sha256": "1985747e1d932e41ef71c0087b26277d7e45a84dc086803d1aa97da6badbc5a4"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1964-04.jsonl.gz",
+      "size": 8925817,
+      "sha256": "a54fa4115b76428224edf1d96c18f00554ea9c86b94be62b95bd59bed71ba107"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1964-05.jsonl.gz",
+      "size": 7252820,
+      "sha256": "ba5690d2a6d8d2c34ec225282f98c509c1b9c00a9bd2aeb77db9caf8d5ce4d4e"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1964-06.jsonl.gz",
+      "size": 9240025,
+      "sha256": "aca9031f71862c0b463ec7f3adfc7abb90923b9c997c909d2ad4dd8e8e4f168a"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1964-07.jsonl.gz",
+      "size": 1147269,
+      "sha256": "875d474b00fa7f80ba2ff4070eb5d4d85ed6ac125c57f3609f6022296a0171e4"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1964-08.jsonl.gz",
+      "size": 1127019,
+      "sha256": "33955d56f90dabf6c8eabed15c0f0e5b1a8adb91b32da9d30ec7afb24f1707c9"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1964-09.jsonl.gz",
+      "size": 2096045,
+      "sha256": "2497bfc7113c5d4047fd1a83c6f61a1f73b9d2df1acee10bd8e60717a66838ab"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1964-10.jsonl.gz",
+      "size": 2085097,
+      "sha256": "050612a9f40d859bb09b88e5d0b41040665e68115fbbf93be1f6f7b57d256a20"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1964-11.jsonl.gz",
+      "size": 881849,
+      "sha256": "94f90fb537b9162ba42bf8cc069c8181cda4bb67843039116168982f6392275a"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1964-12.jsonl.gz",
+      "size": 4251646,
+      "sha256": "5618b6911f76ed745e7e09fbdfc84b279e11c82bfdfc50f3eed7f89cd656455b"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1965-01.jsonl.gz",
+      "size": 615194,
+      "sha256": "7c21848ba671da69b942bbddb7288bf6101b35a21b783def50a8d4a624c3457c"
+    },
+    {
+      "path": "/Users/simon/Desktop/ALL_PARL/corpora/JP/raw/1965-02.jsonl.gz",
+      "size": 7509990,
+      "sha256": "48e6a244162a28315b1e3dd493a01463f1c7c8ed0c963c8fa20519173b072d34"
+    }
+  ]
+}

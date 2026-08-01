@@ -1,14 +1,27 @@
 # Environment
 
 ## Compute hosts
-- **akdeniz.lan.cmu.edu** — 32 cores, 124 GB RAM, Ubuntu (kernel below). Primary.
-  Bulk data on `/mnt/constantinople` (11 TB shared volume), symlinked into `~/ALL_PARL/`.
-- **ORCHARD** (CMU GPU cluster, Slurm) — used for CPU-only overflow on the
-  `preempt` partition (7,696 CPUs / 37 nodes; 4-node-per-user QOS cap, so jobs are
-  packed onto one 208-CPU node). Staging dir `/project/community/sdedeo/ALL_PARL`.
-  Reached from akdeniz via its own authenticated gcloud (data never transits a laptop).
+- **Local Mac** — repository, synthesis, validation, LaTeX build, and a partial,
+  resumable copy of the corpus/result trees. It also ran the smaller comparative
+  corpus jobs after theta transfer.
+- **ORCHARD** (CMU cluster, Slurm) — primary heavy-compute workhorse. CPU jobs
+  used the `preempt` partition with staging under
+  `/project/community/sdedeo/ALL_PARL`; the high-replication focal grids and
+  all-corpus jobs were frozen there before transfer to the Mac.
+- **akdeniz.lan.cmu.edu** — 32 cores, 124 GB RAM, Ubuntu (kernel below).
+  Acquisition source and light parsing only. Bulk data live on
+  `/mnt/constantinople/simon/ALL_PARL/{corpora,results}` and are symlinked into
+  `~/ALL_PARL/`. During the extension, every akdeniz job was niced and no more
+  than four worker processes were used concurrently.
+
+ORCHARD was reached from the Mac with authenticated `gcloud` IAP tunneling.
+Large source trees were transferred directly from akdeniz to the Mac with
+resumable rsync; that transfer was paused before a complete content comparison.
 
 ## Software
+- Final Mac synthesis: Python 3.10.13; NumPy 2.2.5; pandas 2.2.3; SciPy
+  1.15.2; statsmodels 0.14.6; Matplotlib 3.10.1; R 4.3.2; pdfTeX
+  1.40.29 (TeX Live 2026/MacPorts).
 - Python:
 Python 3.12.3
 - gcc:

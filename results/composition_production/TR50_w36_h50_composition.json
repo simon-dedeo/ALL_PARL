@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-08-01T15:13:56.922251+00:00",
+  "args": {
+    "cc": "TR50",
+    "base": "/project/community/sdedeo/ALL_PARL",
+    "minlen": 50,
+    "w": 36,
+    "min_group": 5,
+    "outdir": "/project/community/sdedeo/ALL_PARL/results_composition"
+  },
+  "main_group": "TRTBMM_",
+  "script_sha256": "c42b5a84f9d622838bebd837978d73ff902d3f62356e50c3a684cd1b9dadafe6",
+  "inputs": {
+    "corpora/TR50/documents.txt": "8ccf73757d7e984cb58e27a5aaaaae0198ae366c0f090209230e0ee860871e0a",
+    "corpora/TR50/speech_ids.txt": "c2c3357d6aa741f2c7c341a845042c1f51611fcbd64d4bad9df9508a142c5f0e",
+    "corpora/TR50/speech_groups.txt": "b435f41affdd07710cb6030926943eb5a7197cc19f72c79d841685a8a0eae59d",
+    "corpora/TR50/analysis_metadata.tsv.gz": "c3816283e7a1ed8230fbbdae1c70532ced513abfe05d2d0eed8ee00eb8288371",
+    "results/TR50/lda/theta.txt": "045b66be2348d7d0d524bc93940d056633c59836d936ba729af0e769e9a22869"
+  },
+  "interpretation": "Descriptive within-era demeaning; not causal inference."
+}

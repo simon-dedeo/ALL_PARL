@@ -1,0 +1,2 @@
+cc	period	n_speeches	gamma	within_day_null_mean	within_day_null_lo	within_day_null_hi	within_day_premium	p_within_greater	p_within_less	n_within	day_null_mean	day_null_lo	day_null_hi	day_chronology_premium	p_day_greater	p_day_less	n_day
+ZA	ALL	57829	0.30330223724931904	0.23065219921982616	0.22660747888335167	0.23457043520121315	0.07265003802949288	0.001996007984031936	1.0	500	0.31444617956782395	0.3091680212300925	0.320822476319098	-0.011143942318504907	1.0	0.00398406374501992	250

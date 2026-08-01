@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "robust_script_sha256": "b7c5d757d31dbf7bef8e0fe63308923938bc69a9c140547ce284bd067a740be8",
+  "chamber_override_script_sha256": "9d57312c2cebc43a981bba44b152f797d15dd286890329a3a00188d975d66654",
+  "yearly_script_sha256": "21c761d8e1d70c050a9ccde3a25790a590ef2c1e45e9589cb849f08a07cb1ea0",
+  "composition_script_sha256": "c42b5a84f9d622838bebd837978d73ff902d3f62356e50c3a684cd1b9dadafe6",
+  "selection_script_sha256": "2948ea2c22a2ec0edf662f43827448ec7010f961e16c6d224adbd1ea87bf50ff",
+  "robust_dependency_sha256": {
+    "code/ntr.py": "fcfaf58039452ed6de26c140f138c9ea95ba9d485d0ec163afaa6e723b0ad9c0",
+    "code/era_harmonized.py": "f9dbfe94c0d8a3607aab174967ab5aad0104ececa18c2ab15b0d775156f8e57d"
+  },
+  "corpora": 12,
+  "primary_specs": 72,
+  "block_specs": 12,
+  "annual_series": 6,
+  "composition_corpora": 12,
+  "manifest_files": 290,
+  "warnings": [],
+  "errors": []
+}

@@ -1,0 +1,136 @@
+{
+  "created_utc": "2026-08-01T16:31:40.239421+00:00",
+  "thresholds": [
+    0,
+    20,
+    50,
+    100,
+    200
+  ],
+  "uk_target": "commons",
+  "interpretation": "Retention is defined within chamber before chair removal; each aligned input row is one uniquely identified speech; windows operate on the retained speech sequence.",
+  "inputs": {
+    "GRDEEP": {
+      "documents_rows": 777509,
+      "speech_id_rows": 777509,
+      "speech_id_unique": 777509,
+      "speech_id_blank": 0,
+      "groups_rows": 777509,
+      "documents_sha256": "6e1df90de8d8bfb3795128885a076bde4d1090f2d1be9bb9dd63b3ede894782e",
+      "speech_ids_sha256": "49f64b809260615b8d5e0aad313ba5b6a0aa8b7cb74f45575b3324aeebefb63b",
+      "groups_sha256": "f3c411b8a85cb2855f38308124879c0948e731d363067b4770529a05d0f37d7f"
+    },
+    "TR": {
+      "documents_rows": 346509,
+      "speech_id_rows": 346509,
+      "speech_id_unique": 346509,
+      "speech_id_blank": 0,
+      "groups_rows": 346509,
+      "documents_sha256": "db87360bd954d16a6e97b52b49c5989b5be03ca2552975899b416a524e8d96cd",
+      "speech_ids_sha256": "f02449a695a003a1a4775a9c3153904c1e5885c3749c306bb35ecd5970625e40",
+      "groups_sha256": "d680eb88eefbb54713a31927ebe27b7d670970d2ae8d9d44b1ee9db06fca0fb7"
+    },
+    "TR50": {
+      "documents_rows": 414258,
+      "speech_id_rows": 414258,
+      "speech_id_unique": 414258,
+      "speech_id_blank": 0,
+      "groups_rows": 414258,
+      "documents_sha256": "8ccf73757d7e984cb58e27a5aaaaae0198ae366c0f090209230e0ee860871e0a",
+      "speech_ids_sha256": "c2c3357d6aa741f2c7c341a845042c1f51611fcbd64d4bad9df9508a142c5f0e",
+      "groups_sha256": "b435f41affdd07710cb6030926943eb5a7197cc19f72c79d841685a8a0eae59d"
+    },
+    "ZA": {
+      "documents_rows": 121305,
+      "speech_id_rows": 121305,
+      "speech_id_unique": 121305,
+      "speech_id_blank": 0,
+      "groups_rows": 121305,
+      "documents_sha256": "f15ac10a17b4d7dcc0de02e6f5520bf6dba9a6b043e60a250a6d06a99560d7f4",
+      "speech_ids_sha256": "2be0066a4ee06bc2f31e8715394687838e6def62039f13fb45db160b29cc5894",
+      "groups_sha256": "4b92b92c87c609b3c7d4c993432526e5044ac055fcc630dc8578010e4f7007b6"
+    },
+    "IL": {
+      "documents_rows": 1402724,
+      "speech_id_rows": 1402724,
+      "speech_id_unique": 1402724,
+      "speech_id_blank": 0,
+      "groups_rows": 1402724,
+      "documents_sha256": "072f07a9f997d2f4dfdaf9d24afcf6d4560976a4bf74ada21e63385dc54df371",
+      "speech_ids_sha256": "566a5a86afa1f41a931b7241579b87c52e649c5020edb8f208282e601fe8ee35",
+      "groups_sha256": "8babda895523d4abb2803f195238e1cc497ce5394d3830c51d381a2b38ad80b5"
+    },
+    "HK": {
+      "documents_rows": 619598,
+      "speech_id_rows": 619598,
+      "speech_id_unique": 619598,
+      "speech_id_blank": 0,
+      "groups_rows": 619598,
+      "documents_sha256": "a8c3dcd0922bfa97a8ddd4dee77c90a57d2ebdad1cca9c478a6f1bcc6b4393bf",
+      "speech_ids_sha256": "524f78e0e80a0e9059a765773cd04186dd0dbf755a04bf59b46da964bc75dcf2",
+      "groups_sha256": "8eca844a59436044f349fc8e80e743c1fc3404c06c14def164952fc90d73de5e"
+    },
+    "PL": {
+      "documents_rows": 194981,
+      "speech_id_rows": 194981,
+      "speech_id_unique": 194981,
+      "speech_id_blank": 0,
+      "groups_rows": 194981,
+      "documents_sha256": "8c6d69e82e2ee8234fa17cd7160676febcc5996406b3c4e0dba72fb5b5c79d84",
+      "speech_ids_sha256": "c5e24686cbda065b848052d07b1edf6713892afd8e3e7d3acb88eaf6823168d0",
+      "groups_sha256": "ce4dfdbac53895f6d9d894ca854ad255548cb576bfd25fde0bebe0b7f6b5c995"
+    },
+    "UA": {
+      "documents_rows": 339472,
+      "speech_id_rows": 339472,
+      "speech_id_unique": 339472,
+      "speech_id_blank": 0,
+      "groups_rows": 339472,
+      "documents_sha256": "d5977db3ceb39ad185a424a930a8e8fb7b9e199f353f91b7c0b6aa629934b4c7",
+      "speech_ids_sha256": "580095329b52717ea4c1eae718e1c3b6e88ca82e1ce1252da1fdcc93352b02dc",
+      "groups_sha256": "abf2ebee21b7ff1993dd5775a202eb664f0cd0310576dae5c8cd3e89813643a7"
+    },
+    "HU": {
+      "documents_rows": 109708,
+      "speech_id_rows": 109708,
+      "speech_id_unique": 109708,
+      "speech_id_blank": 0,
+      "groups_rows": 109708,
+      "documents_sha256": "a79789d2ee43a4efbfff4c11fde19d9aa42e379cfee1cb2fc4708b1149970fe8",
+      "speech_ids_sha256": "de62b5d2a65558183a0328df16083bdae2f22103b690db0252c9d1f556c97789",
+      "groups_sha256": "6d643a87cbab9b0b520f528d05af8b347fdb78d36d731737b729ffdcdf357190"
+    },
+    "RS": {
+      "documents_rows": 268253,
+      "speech_id_rows": 268253,
+      "speech_id_unique": 268253,
+      "speech_id_blank": 0,
+      "groups_rows": 268253,
+      "documents_sha256": "c7ca796c4c1e7c44fd88e944cbf5fdff5ec9d226b882576bb0ad8173e9ede921",
+      "speech_ids_sha256": "029d8ccad7ffb1626c5edb53bac72eeafc684161d98c98c5e52300b8c0986404",
+      "groups_sha256": "dd58939acc0f2afeedfa974bafe06e53a68faa1a3dafdf318b4f3861d878ead7"
+    },
+    "HR": {
+      "documents_rows": 411544,
+      "speech_id_rows": 411544,
+      "speech_id_unique": 411544,
+      "speech_id_blank": 0,
+      "groups_rows": 411544,
+      "documents_sha256": "1166e897e6297819f3ba3d2f34d1625b3c8b2df4466ee6d0626445a07fdd9a0f",
+      "speech_ids_sha256": "4499d56819f6df1b1e256526daf3db7670b08957bff1a53c56186bb580fc864a",
+      "groups_sha256": "4d413c8a437ef0ffd9e19523185020ab83f9589c69c867525a10de6d71f6a514"
+    },
+    "GB": {
+      "documents_rows": 624127,
+      "speech_id_rows": 624127,
+      "speech_id_unique": 624127,
+      "speech_id_blank": 0,
+      "groups_rows": 624127,
+      "documents_sha256": "60fac84a1e477b39b8608702b1b96a162341e0a129a90a10750159c52761e245",
+      "speech_ids_sha256": "2dff6335647614bd339124a5d225913392ced50e29e55e782f7be2e87e9574bc",
+      "groups_sha256": "b4caca7864d03f7f269d71676780872e35c33e7d6fc075f240da28079b3ff3bb"
+    }
+  },
+  "output_sha256": "a107e2d9a71bd067ab61d74332648596af8afc6c9f3ef5f46c6dc33e112c3470",
+  "script_sha256": "2948ea2c22a2ec0edf662f43827448ec7010f961e16c6d224adbd1ea87bf50ff"
+}
