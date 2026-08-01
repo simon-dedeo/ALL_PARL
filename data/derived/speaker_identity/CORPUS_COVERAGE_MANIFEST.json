@@ -1,8 +1,8 @@
 {
-  "schema": "allparl-speaker-identity-coverage-v1",
+  "schema": "allparl-speaker-identity-coverage-v2",
   "coverage_definition": "Earliest and latest dated rows in the parsed standard-format corpus inventory; these are access ranges, not continuous-observation or exact estimation ranges.",
-  "primary_source": "ParlaMint 5.0; all 24 primary systems",
-  "alternative_source_definition": "Separately acquired and parsed corpus for a parliament in the primary sample; shown for provenance and not included in the paper's estimates.",
+  "source": "ParlaMint 5.0; all 24 systems analyzed in the paper",
+  "source_record": "CLARIN.SI handle 11356/2004; Erjavec et al. (2025)",
   "primary_systems": [
     "AT",
     "BA",
@@ -29,47 +29,13 @@
     "TR",
     "UA"
   ],
-  "alternative_corpora": {
-    "PSAT": [
-      "AT",
-      "ParlSpeech V2"
-    ],
-    "PSCZ": [
-      "CZ",
-      "ParlSpeech V2"
-    ],
-    "PSDK": [
-      "DK",
-      "ParlSpeech V2"
-    ],
-    "PSES": [
-      "ES",
-      "ParlSpeech V2"
-    ],
-    "PSGB": [
-      "GB",
-      "ParlSpeech V2"
-    ],
-    "PSNL": [
-      "NL",
-      "ParlSpeech V2"
-    ],
-    "GRDEEP": [
-      "GR",
-      "Greek Parliament Proceedings"
-    ],
-    "TR50": [
-      "TR",
-      "Demirtas TBMM"
-    ]
-  },
   "inputs": {
     "MANIFEST.md": "b51cc82b31132cf7aee017cf22334cbf9e38aacc24f551facee53418f8f8b1d5",
     "PROVENANCE.md": "d32211655a3f79cc7d9b136330e20d8582669ce5e03c0429b44f84bfb4b4dde1"
   },
   "output": "data/derived/speaker_identity/corpus_coverage.tsv",
-  "output_rows": 32,
-  "output_sha256": "09a36754a2b1bcabf2d4d146823dc082bce90f13a19adcd8364920f03cc78d63",
-  "script_sha256": "022975efba263dd99e1c311d102c10c2094c1961ca08f14aa0a8b431f4e8b7c8",
+  "output_rows": 24,
+  "output_sha256": "e14860cd8aac9aecf082061ccd1050b2677e58967cff3310076755392fac29e5",
+  "script_sha256": "ec5322168607c03db0231bd86b704ccc9f6ea1c00d15631073d449f1fe8e2214",
   "status": "PASS"
 }

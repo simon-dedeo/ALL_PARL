@@ -1,11 +1,5 @@
 #!/usr/bin/env python3
-"""Freeze temporal coverage and source provenance for the paper's appendix.
-
-Primary rows are the 24 ParlaMint corpora used in the speaker-identity paper.
-Alternative rows are separately acquired, parsed corpora for the same
-parliaments; they are shown to disclose available coverage, not to imply that
-they enter the reported estimates.
-"""
+"""Freeze ParlaMint temporal coverage for the paper's appendix."""
 
 from __future__ import annotations
 
@@ -29,18 +23,6 @@ SYSTEM_NAMES = {
     "NL": "Netherlands", "PL": "Poland", "PT": "Portugal", "RS": "Serbia",
     "SI": "Slovenia", "TR": "Turkey", "UA": "Ukraine",
 }
-ALTERNATIVES = {
-    "PSAT": ("AT", "ParlSpeech V2"),
-    "PSCZ": ("CZ", "ParlSpeech V2"),
-    "PSDK": ("DK", "ParlSpeech V2"),
-    "PSES": ("ES", "ParlSpeech V2"),
-    "PSGB": ("GB", "ParlSpeech V2"),
-    "PSNL": ("NL", "ParlSpeech V2"),
-    "GRDEEP": ("GR", "Greek Parliament Proceedings"),
-    "TR50": ("TR", "Demirtas TBMM"),
-}
-
-
 def sha256(path: Path) -> str:
     digest = hashlib.sha256()
     with path.open("rb") as handle:
@@ -65,8 +47,8 @@ def parsed_inventory() -> dict[str, dict[str, object]]:
             "start_date": match.group("start"),
             "end_date": match.group("end"),
         }
-        # The inventory contains an earlier and a final TR50 parse. Retain the
-        # larger final standard-format corpus deterministically.
+        # If an inventory ever contains multiple parses, retain the largest
+        # standard-format corpus deterministically.
         previous = rows.get(record["corpus_code"])
         if previous is None or record["n_speeches_inventory"] > previous["n_speeches_inventory"]:
             rows[record["corpus_code"]] = record
@@ -75,7 +57,7 @@ def parsed_inventory() -> dict[str, dict[str, object]]:
 
 def main() -> None:
     inventory = parsed_inventory()
-    missing = sorted((set(PRIMARY) | set(ALTERNATIVES)) - set(inventory))
+    missing = sorted(set(PRIMARY) - set(inventory))
     if missing:
         raise ValueError(f"coverage inventory is missing corpora: {missing}")
 
@@ -89,16 +71,6 @@ def main() -> None:
             "source_name": f"ParlaMint-{code}",
             "analysis_use": "Analyzed in paper",
         })
-    for corpus_code, (system, source_name) in ALTERNATIVES.items():
-        rows.append({
-            "system": system,
-            "system_name": SYSTEM_NAMES[system],
-            **inventory[corpus_code],
-            "source_family": "Separately acquired",
-            "source_name": source_name,
-            "analysis_use": "Available alternative; not analyzed in paper",
-        })
-
     frame = pd.DataFrame(rows).sort_values(
         ["system", "analysis_use", "corpus_code"], kind="stable",
     )
@@ -111,18 +83,14 @@ def main() -> None:
     output = OUTDIR / "corpus_coverage.tsv"
     frame.to_csv(output, sep="\t", index=False)
     manifest = {
-        "schema": "allparl-speaker-identity-coverage-v1",
+        "schema": "allparl-speaker-identity-coverage-v2",
         "coverage_definition": (
             "Earliest and latest dated rows in the parsed standard-format corpus inventory; "
             "these are access ranges, not continuous-observation or exact estimation ranges."
         ),
-        "primary_source": "ParlaMint 5.0; all 24 primary systems",
-        "alternative_source_definition": (
-            "Separately acquired and parsed corpus for a parliament in the primary sample; "
-            "shown for provenance and not included in the paper's estimates."
-        ),
+        "source": "ParlaMint 5.0; all 24 systems analyzed in the paper",
+        "source_record": "CLARIN.SI handle 11356/2004; Erjavec et al. (2025)",
         "primary_systems": PRIMARY,
-        "alternative_corpora": ALTERNATIVES,
         "inputs": {
             "MANIFEST.md": sha256(ROOT / "MANIFEST.md"),
             "PROVENANCE.md": sha256(ROOT / "PROVENANCE.md"),

@@ -264,58 +264,33 @@ def readme_main_claims(derived: Path, figures: Path) -> None:
 
 
 def coverage_timeline(derived: Path, figures: Path) -> None:
-    """Temporal access ranges, separated by analyzed and alternative sources."""
+    """Temporal access ranges for the 24 analyzed ParlaMint corpora."""
     frame = pd.read_csv(derived / "corpus_coverage.tsv", sep="\t")
     frame["start"] = pd.to_datetime(frame.start_date)
     frame["end"] = pd.to_datetime(frame.end_date)
-    primary = frame[frame.analysis_use == "Analyzed in paper"].sort_values(
-        ["start", "system"], ascending=[False, True])
-    alternatives = frame[frame.analysis_use != "Analyzed in paper"].sort_values(
+    primary = frame.sort_values(
         ["start", "system"], ascending=[False, True])
 
-    fig, (top, bottom) = plt.subplots(
-        2, 1, figsize=(7.15, 8.7),
-        gridspec_kw={"height_ratios": [3, 1.15]},
-    )
-
-    def panel(axis: plt.Axes, data: pd.DataFrame, color: str,
-              title: str, xmin: str) -> None:
-        y = np.arange(len(data))
-        labels = [f"{row.system}  {row.system_name}" for row in data.itertuples()]
-        axis.hlines(y, data.start, data.end, color=color, lw=5, alpha=.9)
-        axis.scatter(data.start, y, color=color, marker="|", s=55, linewidths=1.2)
-        axis.scatter(data.end, y, color=color, marker="|", s=55, linewidths=1.2)
-        axis.set_yticks(y)
-        axis.set_yticklabels(labels, fontsize=7.2)
-        axis.set_xlim(pd.Timestamp(xmin), pd.Timestamp("2025-01-01"))
-        axis.xaxis.set_major_locator(mdates.YearLocator(5 if xmin != "1950-01-01" else 10))
-        axis.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
-        axis.grid(axis="x", color="#dddddd", lw=.55)
-        axis.set_title(title, loc="left", fontsize=10)
-        axis.set_xlabel("First to last dated speech in parsed corpus")
-
-    panel(
-        top, primary, "#176B87",
-        "A. ParlaMint 5.0 corpora used in the reported estimates",
-        "1990-01-01",
-    )
-    panel(
-        bottom, alternatives, "#B35C1E",
-        "B. Separately acquired alternatives for overlapping parliaments (not analyzed here)",
-        "1950-01-01",
-    )
-    for y, row in enumerate(alternatives.itertuples()):
-        bottom.annotate(
-            row.source_name, (row.end, y), xytext=(4, 0),
-            textcoords="offset points", va="center", fontsize=6.8,
-        )
-    fig.suptitle("Temporal coverage and corpus provenance", fontsize=12, y=.995)
+    fig, axis = plt.subplots(figsize=(7.15, 6.7))
+    y = np.arange(len(primary))
+    labels = [f"{row.system}  {row.system_name}" for row in primary.itertuples()]
+    axis.hlines(y, primary.start, primary.end, color="#176B87", lw=5, alpha=.9)
+    axis.scatter(primary.start, y, color="#176B87", marker="|", s=55, linewidths=1.2)
+    axis.scatter(primary.end, y, color="#176B87", marker="|", s=55, linewidths=1.2)
+    axis.set_yticks(y)
+    axis.set_yticklabels(labels, fontsize=7.2)
+    axis.set_xlim(pd.Timestamp("1990-01-01"), pd.Timestamp("2025-01-01"))
+    axis.xaxis.set_major_locator(mdates.YearLocator(5))
+    axis.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
+    axis.grid(axis="x", color="#dddddd", lw=.55)
+    axis.set_xlabel("First to last dated speech in parsed ParlaMint 5.0 corpus")
+    fig.suptitle("Temporal coverage of the 24 analyzed ParlaMint corpora", fontsize=12, y=.995)
     fig.text(
-        .5, .002,
-        "Ranges show access, not continuous observation. Panel B discloses available alternatives and does not extend the estimation sample.",
+        .5, .01,
+        "All reported estimates use ParlaMint 5.0. Ranges show access, not continuous observation.",
         ha="center", fontsize=7.2,
     )
-    fig.subplots_adjust(left=.28, right=.97, bottom=.08, top=.94, hspace=.38)
+    fig.subplots_adjust(left=.28, right=.97, bottom=.1, top=.94)
     save(fig, figures / "appendix_corpus_coverage")
 
 

@@ -1,33 +1,25 @@
 system	system_name	corpus_code	n_speeches_inventory	start_date	end_date	source_family	source_name	analysis_use
 AT	Austria	AT	231759	1996-01-15	2022-10-12	ParlaMint 5.0	ParlaMint-AT	Analyzed in paper
-AT	Austria	PSAT	199481	1996-01-15	2018-12-13	Separately acquired	ParlSpeech V2	Available alternative; not analyzed in paper
 BA	Bosnia and Herzegovina	BA	126252	1998-11-26	2022-07-27	ParlaMint 5.0	ParlaMint-BA	Analyzed in paper
 BE	Belgium	BE	199305	2014-06-19	2022-07-13	ParlaMint 5.0	ParlaMint-BE	Analyzed in paper
 BG	Bulgaria	BG	210018	2014-10-27	2022-07-29	ParlaMint 5.0	ParlaMint-BG	Analyzed in paper
 CZ	Czechia	CZ	196185	2013-11-25	2023-07-26	ParlaMint 5.0	ParlaMint-CZ	Analyzed in paper
-CZ	Czechia	PSCZ	329135	1993-01-01	2016-06-03	Separately acquired	ParlSpeech V2	Available alternative; not analyzed in paper
 DK	Denmark	DK	398610	2014-10-07	2022-06-07	ParlaMint 5.0	ParlaMint-DK	Analyzed in paper
-DK	Denmark	PSDK	772180	1997-10-07	2018-12-20	Separately acquired	ParlSpeech V2	Available alternative; not analyzed in paper
 ES	Spain	ES	76369	2015-01-20	2023-02-23	ParlaMint 5.0	ParlaMint-ES	Analyzed in paper
-ES	Spain	PSES	262276	1996-03-27	2018-12-20	Separately acquired	ParlSpeech V2	Available alternative; not analyzed in paper
 ES-CT	Catalonia	ES-CT	50824	2015-10-26	2022-07-21	ParlaMint 5.0	ParlaMint-ES-CT	Analyzed in paper
 ES-GA	Galicia	ES-GA	83078	2015-01-26	2022-05-25	ParlaMint 5.0	ParlaMint-ES-GA	Analyzed in paper
 ES-PV	Basque Country	ES-PV	39148	2015-02-05	2022-10-28	ParlaMint 5.0	ParlaMint-ES-PV	Analyzed in paper
 FI	Finland	FI	146858	2015-04-28	2022-01-28	ParlaMint 5.0	ParlaMint-FI	Analyzed in paper
 FR	France	FR	714860	2017-06-27	2022-06-29	ParlaMint 5.0	ParlaMint-FR	Analyzed in paper
 GB	United Kingdom (Commons)	GB	670912	2015-01-05	2022-07-21	ParlaMint 5.0	ParlaMint-GB	Analyzed in paper
-GB	United Kingdom (Commons)	PSGB	1956222	1988-11-22	2019-12-17	Separately acquired	ParlSpeech V2	Available alternative; not analyzed in paper
 GR	Greece	GR	342274	2015-02-05	2022-02-01	ParlaMint 5.0	ParlaMint-GR	Analyzed in paper
-GR	Greece	GRDEEP	1280918	1989-01-09	2020-12-06	Separately acquired	Greek Parliament Proceedings	Available alternative; not analyzed in paper
 HU	Hungary	HU	116346	2014-05-06	2023-07-31	ParlaMint 5.0	ParlaMint-HU	Analyzed in paper
 IT	Italy	IT	172796	2013-03-15	2022-09-20	ParlaMint 5.0	ParlaMint-IT	Analyzed in paper
 LV	Latvia	LV	162782	2014-11-04	2022-10-27	ParlaMint 5.0	ParlaMint-LV	Analyzed in paper
 NL	Netherlands	NL	609248	2014-04-16	2022-07-12	ParlaMint 5.0	ParlaMint-NL	Analyzed in paper
-NL	Netherlands	PSNL	1143360	1994-12-20	2019-07-04	Separately acquired	ParlSpeech V2	Available alternative; not analyzed in paper
 PL	Poland	PL	228326	2015-11-12	2022-06-30	ParlaMint 5.0	ParlaMint-PL	Analyzed in paper
 PT	Portugal	PT	248577	2015-01-07	2024-03-13	ParlaMint 5.0	ParlaMint-PT	Analyzed in paper
 RS	Serbia	RS	316069	1997-12-03	2022-05-31	ParlaMint 5.0	ParlaMint-RS	Analyzed in paper
 SI	Slovenia	SI	311354	2000-10-27	2022-04-06	ParlaMint 5.0	ParlaMint-SI	Analyzed in paper
 TR	Turkey	TR	681052	2011-06-28	2022-11-17	ParlaMint 5.0	ParlaMint-TR	Analyzed in paper
-TR	Turkey	TR50	2418313	1950-01-04	2023-04-23	Separately acquired	Demirtas TBMM	Available alternative; not analyzed in paper
 UA	Ukraine	UA	429437	2002-05-14	2023-11-10	ParlaMint 5.0	ParlaMint-UA	Analyzed in paper
