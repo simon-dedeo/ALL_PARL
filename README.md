@@ -27,6 +27,17 @@ novelty--resonance payoff tends to favor coalition speech, while directed
 opposition-to-government versus government-to-opposition uptake is balanced
 across systems.
 
+### Main findings at a glance
+
+[![Opposition novelty is positive in 19 of 24 parliamentary systems, and the
+same parties and same-party legislators become more novel in opposition while
+legislators with multiple party identifiers do not show a detectable change.](output/speaker_identity/figures/readme_main_claims.png)](output/pdf/speaker_identity.pdf)
+
+*Panel A subtracts the novelty gap expected from the same speeches shuffled
+within sitting days. Panel B follows actors across governing roles with actor
+and parliament-year fixed effects. Bars are 95% actor-cluster intervals; the
+relationships are observational.*
+
 The result is an allocation of transcript-level exploration, not proof of
 creativity, persuasion, learning, or policy influence. COVID-19 comparisons and
 first-differenced V-Dem legislative constraints show no common shift, so these

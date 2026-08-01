@@ -21,16 +21,16 @@
     "output/speaker_identity/tables/main_results.tex": "f3f5725d28a432ad1c16bb368d6b866e1e64e22244fe99104115a2187e884769",
     "output/speaker_identity/tables/role_switch_results.tex": "e7709df45eb8f2906b758ae1c258ece1b90f1a5fedcf264788389a34c52f17fe",
     "output/speaker_identity/tables/robustness_results.tex": "6e66de3d0aeace1325f248d9240598bee2e4af455c09df2e2a133c225a416a5d",
-    "output/speaker_identity/figures/figure1_system_forest.pdf": "247271d94978b7ca0b711dbadbc10c117ca44b6300d02bc3687df5ec7bf1334a",
-    "output/speaker_identity/figures/figure2_switchers_time.pdf": "0440a4a4989ba4e6f4d1f71ebddd6c90435b14d533481517385bce306384509c",
-    "output/speaker_identity/figures/appendix_democracy_diagnostics.pdf": "39e4d2c5fb8b071d8fb15040a058974984e7ddc9b411fd720808b7834ab6982b",
+    "output/speaker_identity/figures/figure1_system_forest.pdf": "72e36d989b8dde5ea61565e70540c0fa9792c6c700c812aeaaab1b5eb78e87fb",
+    "output/speaker_identity/figures/figure2_switchers_time.pdf": "ca1e975cbfb51cb7edbf1fac4d5458260a6e15e786001497a7f118dd54bcbb73",
+    "output/speaker_identity/figures/appendix_democracy_diagnostics.pdf": "f7ff71e291079ba27537d7086041f912455695b1427e6a2abf67e06bce482686",
     "data/derived/speaker_identity/MANIFEST.json": "f3b1d37c75668db2157c4e82e84805bb241c4e60bb7c33b389aa8b2e5a56fc35",
     "data/derived/speaker_identity/SPEAKER_PARTY_CLASSIFICATION_MANIFEST.json": "09c2b7ac7817046fb7bf60f8c5c0620b69fc5d3c03f96ef3fae0b4e1ce3a6ee2",
     "data/derived/speaker_identity/ROBUSTNESS_MANIFEST.json": "985fc2bdc392dd239b3facad2344cce3919b292220ae3a8683f502dd74529ffa",
     "results/speaker_identity/VALIDATION.json": "555d9a4a4d9d71364470ca33f7a99ef98924f7030aa41f32e3799048692da9b2",
     "notes/SPEAKER_IDENTITY_CLAIM_AUDIT.md": "fb1da6e58c7382d7dbdc5fa9d90d4cc07bd107c1ba8f4f6b45c96e7ceede3a9f"
   },
-  "pdf_sha256": "bb72cd614fde4719440638ac2432198a8ffbd75a0d05e1954a0113ade7a31f5f",
+  "pdf_sha256": "66c6aabd1972ff93393d7aaae38d0e3ae1e223cd995673961ff98818ca8410cb",
   "audit_script_sha256": "258f3cfe76f8f8cddc7ada13e805b78445b7028ef9b4bd4f5919ff3af52b369c",
   "status": "PASS"
 }

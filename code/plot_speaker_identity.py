@@ -189,6 +189,79 @@ def democracy_diagnostics(derived: Path, figures: Path) -> None:
     save(fig, figures / "appendix_democracy_diagnostics")
 
 
+def readme_main_claims(derived: Path, figures: Path) -> None:
+    """Compact, legible summary of the two principal empirical claims."""
+    gaps = pd.read_csv(derived / "corpus_gaps.tsv", sep="\t")
+    gaps = gaps[(gaps.cc != "HR") & (gaps.metric == "novelty_z")].copy()
+    gaps = gaps.sort_values("sequence_excess")
+    switch = pd.read_csv(derived / "switcher_estimates.tsv", sep="\t")
+    levels = ["party", "speaker_stable_party", "speaker_multiple_parties"]
+    switch = switch[
+        (switch.metric == "novelty_z") & switch.level.isin(levels)
+    ].set_index("level").loc[levels]
+
+    fig, (left, right) = plt.subplots(
+        1, 2, figsize=(10.8, 5.7), gridspec_kw={"width_ratios": [1.12, 1]},
+    )
+    y = np.arange(len(gaps))
+    values = gaps.sequence_excess.to_numpy()
+    positive = values > 0
+    point_colors = np.where(positive, "#176B87", "#9A9A9A")
+    left.hlines(y, 0, values, color=point_colors, linewidth=1.5, alpha=.9)
+    left.scatter(values, y, c=point_colors, s=26, zorder=3)
+    left.axvline(0, color="#222222", lw=.8)
+    left.set_yticks(y)
+    left.set_yticklabels(gaps.cc)
+    left.set_xlabel("Opposition − government, observed − order benchmark (SD)")
+    left.set_title("A. Opposition supplies more novelty across systems",
+                   loc="left", fontsize=11)
+    left.grid(axis="x", color="#dddddd", lw=.55)
+    left.text(
+        .98, .03, f"{positive.sum()} of {len(gaps)} systems are positive",
+        transform=left.transAxes, ha="right", va="bottom", fontsize=9,
+        fontweight="bold", color="#176B87",
+    )
+
+    labels = ["Same party (67)", "Same person, same party ID (451)",
+              "Person with multiple party IDs (180)"]
+    estimates = switch.twfe_estimate.to_numpy()
+    errors = 1.96 * switch.twfe_se.to_numpy()
+    colors = ["#176B87", "#176B87", "#9A9A9A"]
+    yr = np.arange(len(switch))[::-1]
+    right.errorbar(
+        estimates, yr, xerr=errors, fmt="none", ecolor="#777777",
+        elinewidth=1.4, capsize=3, zorder=1,
+    )
+    right.scatter(estimates, yr, c=colors, s=48, zorder=2)
+    right.axvline(0, color="#222222", lw=.8)
+    right.set_yticks(yr)
+    right.set_yticklabels(labels)
+    right.set_xlabel("Novelty in opposition − government (SD)")
+    right.set_title("B. The same actors change with governing role",
+                    loc="left", fontsize=11)
+    right.grid(axis="x", color="#dddddd", lw=.55)
+    pvalues = switch.twfe_p_holm_within_level.to_numpy()
+    for estimate, row_y, pvalue in zip(estimates, yr, pvalues):
+        right.annotate(
+            f"  β={estimate:.3f}; Holm p={pvalue:.3f}",
+            (estimate + errors.max() * .08, row_y), va="center", fontsize=8.5,
+        )
+    right.set_xlim(-.015, .075)
+    right.set_ylim(-.7, len(switch) - .3)
+
+    fig.suptitle(
+        "Opposition status is associated with more exploratory speech",
+        fontsize=15, fontweight="bold", y=.985,
+    )
+    fig.text(
+        .5, .01,
+        "Panel A: 24 parliamentary systems. Panel B: actor and parliament-year fixed effects; 95% actor-cluster intervals. Associations are observational.",
+        ha="center", fontsize=8.5, color="#444444",
+    )
+    fig.subplots_adjust(left=.1, right=.98, bottom=.13, top=.88, wspace=.42)
+    save(fig, figures / "readme_main_claims")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", default=".")
@@ -200,6 +273,7 @@ def main() -> None:
     system_forest(derived, figures)
     switchers_and_time(derived, figures)
     democracy_diagnostics(derived, figures)
+    readme_main_claims(derived, figures)
     print(figures)
 
 
