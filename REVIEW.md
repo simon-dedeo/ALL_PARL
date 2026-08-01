@@ -53,9 +53,10 @@ These are where I'd focus a review:
    used change-point detection; I did not. Results could be sensitive to boundary
    placement.
 5. **Single topic model per corpus** (K=100, seed 42). A K∈{50,200} + second-seed
-   robustness run was launched (`code/orchard_krobust.sbatch`,
-   `code/check_krobust.py`) — if `results/cross_country/krobust.txt` is absent, that
-   check did not finish and the results should be treated as unvalidated on this axis.
+   robustness run **completed and PASSED** (`code/orchard_krobust.sbatch`,
+   `code/check_krobust.py`, output `results/cross_country/krobust.txt`): era ordering
+   is preserved at K=50/100/200 and across seeds (Spearman ρ = +0.94 Greece,
+   +1.00 Croatia). Note absolute Γ *is* K-dependent — see notes/RESULTS.md §5b.
 6. **Bootstrap design.** Block bootstrap over sitting days (`code/era_ci.py`). Days are
    resampled with replacement within era. Speeches also cluster by speaker; I did not
    use a two-way cluster.

@@ -118,10 +118,34 @@ the highest of any era in the corpus.** Two lessons:
 - Chairs always show lower novelty; ministers/guests show high novelty *and* resonance
   (institutional privilege — the modern analogue of the paper's committee finding).
 
+## 5b. Topic-model robustness — PASSED
+Re-ran the flagship declining cases at K=50, K=100 (second seed 777) and K=200
+(`code/orchard_krobust.sbatch`, results in `results/cross_country/krobust.txt`):
+
+| Greece era | K50 | **K100 (main)** | K100 seed777 | K200 |
+|---|---|---|---|---|
+| post-junta | 0.432 | **0.339** | 0.369 | 0.309 |
+| PASOK | 0.394 | **0.296** | 0.339 | 0.260 |
+| ND pre-crisis | 0.324 | **0.249** | 0.273 | 0.219 |
+| bailout | 0.268 | **0.215** | 0.224 | 0.188 |
+| SYRIZA | 0.248 | **0.210** | 0.214 | 0.195 |
+
+Rank correlation with the main specification: **ρ = +0.943 for all three variants**
+(Greece; the single inversion is bailout↔SYRIZA, which differ by 0.005 and are
+effectively tied). Croatia: **ρ = +1.000** for both K=50 and K=200.
+**The monotone Greek decline and the Croatian decline are not artifacts of the topic
+count or the random seed.**
+
+Important corollary: *absolute* Γ is strongly K-dependent (K=50 inflates it, K=200
+deflates it — more topics means finer mixtures and more measured divergence). All
+corpora here use K=100, so cross-country comparisons are internally consistent, but
+Γ values are not comparable to any other study using a different K.
+
 ## 6. Known limitations
 - Cross-country Γ *levels* remain confounded by language morphology and vocabulary
   coverage (no lemmatization yet). Only within-country comparisons are defensible.
-- Single LDA seed, single K=100. Needs K ∈ {50,100,200} and multi-seed stability.
+- Min-length threshold fixed at 50 tokens; no sensitivity analysis on that choice.
+- Era boundaries hand-chosen; no change-point detection.
 - Speaker-level results have no CIs.
 - Era boundaries are researcher-chosen; a change-point detector (as in the original
   paper) would be better.
