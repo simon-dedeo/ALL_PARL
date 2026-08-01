@@ -90,13 +90,22 @@ speaker-level z-scores from `FRevNCA_CuratedData` (Robespierre z(R) = +0.18 publ
 +0.18 reproduced; left/right novelty asymmetry recovered). Run this first — if it
 doesn't reproduce, nothing downstream is trustworthy.
 
-## 5. Known unfinished work at time of writing
-- Japan (Diet 1947–2026) still harvesting; not yet in any result.
-- ~15 of 44 corpora had not finished LDA.
-- Lemmatization control, min-length sensitivity, change-point detection: not done.
-- No figures yet.
-- Speaker-level results (e.g. individual resonance rankings) have no CIs and use
+## 5. Status / unfinished work
+**Done:** all 44 corpora have completed topic models, NTR, and analysis summaries
+(see MANIFEST.md); 27 have the harmonized (≥50-token) sequences that all headline
+claims rest on; bootstrap CIs computed for 12 corpora.
+
+**Not done — treat conclusions accordingly:**
+- Japan (Diet 1947–2026) harvested to ~155 months but not yet parsed into results.
+- Lemmatization control for inflected languages (cross-country Γ levels remain
+  confounded); min-length sensitivity; change-point detection for era boundaries.
+- Harmonized runs for the ~17 corpora that have only unharmonized NTR.
+- No figures.
+- Speaker-level results (individual resonance rankings) have no CIs and use
   unharmonized data.
+- **Turkey's 73-year series has a documented source-pipeline discontinuity** in its
+  final era (see notes/RESULTS.md §2b) — the single largest known threat to any
+  headline number.
 
 ## 6. Environment
 See `ENVIRONMENT.md`. Python 3.12 venv on akdeniz; the topic model is

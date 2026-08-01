@@ -134,7 +134,7 @@
 | UA | 429437 | 2002-05-14 | 2023-11-10 | 2527 | 42213988 |
 | ZA | 152834 | 2000-02-04 | 2026-06-26 | 5575 | - |
 
-## Derived results present
+## Derived results present (regenerated 2026-08-01T08:20Z)
 | code | ntr | ntr_h50 | ntr_days | lda/theta | analysis |
 |---|---|---|---|---|---|
 | AT | Y | Y | Y | Y | Y |
@@ -149,7 +149,7 @@
 | ES-GA | Y | - | Y | Y | Y |
 | ES-PV | Y | - | Y | Y | Y |
 | FI | Y | - | Y | Y | Y |
-| FR | - | - | - | - | - |
+| FR | Y | - | Y | Y | Y |
 | GB | Y | Y | - | Y | Y |
 | GR | Y | Y | - | Y | Y |
 | GRDEEP | Y | Y | - | Y | Y |
@@ -157,8 +157,11 @@
 | HR | Y | Y | - | Y | Y |
 | HU | Y | Y | - | Y | Y |
 | IL | Y | Y | Y | Y | Y |
-| IS | - | - | - | - | - |
+| IS | Y | - | Y | Y | Y |
+| IT | Y | - | Y | Y | Y |
 | LV | Y | Y | Y | Y | Y |
+| NL | Y | - | Y | Y | Y |
+| NO | Y | - | Y | Y | Y |
 | PL | Y | Y | - | Y | Y |
 | PSAT | Y | Y | Y | Y | Y |
 | PSCZ | Y | Y | Y | Y | Y |
@@ -169,10 +172,12 @@
 | PSNL | Y | Y | Y | Y | Y |
 | PSNZ | Y | Y | Y | Y | Y |
 | PSSE | Y | Y | Y | Y | Y |
+| PT | Y | - | Y | Y | Y |
 | RS | Y | Y | Y | Y | Y |
+| SE | Y | - | Y | Y | Y |
 | SI | Y | Y | Y | Y | Y |
 | TR | Y | Y | - | Y | Y |
-| TR50 | - | - | - | - | - |
+| TR50 | Y | Y | Y | Y | Y |
 | TR50.v1 | Y | - | - | Y | Y |
 | UA | Y | Y | Y | Y | Y |
 | ZA | Y | Y | Y | Y | Y |

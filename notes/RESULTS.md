@@ -87,22 +87,64 @@ where Γ *fell*, are the cases where the opposition out-innovates a tired govern
 party. So the two measures must be read jointly: Γ alone cannot distinguish a healthy
 deliberative system from a vigorous autocratizing one.
 
+## 2b. Three long-span corpora (added after the first pass; all harmonized + CIs)
+
+**Israel, Knesset 1992–2023** (1.4M speeches) — the second-largest decline found:
+| era | Γ | 95% CI |
+|---|---|---|
+| Oslo 1992–95 | 0.456 | [0.430, 0.486] |
+| alternation 1996–2008 | 0.412 | [0.395, 0.431] |
+| Netanyahu 2009–18 | 0.320 | [0.304, 0.335] |
+| deadlock (5 elections) 2019–22 | 0.312 | [0.261, 0.372] |
+| judicial-reform crisis 2023 | 0.254 | [0.209, 0.315] |
+
+Δ = **−0.201, 95% CI [−0.252, −0.136], p = 0.003** — a 44% monotone decline with
+non-overlapping CIs across the first three eras. Fits the party-system-vitality
+reading: Israel's decline tracks the long fragmentation of its party system and the
+hollowing of the Oslo-era consensus, bottoming during the 2023 constitutional crisis.
+
+**Turkey, TBMM 1950–2023** (73 years) — significant but **partly confounded**:
+DP era 0.325 [0.297,0.350] → coup cycles 0.270 → junta 1980–82 0.307 (wide, n=2,597)
+→ restoration 0.199 → AKP rise 0.189 [0.179,0.199] → Erdoğan consolidation 0.163
+[0.154,0.172]. Δ(first→last) = −0.161 [−0.186,−0.134], p = 0.003.
+**CAVEAT — two confounds I found and could not fully remove:**
+(a) the Erdoğan era is 57.5% sourced from `tbmm_direct_scrape` while *every* earlier
+era is 100% `turkronicles` — the lowest-Γ era comes from a different ingest pipeline;
+(b) mean speech length drops from ~1,000–1,300 words to 582 in that era.
+The **defensible** claim is the within-source decline DP 0.325 → AKP-rise 0.189
+(both 100% turkronicles, non-overlapping CIs). Independent support: ParlaMint-TR
+(different corpus, different builders) shows the same direction over 2011–2022
+(0.327 → 0.269, p = 0.003). This also **reverses** the earlier unharmonized claim
+that the 1983–2001 restoration recovered to 1950s levels — harmonized, the
+restoration is *low* (0.199), so the "recovery rules out secular drift" argument
+no longer holds and secular drift cannot be excluded for the 73-year series.
+
 ## 4b. Γ is NOT a measure of democratic health (Hong Kong)
-Unharmonized era Γ for LegCo 1985–2025: colonial 0.495 → SAR-early 0.398 →
-Umbrella-protest LegCo 0.200 → **National Security Law era (patriots-only) 0.576 —
-the highest of any era in the corpus.** Two lessons:
-1. The Umbrella-era "collapse" is an artifact: median speech length there is 46 tokens
-   versus 150–170 in every other era, because the 2014–19 chamber was dominated by the
-   pan-democrats' quorum-call filibuster campaign. The top-novelty speeches are the
-   President ringing the division bell. *Within-country* comparisons can be
+**Harmonized, with CIs** (LegCo 1985–2025):
+| era | Γ | 95% CI |
+|---|---|---|
+| colonial 1985–96 | 0.504 | [0.469, 0.542] |
+| early SAR 1997–2013 | 0.358 | [0.288, 0.465] |
+| Umbrella-protest LegCo 2014–19 | 0.317 | [0.254, 0.428] |
+| **National Security Law era 2020–25 (patriots-only)** | **0.622** | **[0.579, 0.669]** |
+
+Δ(NSL − colonial) = **+0.120, 95% CI [+0.063, +0.175], p = 0.003.**
+
+Two lessons:
+1. The apparent Umbrella-era "collapse" was largely an artifact — unharmonized it read
+   0.200, harmonized it is 0.317. Median speech length there is 46 tokens versus
+   150–170 in every other era, because the 2014–19 chamber was dominated by the
+   pan-democrats' quorum-call filibuster campaign, and the top-novelty "speeches" are
+   the President ringing the division bell. *Within-country* comparisons can be
    composition-confounded too, whenever procedural practice shifts sharply.
-   Harmonized re-run pending.
-2. Even so, the purged post-NSL legislature scoring at the top is a genuine and
-   important negative result: **a chamber with the opposition removed can be highly
-   efficient at making novel patterns persist**, because agenda items are introduced
-   and elaborated without adversarial churn. Γ measures the persistence of novelty,
-   not the pluralism that produced it. Anyone reading Γ as "deliberative quality"
-   would rank Hong Kong 2021–25 above the Cameron-era Commons.
+2. The purged post-NSL legislature sitting at the top **survives harmonization and is
+   statistically significant** — it rose from 0.576 to 0.622 after cleaning. This is a
+   genuine and important negative result: **a chamber with the opposition removed can
+   be highly efficient at making novel patterns persist**, because agenda items are
+   introduced and elaborated without adversarial churn. Γ measures the persistence of
+   novelty, not the pluralism that produced it. Anyone reading Γ as "deliberative
+   quality" would rank Hong Kong 2021–25 above the Cameron-era Commons and above the
+   colonial legislature that preceded the handover.
 
 ## 5. Other patterns (no CIs yet — treat as provisional)
 - **Gender.** Women more novel in GB (+0.05), TR (+0.05), UA (+0.03); *less* novel in

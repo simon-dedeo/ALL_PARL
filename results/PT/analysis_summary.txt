@@ -1,0 +1,99 @@
+houses: {'': np.int64(163635), 'extra': np.int64(69)}
+group tables restricted to largest house: ''
+note: 48663 chair speeches (29.8%) excluded from group tables below
+=== PT: 163563 speeches with NTR at w=36, 2015-01-07..2024-03-13
+corr(N,T)=0.647  global slope R~N (Gamma)=0.357
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2015  14924.0  6.905  1.018  0.416
+2016  16463.0  6.923  1.033  0.345
+2017  17302.0  6.939  1.054  0.369
+2018  17818.0  6.922  1.081  0.352
+2019  17153.0  6.854  1.063  0.378
+2020  17678.0  6.924  1.188  0.374
+2021  13935.0  7.126  1.124  0.360
+2022  16290.0  6.989  1.011  0.335
+2023  30188.0  6.727  1.065  0.338
+2024   1812.0  6.825  1.029  0.317
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+Opposition    79152 -0.101  0.001
+Coalition     34095 -0.018 -0.068
+-              1653 -0.209 -0.166
+
+--- by Party_orientation:
+                           n     zN     zR
+Party_orientation                         
+Centre-left            33831  0.007 -0.051
+Left to far-left       27056 -0.099 -0.023
+Centre-right           24550 -0.050  0.050
+Centre-right to right  16647 -0.229 -0.033
+Right to far-right      6678 -0.110  0.015
+Left                    3133 -0.063 -0.106
+Centre-left to left     1558 -0.131 -0.233
+-                       1447 -0.206 -0.190
+
+--- by Speaker_gender:
+                    n     zN     zR
+Speaker_gender                     
+M               76470 -0.108 -0.023
+F               38430 -0.017 -0.019
+
+--- by Speaker_role:
+                   n     zN     zR
+Speaker_role                      
+Regular       114896 -0.078 -0.022
+Chairperson    48663  0.184  0.052
+Guest              4 -0.297 -0.503
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+GP-PAN          3115  0.207  0.082
+GP-PSD         33262 -0.013  0.048
+GP-BE          17494 -0.171  0.030
+GP-CH           6678 -0.110  0.015
+GP-PS          62262  0.130 -0.001
+GP-IL           3715 -0.143 -0.016
+GP-CDS-PP      14237 -0.215 -0.031
+GP-PCP         16345 -0.015 -0.059
+GP-PEV          3135 -0.064 -0.106
+Independente    1031 -0.171 -0.180
+GP-L            1558 -0.131 -0.233
+
+--- top 15 speakers by zR (n>=200):
+                                                                   n     zN     zR
+Speaker_name                                     Speaker_party                    
+Alexandre Lopes Soares, Hugo                     GP-PSD          416 -0.268  0.266
+Egrejas Leitão Amaro, António                    GP-PSD          536 -0.151  0.256
+Rita Madaleno Cordeiro, Joana                    GP-IL           273 -0.342  0.242
+Manuel de Valsassina Galveias Rodrigues, Jorge   GP-CH           244  0.182  0.228
+Maria Marques Salvador Serrão, Idália            GP-PS           207  1.943  0.218
+Manuel Morais Leite Ramos, Luís                  GP-PSD          222 -0.161  0.217
+Augustus Guerreiro Baptista Leite, Ricardo       GP-PSD          367 -0.318  0.213
+José Miranda Sarmento, Joaquim                   GP-PSD          462 -0.076  0.212
+Paulo Duque Sousa, Rui                           GP-CH           200  0.208  0.196
+Soares Martins, Catarina                         GP-BE          1195 -0.042  0.162
+Alexandre Luis Botelho Moniz, Paulo              GP-PSD          225 -0.010  0.158
+Salvador Coelho Ferreira, Moisés                 GP-BE           740 -0.190  0.147
+Manuel Duarte Vasconcelos, João                  GP-BE           243 -0.043  0.146
+de Lima Mayer Alves Moreira, Isabel              GP-PS           256  0.029  0.145
+Luís Casanova Morgado Dias de Albuquerque, Maria GP-PSD          253 -0.140  0.138
+
+--- bottom 10 speakers by zR:
+                                                                                     n     zN     zR
+Speaker_name                                                       Speaker_party                    
+António Fonseca Vieira da Silva, José                              GP-PS           347 -0.458 -0.211
+Damasceno da Silva Poço, Alexandre                                 GP-PSD          202 -0.421 -0.212
+Augusta Baião de Brito Apolónia, Heloísa                           GP-PEV         1460 -0.087 -0.233
+Augusto Espadeiro Ramos, João                                      GP-PCP          364 -0.058 -0.236
+Miguel Marcelino Tavares Pereira, Rui                              GP-L           1534 -0.135 -0.236
+Mendonça Mendes, António                                           GP-PS           388 -0.466 -0.240
+Filipe Batista de Matos Marques, Duarte                            GP-PSD          321 -0.380 -0.269
+Carla Bonança de Mattamouros Resende Fonseca de Oliveira, Patrícia GP-CDS-PP       330 -0.181 -0.287
+Jorge da Silva Machado, Artur                                      GP-PCP          356 -0.181 -0.297
+Alves Martinho Amaral Blanco, Bernardo                             GP-IL           265 -0.292 -0.366

@@ -1,0 +1,105 @@
+houses: {'tweedekamer': np.int64(404367), 'eerstekamer': np.int64(61765)}
+group tables restricted to largest house: 'tweedekamer'
+note: 73887 chair speeches (18.3%) excluded from group tables below
+=== NL: 404295 speeches with NTR at w=36, 2014-04-16..2022-07-06
+corr(N,T)=0.662  global slope R~N (Gamma)=0.332
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2014   2963.0  6.302  1.025  0.345
+2015  55375.0  6.220  1.128  0.324
+2016  56524.0  6.267  1.041  0.355
+2017  43150.0  6.283  1.014  0.347
+2018  63894.0  6.168  1.002  0.316
+2019  62673.0  6.210  0.988  0.322
+2020  48228.0  6.236  0.958  0.334
+2021  44178.0  6.260  0.888  0.328
+2022  27310.0  6.303  0.830  0.350
+
+--- by Party_status:
+                   n     zN     zR
+Party_status                      
+Coalition     147578 -0.020 -0.020
+Opposition    126559 -0.054  0.045
+-              56271 -0.022  0.013
+
+--- by Party_orientation:
+                            n     zN     zR
+Party_orientation                          
+Centre-right            84953 -0.029 -0.019
+Centre                  48340 -0.056  0.010
+Centre-left             42895 -0.047 -0.026
+Centre to centre-right  42573 -0.014  0.003
+Left                    42310 -0.013  0.088
+Right to far-right      24158  0.026  0.093
+Centre-left to left     23906 -0.053  0.067
+Right                   10249 -0.141 -0.086
+-                        6308 -0.013 -0.080
+Far-right                3952 -0.100 -0.106
+
+--- by Speaker_gender:
+                     n     zN     zR
+Speaker_gender                      
+M               223005 -0.025  0.011
+F               107403 -0.050  0.009
+
+--- by Speaker_role:
+                   n     zN     zR
+Speaker_role                      
+Regular       312684 -0.031  0.016
+Chairperson    73887  0.149 -0.047
+Guest          17724 -0.076 -0.089
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+PVV            22430  0.028  0.109
+SP             32805 -0.018  0.105
+GL             23906 -0.053  0.067
+PvdD            9505  0.005  0.027
+D66            56876 -0.021  0.006
+CDA            42430 -0.014  0.004
+VVD            73656  0.013 -0.009
+PvdA           86175  0.100 -0.037
+50PLUS          4845 -0.118 -0.046
+DENK            6543 -0.166 -0.046
+-               4954  0.002 -0.067
+CU             18112 -0.143 -0.069
+DENK;GKÖ        1442 -0.060 -0.077
+BBB             1517 -0.014 -0.079
+SGP             8394 -0.171 -0.082
+FvD             3952 -0.100 -0.106
+
+--- top 15 speakers by zR (n>=200):
+                                    n     zN     zR
+Speaker_name      Speaker_party                    
+Siderius, Tjitske SP              554 -0.152  0.300
+Wilders, Geert    PVV            2842  0.125  0.262
+Paulusma, Wieke   D66             271 -0.083  0.229
+Beckerman, Sandra SP             1617  0.034  0.218
+Heerema, Rudmer   VVD             695 -0.179  0.213
+Bosman, André     VVD            1393  0.036  0.198
+Sjoerdsma, Sjoerd D66            1958 -0.027  0.196
+Heinen, Eelco     VVD             215  0.492  0.194
+Oskam, Peter      CDA             417  0.077  0.189
+Koerhuis, Daniel  VVD             668 -0.129  0.186
+van Kent, Bart    SP              768  0.042  0.184
+Kops, Alexander   PVV             815 -0.005  0.177
+Brekelmans, Ruben VVD             235 -0.006  0.175
+Maeijer, Vicky    PVV             331 -0.268  0.170
+Taverne, Joost    VVD             383  0.095  0.166
+
+--- bottom 10 speakers by zR:
+                                                  n     zN     zR
+Speaker_name                    Speaker_party                    
+van Houwelingen, Pepijn         FvD             340 -0.050 -0.178
+Palland, Hilde                  CDA             273 -0.057 -0.181
+van Meijeren, Gideon            FvD             306  0.078 -0.184
+van Ark, Tamara                 VVD            1511  0.072 -0.191
+Kuipers, Ernst                  D66             521 -0.329 -0.213
+van der Graaf, Stieneke         CU              760 -0.248 -0.213
+van Otterloo, Gerrit-Jan        50PLUS          330  0.025 -0.213
+Hiddema, Theo                   FvD             307 -0.103 -0.241
+van Haga, Wybren                FvD             481 -0.347 -0.275
+van Kooten-Arissen, Femke Merel vKA             225 -0.225 -0.365

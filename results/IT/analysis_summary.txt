@@ -1,0 +1,103 @@
+houses: {'LEGSenatosed': np.int64(105457)}
+note: 44455 chair speeches (42.2%) excluded from group tables below
+=== IT: 105385 speeches with NTR at w=36, 2013-03-16..2022-09-20
+corr(N,T)=0.716  global slope R~N (Gamma)=0.297
+
+--- yearly (n, meanN, gamma):
+            n  meanN   stdN  gamma
+year                              
+2013  12117.0  7.545  1.491  0.261
+2014  17731.0  7.616  1.477  0.286
+2015  15884.0  7.787  1.466  0.254
+2016  12680.0  7.881  1.578  0.310
+2017  11654.0  7.936  1.566  0.306
+2018   6265.0  7.860  1.533  0.305
+2019   8882.0  7.915  1.659  0.332
+2020   7817.0  8.176  1.436  0.313
+2021   7656.0  8.126  1.541  0.373
+2022   4699.0  8.157  1.740  0.343
+
+--- by Party_status:
+                  n     zN     zR
+Party_status                     
+-             22678 -0.268 -0.021
+Opposition    19920 -0.187  0.031
+Coalition     18332 -0.231 -0.009
+
+--- by Party_orientation:
+                            n     zN     zR
+Party_orientation                          
+Big tent                13101 -0.166 -0.008
+Centre-right            10888 -0.295 -0.025
+Centre-left             10647 -0.219  0.035
+-                       10639 -0.265 -0.018
+Right to far-right       9096 -0.221  0.039
+Centre to centre-left    2873 -0.209  0.005
+Centre to centre-right   1588 -0.217 -0.103
+Centre                   1551 -0.304 -0.032
+Centre-left to left       280 -0.226  0.069
+Far-right                 173 -0.199 -0.084
+
+--- by Speaker_gender:
+                    n     zN     zR
+Speaker_gender                     
+M               43736 -0.241 -0.003
+F               17194 -0.204  0.007
+
+--- by Speaker_role:
+                  n     zN     zR
+Speaker_role                     
+Regular       57771 -0.222  0.003
+Chairperson   44455  0.316  0.000
+Guest          3159 -0.392 -0.059
+
+--- parties (n>1000) by zR:
+                   n     zN     zR
+Speaker_party                     
+PD             28722  0.140  0.036
+M5S.1           9327 -0.162  0.025
+FI-PdL XVII     1031 -0.430  0.019
+FI-BP           7532  0.105  0.014
+SCpI            1386  0.052  0.014
+Misto           6527 -0.154 -0.005
+LN-Aut         10233  0.057 -0.006
+FdI             4039  0.080 -0.014
+L-SP            6127  0.022 -0.019
+-               5310 -0.211 -0.043
+PdL             9310  0.048 -0.045
+M5S.2           6264  0.011 -0.046
+GAL             1190 -0.257 -0.084
+NCD             1588 -0.217 -0.103
+
+--- top 15 speakers by zR (n>=200):
+                                       n     zN     zR
+Speaker_name         Speaker_party                    
+Stefani, Erika       LN-Aut          312 -0.177  0.166
+Candiani, Stefano    LN-Aut          685 -0.137  0.101
+Airola, Alberto      M5S.1           324 -0.024  0.090
+Gaetti, Luigi        M5S.1           334 -0.117  0.089
+Crosio, Jonny        LN-Aut          302 -0.156  0.087
+Nugnes, Paola        M5S.1           300 -0.209  0.086
+Endrizzi, Giovanni   M5S.1           523 -0.208  0.079
+Santangelo, Vincenzo M5S.1          1080 -0.046  0.077
+Consiglio, Nunziante LN-Aut          234 -0.172  0.077
+Crimi, Vito Claudio  M5S.1           548 -0.451  0.071
+Divina, Sergio       LN-Aut          396 -0.144  0.062
+Rossomando, Anna     PD             2584  0.219  0.056
+Lanzillotta, Linda   PD             3115  0.316  0.052
+Puglia, Sergio       M5S.1           400 -0.123  0.046
+Lanzillotta, Linda   SCpI            768  0.296  0.046
+
+--- bottom 10 speakers by zR:
+                                                          n     zN     zR
+Speaker_name         Speaker_party                                       
+Mirabelli, Franco    PD                                 214 -0.216 -0.066
+Marcucci, Andrea     PD                                 317 -0.336 -0.068
+Barani, Lucio        AL-A                               206 -0.266 -0.079
+Caliendo, Giacomo    PdL                                437 -0.242 -0.081
+Buccarella, Maurizio M5S.1                              308 -0.457 -0.088
+Buemi, Enrico        Aut (SVP, UV, PATT, UPT)-PSI-MAIE  225 -0.258 -0.098
+Malan, Lucio         FI-BP                              234 -0.222 -0.118
+Montevecchi, Michela M5S.1                              465 -0.217 -0.129
+Barani, Lucio        GAL                                348 -0.089 -0.142
+Tonini, Giorgio      PD                                 224 -0.410 -0.231
