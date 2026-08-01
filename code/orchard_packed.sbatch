@@ -32,6 +32,7 @@ run_one() {
   if [ -s corpora/$CC/speech_dates.txt ]; then
     python3 code/ntr_days.py results/$CC/lda/theta.txt corpora/$CC/speech_ids.txt \
       corpora/$CC/speech_dates.txt results/$CC/ntr_days.tsv.gz --days 3,14,60 \
+      --groups corpora/$CC/speech_groups.txt \
       > logs/ntrdays_$CC.log 2>&1 || echo "NTRDAYS FAIL $CC"
   fi
   gzip -f results/$CC/lda/beta.txt

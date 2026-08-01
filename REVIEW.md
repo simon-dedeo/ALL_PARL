@@ -6,8 +6,12 @@ doi:10.1073/pnas.1717729115) to modern parliaments. Work done 2026-07-31 in one
 session by Claude (Fable 5) under Simon DeDeo's direction.
 
 ## 1. What to read, in order
-1. **`notes/RESULTS.md`** — the *only* authoritative results file. Everything with
-   confidence intervals, plus explicit retractions.
+0. **`notes/REVIEW_RESPONSE.md`** — point-by-point response to the external code
+   review. All six code claims were verified correct; two headline findings were
+   retracted as a result. Read this before anything else.
+1. **`notes/RESULTS.md`** (v3) — the *only* authoritative results file. Permutation
+   null, chair-corrected, sequence-aware bootstrap, all pairwise contrasts.
+   Per-country raw output in `results/cross_country/null/`.
 2. `PROVENANCE.md` — every corpus: source DOI/handle, version, license, retrieval
    date, retrieval script, processing parameters.
 3. `MANIFEST.md` — machine-generated inventory of what is actually on disk:

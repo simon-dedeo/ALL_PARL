@@ -37,7 +37,8 @@ for CC in $ORDER; do
     grep -oE "[0-9]{4}-[0-9]{2}-[0-9]{2}" corpora/$CC/speech_ids.txt > corpora/$CC/speech_dates.txt
   ./venv/bin/python code/ntr_days.py results/$CC/lda/theta.txt \
     corpora/$CC/speech_ids.txt corpora/$CC/speech_dates.txt \
-    results/$CC/ntr_days.tsv.gz --days 3,14,60 > logs/ntrdays_$CC.log 2>&1 \
+    results/$CC/ntr_days.tsv.gz --days 3,14,60 \
+    --groups corpora/$CC/speech_groups.txt > logs/ntrdays_$CC.log 2>&1 \
     || echo "NTRDAYS FAIL $CC"
   echo "=== ANALYZE $CC $(date)"
   ./venv/bin/python code/analyze.py $CC > results/$CC/analysis_summary.txt 2>&1 \

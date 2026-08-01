@@ -1,0 +1,71 @@
+=== RS (harmonized, >=50 tokens)
+   1_Milosevic          n=   1132  gamma=0.401  meanN=9.219
+   2_Democratization    n=  74675  gamma=0.256  meanN=7.471
+   3_SNS_consolid       n=  61688  gamma=0.260  meanN=7.532
+   4_Boycott            n=   9097  gamma=0.261  meanN=8.016
+=== UA (harmonized, >=50 tokens)
+   1_Kuchma             n=  23078  gamma=0.308  meanN=8.825
+   2_Orange             n=  34128  gamma=0.325  meanN=8.959
+   3_Yanukovych         n=  29975  gamma=0.315  meanN=8.967
+   4_PostMaidan         n=  38597  gamma=0.320  meanN=8.900
+   5_Zelensky           n=  24131  gamma=0.271  meanN=8.713
+   6_War                n=   6937  gamma=0.336  meanN=9.020
+=== GRDEEP (harmonized, >=50 tokens)
+   1_PostJunta          n=  31494  gamma=0.339  meanN=7.991
+   2_PASOK              n=  81844  gamma=0.296  meanN=8.314
+   3_ND_precrisis       n=  57586  gamma=0.249  meanN=8.445
+   4_Bailout            n=  56677  gamma=0.215  meanN=8.545
+   5_SYRIZA             n=  45156  gamma=0.210  meanN=8.336
+   6_Covid              n=   6720  gamma=0.263  meanN=8.230
+=== TR (harmonized, >=50 tokens)
+   1_AKP_predom         n=  29915  gamma=0.327  meanN=8.996
+   2_Crisis_coup        n=  30076  gamma=0.299  meanN=9.066
+   3_Presidential       n=  55785  gamma=0.269  meanN=9.049
+=== TR50 (harmonized, >=50 tokens)
+   1_DP_era             n=  25211  gamma=0.325  meanN=6.470
+   2_Coup_cycles        n=  88093  gamma=0.270  meanN=6.739
+   3_Junta              n=   2597  gamma=0.307  meanN=6.836
+   4_Restoration        n=  88860  gamma=0.199  meanN=6.733
+   5_AKP_rise           n=  76112  gamma=0.189  meanN=6.657
+   6_Erdogan_consolid   n=  82880  gamma=0.163  meanN=6.683
+=== HU (harmonized, >=50 tokens)
+   1_Fidesz3            n=  25890  gamma=0.299  meanN=9.676
+   2_Fidesz4            n=  20963  gamma=0.305  meanN=9.710
+   3_Fidesz5            n=   6433  gamma=0.314  meanN=9.881
+=== PL (harmonized, >=50 tokens)
+   1_PiS_I              n=  42446  gamma=0.485  meanN=8.654
+   2_PiS_II             n=  21592  gamma=0.511  meanN=8.569
+=== GB (harmonized, >=50 tokens)
+   1_Cameron            n=  24222  gamma=0.728  meanN=7.395
+   2_Brexit_wars        n=  36209  gamma=0.628  meanN=7.461
+   3_Johnson_COVID      n=  32785  gamma=0.680  meanN=7.592
+=== HR (harmonized, >=50 tokens)
+   1_HDZ                n=  53169  gamma=0.445  meanN=8.579
+   2_SDP                n=  42993  gamma=0.355  meanN=8.065
+   3_HDZ_Plenkovic      n=  96848  gamma=0.353  meanN=7.869
+=== ZA (harmonized, >=50 tokens)
+   1_Mbeki              n=   2421  gamma=0.239  meanN=7.644
+   2_Zuma               n=  17254  gamma=0.243  meanN=7.136
+   3_Ramaphosa          n=  23548  gamma=0.349  meanN=6.824
+=== IL (harmonized, >=50 tokens)
+   1_Oslo               n=  48698  gamma=0.456  meanN=8.516
+   2_Alternation        n= 136267  gamma=0.412  meanN=8.786
+   3_Netanyahu          n=  89822  gamma=0.320  meanN=9.078
+   4_Deadlock           n=  27874  gamma=0.312  meanN=9.187
+   5_Judicial_reform    n=   8353  gamma=0.254  meanN=9.303
+=== HK (harmonized, >=50 tokens)
+   1_Colonial           n=  40391  gamma=0.504  meanN=8.921
+   2_SAR_early          n= 139462  gamma=0.358  meanN=8.337
+   3_Umbrella_protests  n=  90792  gamma=0.317  meanN=8.385
+   4_NSL_era            n=  40664  gamma=0.622  meanN=7.699
+=== ZA: 43223 speeches >= 50 tokens, chamber np.str_('ZANA_'), chairs 2.3%
+
+era                      G_all  G_nochair   G_null  obs-null  p_perm          boot95_nochair
+1_Mbeki                  0.239      0.249    0.200     0.038   0.016          [0.207, 0.276]
+2_Zuma                   0.243      0.257    0.161     0.083   0.016          [0.231, 0.280]
+3_Ramaphosa              0.349      0.353    0.252     0.097   0.016          [0.322, 0.382]
+
+pairwise contrasts (non-chair, moving-block bootstrap, NTR recomputed):
+  2_Zuma               - 1_Mbeki              = +0.015 [-0.024, +0.053] p=0.547  
+  3_Ramaphosa          - 1_Mbeki              = +0.109 [+0.062, +0.151] p=0.007 *
+  3_Ramaphosa          - 2_Zuma               = +0.093 [+0.058, +0.131] p=0.007 *

@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """Era-level Gamma on harmonized (>=50 in-vocab token) speech sequences.
 
-Within-country comparisons are the robust core of the analysis: corpus
-construction, language and morphology are held constant, so changes in Gamma
-across political eras cannot be explained by the cross-country confounds
-(short-utterance share, inflection, vocabulary coverage).
+*** SUPERSEDED by code/null_and_ci.py — use that instead. ***
+This script reports Gamma over ALL speeches including chairpersons, which is a
+defect: chair share varies across eras and excluding chairs changes Gamma levels
+substantially (e.g. Greece post-junta 0.339 -> 0.571). It also provides no
+permutation null, so it cannot separate the sequence-dependent part of Gamma from
+the mechanical part implied by Gamma = 1 - beta(T|N). Retained only so earlier
+numbers in notes/findings_*.md can be traced.
 """
 import csv, os
 import numpy as np

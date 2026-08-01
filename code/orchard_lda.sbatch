@@ -28,7 +28,8 @@ python3 code/ntr.py results/$CC/lda/theta.txt results/$CC/ntr.tsv.gz \
   --ids corpora/$CC/speech_ids.txt --groups corpora/$CC/speech_groups.txt
 [ -s corpora/$CC/speech_dates.txt ] && \
 python3 code/ntr_days.py results/$CC/lda/theta.txt corpora/$CC/speech_ids.txt \
-  corpora/$CC/speech_dates.txt results/$CC/ntr_days.tsv.gz --days 3,14,60
+  corpora/$CC/speech_dates.txt results/$CC/ntr_days.tsv.gz --days 3,14,60 \
+  --groups corpora/$CC/speech_groups.txt
 # keep beta (topic-word) for interpretation; theta is huge, leave on /project
 gzip -f results/$CC/lda/beta.txt
 touch results/$CC/.orchard_done

@@ -1,0 +1,6 @@
+COMMIT=f01422911630b1a6caee4f62529417d662810e46
+REMOTE=https://github.com/simon-dedeo/temporal-lda
+DESC=Thu Jul 30 19:33:35 2026 -0400_Clarify reproducibility and validation limits
+BINARY_SHA256=7fab621767edcd1601f5b21abdb7006d540ef99d31f4231718979d039e967cc1
+SRC_SHA256=6871d2ba4eb80e241805f55e17be1773d46bb240db6ae09a300716d6a7a70447
+GCC=gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0

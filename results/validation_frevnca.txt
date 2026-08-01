@@ -1,0 +1,16 @@
+
+=== all speeches: 44953 speeches, mean N=3.410 bits, corr(N,T)=0.825, slope R~N=0.166
+  Robespierre               n= 457  z(N)=+0.125  z(R)=+0.182
+  Pétion de Villeneuve      n= 412  z(N)=+0.099  z(R)=+0.142
+  Barnave                   n= 595  z(N)=-0.069  z(R)=-0.103
+  Mirabeau                  n= 865  z(N)=+0.017  z(R)=-0.037
+  affiliation=g        n=28943  z(N)=+0.062  z(R)=+0.002
+  affiliation=d        n= 6661  z(N)=-0.288  z(R)=+0.027
+
+=== excl. president: 38808 speeches, mean N=3.450 bits, corr(N,T)=0.815, slope R~N=0.179
+  Robespierre               n= 457  z(N)=+0.102  z(R)=+0.146
+  Pétion de Villeneuve      n= 318  z(N)=+0.113  z(R)=+0.276
+  Barnave                   n= 512  z(N)=-0.020  z(R)=-0.137
+  Mirabeau                  n= 695  z(N)=+0.030  z(R)=-0.027
+  affiliation=g        n=24096  z(N)=+0.076  z(R)=+0.008
+  affiliation=d        n= 6080  z(N)=-0.313  z(R)=+0.018
